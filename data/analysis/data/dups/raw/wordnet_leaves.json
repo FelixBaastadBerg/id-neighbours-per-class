@@ -1,0 +1,12091 @@
+{
+"info": {
+"source": "<features>",
+"n_synsets": 1860,
+"n_leaves": 1000,
+"leaves_multi_parent": 38,
+"leaves_no_parent": 0,
+"n_distinct_parents": 578,
+"tree_json_parent_agrees": 1000
+},
+"leaves": [
+{
+"cls": 0,
+"wnid": "n01440764",
+"devkit_id": 449,
+"words": "tench, Tinca tinca",
+"parents": [
+1378
+],
+"parent_wnids": [
+"n01439121"
+]
+},
+{
+"cls": 1,
+"wnid": "n01443537",
+"devkit_id": 450,
+"words": "goldfish, Carassius auratus",
+"parents": [
+1378
+],
+"parent_wnids": [
+"n01439121"
+]
+},
+{
+"cls": 2,
+"wnid": "n01484850",
+"devkit_id": 442,
+"words": "great white shark, white shark, man-eater, man-eating shark, Carcharodon carcharias",
+"parents": [
+1369
+],
+"parent_wnids": [
+"n01483522"
+]
+},
+{
+"cls": 3,
+"wnid": "n01491361",
+"devkit_id": 443,
+"words": "tiger shark, Galeocerdo cuvieri",
+"parents": [
+1370
+],
+"parent_wnids": [
+"n01488918"
+]
+},
+{
+"cls": 4,
+"wnid": "n01494475",
+"devkit_id": 444,
+"words": "hammerhead, hammerhead shark",
+"parents": [
+1368
+],
+"parent_wnids": [
+"n01482330"
+]
+},
+{
+"cls": 5,
+"wnid": "n01496331",
+"devkit_id": 445,
+"words": "electric ray, crampfish, numbfish, torpedo",
+"parents": [
+1371
+],
+"parent_wnids": [
+"n01495701"
+]
+},
+{
+"cls": 6,
+"wnid": "n01498041",
+"devkit_id": 446,
+"words": "stingray",
+"parents": [
+1371
+],
+"parent_wnids": [
+"n01495701"
+]
+},
+{
+"cls": 7,
+"wnid": "n01514668",
+"devkit_id": 383,
+"words": "cock",
+"parents": [
+1274
+],
+"parent_wnids": [
+"n01503061"
+]
+},
+{
+"cls": 8,
+"wnid": "n01514859",
+"devkit_id": 384,
+"words": "hen",
+"parents": [
+1274
+],
+"parent_wnids": [
+"n01503061"
+]
+},
+{
+"cls": 9,
+"wnid": "n01518878",
+"devkit_id": 385,
+"words": "ostrich, Struthio camelus",
+"parents": [
+1275
+],
+"parent_wnids": [
+"n01517565"
+]
+},
+{
+"cls": 10,
+"wnid": "n01530575",
+"devkit_id": 386,
+"words": "brambling, Fringilla montifringilla",
+"parents": [
+1278
+],
+"parent_wnids": [
+"n01529672"
+]
+},
+{
+"cls": 11,
+"wnid": "n01531178",
+"devkit_id": 387,
+"words": "goldfinch, Carduelis carduelis",
+"parents": [
+1278
+],
+"parent_wnids": [
+"n01529672"
+]
+},
+{
+"cls": 12,
+"wnid": "n01532829",
+"devkit_id": 388,
+"words": "house finch, linnet, Carpodacus mexicanus",
+"parents": [
+1278
+],
+"parent_wnids": [
+"n01529672"
+]
+},
+{
+"cls": 13,
+"wnid": "n01534433",
+"devkit_id": 389,
+"words": "junco, snowbird",
+"parents": [
+1278
+],
+"parent_wnids": [
+"n01529672"
+]
+},
+{
+"cls": 14,
+"wnid": "n01537544",
+"devkit_id": 390,
+"words": "indigo bunting, indigo finch, indigo bird, Passerina cyanea",
+"parents": [
+1279
+],
+"parent_wnids": [
+"n01537134"
+]
+},
+{
+"cls": 15,
+"wnid": "n01558993",
+"devkit_id": 391,
+"words": "robin, American robin, Turdus migratorius",
+"parents": [
+1280
+],
+"parent_wnids": [
+"n01557185"
+]
+},
+{
+"cls": 16,
+"wnid": "n01560419",
+"devkit_id": 392,
+"words": "bulbul",
+"parents": [
+1281
+],
+"parent_wnids": [
+"n01560105"
+]
+},
+{
+"cls": 17,
+"wnid": "n01580077",
+"devkit_id": 393,
+"words": "jay",
+"parents": [
+1282
+],
+"parent_wnids": [
+"n01578575"
+]
+},
+{
+"cls": 18,
+"wnid": "n01582220",
+"devkit_id": 394,
+"words": "magpie",
+"parents": [
+1282
+],
+"parent_wnids": [
+"n01578575"
+]
+},
+{
+"cls": 19,
+"wnid": "n01592084",
+"devkit_id": 395,
+"words": "chickadee",
+"parents": [
+1283
+],
+"parent_wnids": [
+"n01591697"
+]
+},
+{
+"cls": 20,
+"wnid": "n01601694",
+"devkit_id": 396,
+"words": "water ouzel, dipper",
+"parents": [
+1277
+],
+"parent_wnids": [
+"n01525720"
+]
+},
+{
+"cls": 21,
+"wnid": "n01608432",
+"devkit_id": 397,
+"words": "kite",
+"parents": [
+1285
+],
+"parent_wnids": [
+"n01605630"
+]
+},
+{
+"cls": 22,
+"wnid": "n01614925",
+"devkit_id": 398,
+"words": "bald eagle, American eagle, Haliaeetus leucocephalus",
+"parents": [
+1286
+],
+"parent_wnids": [
+"n01613294"
+]
+},
+{
+"cls": 23,
+"wnid": "n01616318",
+"devkit_id": 399,
+"words": "vulture",
+"parents": [
+1284
+],
+"parent_wnids": [
+"n01604330"
+]
+},
+{
+"cls": 24,
+"wnid": "n01622779",
+"devkit_id": 400,
+"words": "great grey owl, great gray owl, Strix nebulosa",
+"parents": [
+1287
+],
+"parent_wnids": [
+"n01621127"
+]
+},
+{
+"cls": 25,
+"wnid": "n01629819",
+"devkit_id": 494,
+"words": "European fire salamander, Salamandra salamandra",
+"parents": [
+1361
+],
+"parent_wnids": [
+"n01629276"
+]
+},
+{
+"cls": 26,
+"wnid": "n01630670",
+"devkit_id": 495,
+"words": "common newt, Triturus vulgaris",
+"parents": [
+1362
+],
+"parent_wnids": [
+"n01630284"
+]
+},
+{
+"cls": 27,
+"wnid": "n01631663",
+"devkit_id": 496,
+"words": "eft",
+"parents": [
+1362
+],
+"parent_wnids": [
+"n01630284"
+]
+},
+{
+"cls": 28,
+"wnid": "n01632458",
+"devkit_id": 497,
+"words": "spotted salamander, Ambystoma maculatum",
+"parents": [
+1363
+],
+"parent_wnids": [
+"n01632047"
+]
+},
+{
+"cls": 29,
+"wnid": "n01632777",
+"devkit_id": 498,
+"words": "axolotl, mud puppy, Ambystoma mexicanum",
+"parents": [
+1363
+],
+"parent_wnids": [
+"n01632047"
+]
+},
+{
+"cls": 30,
+"wnid": "n01641577",
+"devkit_id": 499,
+"words": "bullfrog, Rana catesbeiana",
+"parents": [
+1360
+],
+"parent_wnids": [
+"n01640846"
+]
+},
+{
+"cls": 31,
+"wnid": "n01644373",
+"devkit_id": 500,
+"words": "tree frog, tree-frog",
+"parents": [
+1359
+],
+"parent_wnids": [
+"n01639765"
+]
+},
+{
+"cls": 32,
+"wnid": "n01644900",
+"devkit_id": 501,
+"words": "tailed frog, bell toad, ribbed toad, tailed toad, Ascaphus trui",
+"parents": [
+1359
+],
+"parent_wnids": [
+"n01639765"
+]
+},
+{
+"cls": 33,
+"wnid": "n01664065",
+"devkit_id": 458,
+"words": "loggerhead, loggerhead turtle, Caretta caretta",
+"parents": [
+1326
+],
+"parent_wnids": [
+"n01663401"
+]
+},
+{
+"cls": 34,
+"wnid": "n01665541",
+"devkit_id": 459,
+"words": "leatherback turtle, leatherback, leathery turtle, Dermochelys coriacea",
+"parents": [
+1326
+],
+"parent_wnids": [
+"n01663401"
+]
+},
+{
+"cls": 35,
+"wnid": "n01667114",
+"devkit_id": 460,
+"words": "mud turtle",
+"parents": [
+1325
+],
+"parent_wnids": [
+"n01662784"
+]
+},
+{
+"cls": 36,
+"wnid": "n01667778",
+"devkit_id": 461,
+"words": "terrapin",
+"parents": [
+1325
+],
+"parent_wnids": [
+"n01662784"
+]
+},
+{
+"cls": 37,
+"wnid": "n01669191",
+"devkit_id": 462,
+"words": "box turtle, box tortoise",
+"parents": [
+1325
+],
+"parent_wnids": [
+"n01662784"
+]
+},
+{
+"cls": 38,
+"wnid": "n01675722",
+"devkit_id": 463,
+"words": "banded gecko",
+"parents": [
+1330
+],
+"parent_wnids": [
+"n01674990"
+]
+},
+{
+"cls": 39,
+"wnid": "n01677366",
+"devkit_id": 464,
+"words": "common iguana, iguana, Iguana iguana",
+"parents": [
+1331
+],
+"parent_wnids": [
+"n01676755"
+]
+},
+{
+"cls": 40,
+"wnid": "n01682714",
+"devkit_id": 465,
+"words": "American chameleon, anole, Anolis carolinensis",
+"parents": [
+1331
+],
+"parent_wnids": [
+"n01676755"
+]
+},
+{
+"cls": 41,
+"wnid": "n01685808",
+"devkit_id": 466,
+"words": "whiptail, whiptail lizard",
+"parents": [
+1332
+],
+"parent_wnids": [
+"n01685439"
+]
+},
+{
+"cls": 42,
+"wnid": "n01687978",
+"devkit_id": 467,
+"words": "agama",
+"parents": [
+1333
+],
+"parent_wnids": [
+"n01687665"
+]
+},
+{
+"cls": 43,
+"wnid": "n01688243",
+"devkit_id": 468,
+"words": "frilled lizard, Chlamydosaurus kingi",
+"parents": [
+1333
+],
+"parent_wnids": [
+"n01687665"
+]
+},
+{
+"cls": 44,
+"wnid": "n01689811",
+"devkit_id": 469,
+"words": "alligator lizard",
+"parents": [
+1334
+],
+"parent_wnids": [
+"n01689411"
+]
+},
+{
+"cls": 45,
+"wnid": "n01692333",
+"devkit_id": 470,
+"words": "Gila monster, Heloderma suspectum",
+"parents": [
+1335
+],
+"parent_wnids": [
+"n01691951"
+]
+},
+{
+"cls": 46,
+"wnid": "n01693334",
+"devkit_id": 471,
+"words": "green lizard, Lacerta viridis",
+"parents": [
+1336
+],
+"parent_wnids": [
+"n01692864"
+]
+},
+{
+"cls": 47,
+"wnid": "n01694178",
+"devkit_id": 472,
+"words": "African chameleon, Chamaeleo chamaeleon",
+"parents": [
+1337
+],
+"parent_wnids": [
+"n01693783"
+]
+},
+{
+"cls": 48,
+"wnid": "n01695060",
+"devkit_id": 473,
+"words": "Komodo dragon, Komodo lizard, dragon lizard, giant lizard, Varanus komodoensis",
+"parents": [
+1338
+],
+"parent_wnids": [
+"n01694709"
+]
+},
+{
+"cls": 49,
+"wnid": "n01697457",
+"devkit_id": 475,
+"words": "African crocodile, Nile crocodile, Crocodylus niloticus",
+"parents": [
+1345
+],
+"parent_wnids": [
+"n01697178"
+]
+},
+{
+"cls": 50,
+"wnid": "n01698640",
+"devkit_id": 476,
+"words": "American alligator, Alligator mississipiensis",
+"parents": [
+1344
+],
+"parent_wnids": [
+"n01698434"
+]
+},
+{
+"cls": 51,
+"wnid": "n01704323",
+"devkit_id": 474,
+"words": "triceratops",
+"parents": [
+1342
+],
+"parent_wnids": [
+"n01703569"
+]
+},
+{
+"cls": 52,
+"wnid": "n01728572",
+"devkit_id": 477,
+"words": "thunder snake, worm snake, Carphophis amoenus",
+"parents": [
+1347
+],
+"parent_wnids": [
+"n01727646"
+]
+},
+{
+"cls": 53,
+"wnid": "n01728920",
+"devkit_id": 478,
+"words": "ringneck snake, ring-necked snake, ring snake",
+"parents": [
+1347
+],
+"parent_wnids": [
+"n01727646"
+]
+},
+{
+"cls": 54,
+"wnid": "n01729322",
+"devkit_id": 479,
+"words": "hognose snake, puff adder, sand viper",
+"parents": [
+1347
+],
+"parent_wnids": [
+"n01727646"
+]
+},
+{
+"cls": 55,
+"wnid": "n01729977",
+"devkit_id": 480,
+"words": "green snake, grass snake",
+"parents": [
+1347
+],
+"parent_wnids": [
+"n01727646"
+]
+},
+{
+"cls": 56,
+"wnid": "n01734418",
+"devkit_id": 481,
+"words": "king snake, kingsnake",
+"parents": [
+1347
+],
+"parent_wnids": [
+"n01727646"
+]
+},
+{
+"cls": 57,
+"wnid": "n01735189",
+"devkit_id": 482,
+"words": "garter snake, grass snake",
+"parents": [
+1347
+],
+"parent_wnids": [
+"n01727646"
+]
+},
+{
+"cls": 58,
+"wnid": "n01737021",
+"devkit_id": 483,
+"words": "water snake",
+"parents": [
+1347
+],
+"parent_wnids": [
+"n01727646"
+]
+},
+{
+"cls": 59,
+"wnid": "n01739381",
+"devkit_id": 484,
+"words": "vine snake",
+"parents": [
+1347
+],
+"parent_wnids": [
+"n01727646"
+]
+},
+{
+"cls": 60,
+"wnid": "n01740131",
+"devkit_id": 485,
+"words": "night snake, Hypsiglena torquata",
+"parents": [
+1347
+],
+"parent_wnids": [
+"n01727646"
+]
+},
+{
+"cls": 61,
+"wnid": "n01742172",
+"devkit_id": 486,
+"words": "boa constrictor, Constrictor constrictor",
+"parents": [
+1349
+],
+"parent_wnids": [
+"n01741943"
+]
+},
+{
+"cls": 62,
+"wnid": "n01744401",
+"devkit_id": 487,
+"words": "rock python, rock snake, Python sebae",
+"parents": [
+1350
+],
+"parent_wnids": [
+"n01743605"
+]
+},
+{
+"cls": 63,
+"wnid": "n01748264",
+"devkit_id": 488,
+"words": "Indian cobra, Naja naja",
+"parents": [
+1352
+],
+"parent_wnids": [
+"n01747885"
+]
+},
+{
+"cls": 64,
+"wnid": "n01749939",
+"devkit_id": 489,
+"words": "green mamba",
+"parents": [
+1354
+],
+"parent_wnids": [
+"n01749742"
+]
+},
+{
+"cls": 65,
+"wnid": "n01751748",
+"devkit_id": 490,
+"words": "sea snake",
+"parents": [
+1346
+],
+"parent_wnids": [
+"n01726692"
+]
+},
+{
+"cls": 66,
+"wnid": "n01753488",
+"devkit_id": 491,
+"words": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+"parents": [
+1355
+],
+"parent_wnids": [
+"n01752165"
+]
+},
+{
+"cls": 67,
+"wnid": "n01755581",
+"devkit_id": 492,
+"words": "diamondback, diamondback rattlesnake, Crotalus adamanteus",
+"parents": [
+1357
+],
+"parent_wnids": [
+"n01754876"
+]
+},
+{
+"cls": 68,
+"wnid": "n01756291",
+"devkit_id": 493,
+"words": "sidewinder, horned rattlesnake, Crotalus cerastes",
+"parents": [
+1357
+],
+"parent_wnids": [
+"n01754876"
+]
+},
+{
+"cls": 69,
+"wnid": "n01768244",
+"devkit_id": 601,
+"words": "trilobite",
+"parents": [
+1121
+],
+"parent_wnids": [
+"n01767661"
+]
+},
+{
+"cls": 70,
+"wnid": "n01770081",
+"devkit_id": 602,
+"words": "harvestman, daddy longlegs, Phalangium opilio",
+"parents": [
+1122
+],
+"parent_wnids": [
+"n01769347"
+]
+},
+{
+"cls": 71,
+"wnid": "n01770393",
+"devkit_id": 603,
+"words": "scorpion",
+"parents": [
+1122
+],
+"parent_wnids": [
+"n01769347"
+]
+},
+{
+"cls": 72,
+"wnid": "n01773157",
+"devkit_id": 604,
+"words": "black and gold garden spider, Argiope aurantia",
+"parents": [
+1123
+],
+"parent_wnids": [
+"n01772222"
+]
+},
+{
+"cls": 73,
+"wnid": "n01773549",
+"devkit_id": 605,
+"words": "barn spider, Araneus cavaticus",
+"parents": [
+1123
+],
+"parent_wnids": [
+"n01772222"
+]
+},
+{
+"cls": 74,
+"wnid": "n01773797",
+"devkit_id": 606,
+"words": "garden spider, Aranea diademata",
+"parents": [
+1123
+],
+"parent_wnids": [
+"n01772222"
+]
+},
+{
+"cls": 75,
+"wnid": "n01774384",
+"devkit_id": 607,
+"words": "black widow, Latrodectus mactans",
+"parents": [
+1123
+],
+"parent_wnids": [
+"n01772222"
+]
+},
+{
+"cls": 76,
+"wnid": "n01774750",
+"devkit_id": 608,
+"words": "tarantula",
+"parents": [
+1123
+],
+"parent_wnids": [
+"n01772222"
+]
+},
+{
+"cls": 77,
+"wnid": "n01775062",
+"devkit_id": 609,
+"words": "wolf spider, hunting spider",
+"parents": [
+1123
+],
+"parent_wnids": [
+"n01772222"
+]
+},
+{
+"cls": 78,
+"wnid": "n01776313",
+"devkit_id": 610,
+"words": "tick",
+"parents": [
+1124
+],
+"parent_wnids": [
+"n01776192"
+]
+},
+{
+"cls": 79,
+"wnid": "n01784675",
+"devkit_id": 611,
+"words": "centipede",
+"parents": [
+1121
+],
+"parent_wnids": [
+"n01767661"
+]
+},
+{
+"cls": 80,
+"wnid": "n01795545",
+"devkit_id": 401,
+"words": "black grouse",
+"parents": [
+1197
+],
+"parent_wnids": [
+"n01795088"
+]
+},
+{
+"cls": 81,
+"wnid": "n01796340",
+"devkit_id": 402,
+"words": "ptarmigan",
+"parents": [
+1197
+],
+"parent_wnids": [
+"n01795088"
+]
+},
+{
+"cls": 82,
+"wnid": "n01797886",
+"devkit_id": 403,
+"words": "ruffed grouse, partridge, Bonasa umbellus",
+"parents": [
+1197
+],
+"parent_wnids": [
+"n01795088"
+]
+},
+{
+"cls": 83,
+"wnid": "n01798484",
+"devkit_id": 404,
+"words": "prairie chicken, prairie grouse, prairie fowl",
+"parents": [
+1197
+],
+"parent_wnids": [
+"n01795088"
+]
+},
+{
+"cls": 84,
+"wnid": "n01806143",
+"devkit_id": 405,
+"words": "peacock",
+"parents": [
+1200
+],
+"parent_wnids": [
+"n01805801"
+]
+},
+{
+"cls": 85,
+"wnid": "n01806567",
+"devkit_id": 406,
+"words": "quail",
+"parents": [
+1198
+],
+"parent_wnids": [
+"n01802721"
+]
+},
+{
+"cls": 86,
+"wnid": "n01807496",
+"devkit_id": 407,
+"words": "partridge",
+"parents": [
+1198
+],
+"parent_wnids": [
+"n01802721"
+]
+},
+{
+"cls": 87,
+"wnid": "n01817953",
+"devkit_id": 408,
+"words": "African grey, African gray, Psittacus erithacus",
+"parents": [
+1289
+],
+"parent_wnids": [
+"n01816887"
+]
+},
+{
+"cls": 88,
+"wnid": "n01818515",
+"devkit_id": 409,
+"words": "macaw",
+"parents": [
+1289
+],
+"parent_wnids": [
+"n01816887"
+]
+},
+{
+"cls": 89,
+"wnid": "n01819313",
+"devkit_id": 410,
+"words": "sulphur-crested cockatoo, Kakatoe galerita, Cacatua galerita",
+"parents": [
+1290
+],
+"parent_wnids": [
+"n01819115"
+]
+},
+{
+"cls": 90,
+"wnid": "n01820546",
+"devkit_id": 411,
+"words": "lorikeet",
+"parents": [
+1291
+],
+"parent_wnids": [
+"n01820348"
+]
+},
+{
+"cls": 91,
+"wnid": "n01824575",
+"devkit_id": 412,
+"words": "coucal",
+"parents": [
+1293
+],
+"parent_wnids": [
+"n01823013"
+]
+},
+{
+"cls": 92,
+"wnid": "n01828970",
+"devkit_id": 413,
+"words": "bee eater",
+"parents": [
+1294
+],
+"parent_wnids": [
+"n01825930"
+]
+},
+{
+"cls": 93,
+"wnid": "n01829413",
+"devkit_id": 414,
+"words": "hornbill",
+"parents": [
+1294
+],
+"parent_wnids": [
+"n01825930"
+]
+},
+{
+"cls": 94,
+"wnid": "n01833805",
+"devkit_id": 415,
+"words": "hummingbird",
+"parents": [
+1295
+],
+"parent_wnids": [
+"n01831712"
+]
+},
+{
+"cls": 95,
+"wnid": "n01843065",
+"devkit_id": 416,
+"words": "jacamar",
+"parents": [
+1296
+],
+"parent_wnids": [
+"n01838038"
+]
+},
+{
+"cls": 96,
+"wnid": "n01843383",
+"devkit_id": 417,
+"words": "toucan",
+"parents": [
+1296
+],
+"parent_wnids": [
+"n01838038"
+]
+},
+{
+"cls": 97,
+"wnid": "n01847000",
+"devkit_id": 418,
+"words": "drake",
+"parents": [
+1300
+],
+"parent_wnids": [
+"n01846331"
+]
+},
+{
+"cls": 98,
+"wnid": "n01855032",
+"devkit_id": 419,
+"words": "red-breasted merganser, Mergus serrator",
+"parents": [
+1302
+],
+"parent_wnids": [
+"n01854415"
+]
+},
+{
+"cls": 99,
+"wnid": "n01855672",
+"devkit_id": 420,
+"words": "goose",
+"parents": [
+1299
+],
+"parent_wnids": [
+"n01845477"
+]
+},
+{
+"cls": 100,
+"wnid": "n01860187",
+"devkit_id": 421,
+"words": "black swan, Cygnus atratus",
+"parents": [
+1303
+],
+"parent_wnids": [
+"n01858441"
+]
+},
+{
+"cls": 101,
+"wnid": "n01871265",
+"devkit_id": 214,
+"words": "tusker",
+"parents": [
+1204
+],
+"parent_wnids": [
+"n01861778"
+]
+},
+{
+"cls": 102,
+"wnid": "n01872401",
+"devkit_id": 215,
+"words": "echidna, spiny anteater, anteater",
+"parents": [
+1269
+],
+"parent_wnids": [
+"n01871875"
+]
+},
+{
+"cls": 103,
+"wnid": "n01873310",
+"devkit_id": 217,
+"words": "platypus, duckbill, duckbilled platypus, duck-billed platypus, Ornithorhynchus anatinus",
+"parents": [
+1269
+],
+"parent_wnids": [
+"n01871875"
+]
+},
+{
+"cls": 104,
+"wnid": "n01877812",
+"devkit_id": 216,
+"words": "wallaby, brush kangaroo",
+"parents": [
+1273
+],
+"parent_wnids": [
+"n01877134"
+]
+},
+{
+"cls": 105,
+"wnid": "n01882714",
+"devkit_id": 213,
+"words": "koala, koala bear, kangaroo bear, native bear, Phascolarctos cinereus",
+"parents": [
+1272
+],
+"parent_wnids": [
+"n01881171"
+]
+},
+{
+"cls": 106,
+"wnid": "n01883070",
+"devkit_id": 218,
+"words": "wombat",
+"parents": [
+1271
+],
+"parent_wnids": [
+"n01874434"
+]
+},
+{
+"cls": 107,
+"wnid": "n01910747",
+"devkit_id": 647,
+"words": "jellyfish",
+"parents": [
+1148
+],
+"parent_wnids": [
+"n01909422"
+]
+},
+{
+"cls": 108,
+"wnid": "n01914609",
+"devkit_id": 648,
+"words": "sea anemone, anemone",
+"parents": [
+1149
+],
+"parent_wnids": [
+"n01914163"
+]
+},
+{
+"cls": 109,
+"wnid": "n01917289",
+"devkit_id": 649,
+"words": "brain coral",
+"parents": [
+1151
+],
+"parent_wnids": [
+"n01916925"
+]
+},
+{
+"cls": 110,
+"wnid": "n01924916",
+"devkit_id": 650,
+"words": "flatworm, platyhelminth",
+"parents": [
+1152
+],
+"parent_wnids": [
+"n01922303"
+]
+},
+{
+"cls": 111,
+"wnid": "n01930112",
+"devkit_id": 651,
+"words": "nematode, nematode worm, roundworm",
+"parents": [
+1152
+],
+"parent_wnids": [
+"n01922303"
+]
+},
+{
+"cls": 112,
+"wnid": "n01943899",
+"devkit_id": 652,
+"words": "conch",
+"parents": [
+1154
+],
+"parent_wnids": [
+"n01942177"
+]
+},
+{
+"cls": 113,
+"wnid": "n01944390",
+"devkit_id": 653,
+"words": "snail",
+"parents": [
+1154
+],
+"parent_wnids": [
+"n01942177"
+]
+},
+{
+"cls": 114,
+"wnid": "n01945685",
+"devkit_id": 654,
+"words": "slug",
+"parents": [
+1154
+],
+"parent_wnids": [
+"n01942177"
+]
+},
+{
+"cls": 115,
+"wnid": "n01950731",
+"devkit_id": 655,
+"words": "sea slug, nudibranch",
+"parents": [
+1154
+],
+"parent_wnids": [
+"n01942177"
+]
+},
+{
+"cls": 116,
+"wnid": "n01955084",
+"devkit_id": 656,
+"words": "chiton, coat-of-mail shell, sea cradle, polyplacophore",
+"parents": [
+1153
+],
+"parent_wnids": [
+"n01940736"
+]
+},
+{
+"cls": 117,
+"wnid": "n01968897",
+"devkit_id": 226,
+"words": "chambered nautilus, pearly nautilus, nautilus",
+"parents": [
+1155
+],
+"parent_wnids": [
+"n01968315"
+]
+},
+{
+"cls": 118,
+"wnid": "n01978287",
+"devkit_id": 613,
+"words": "Dungeness crab, Cancer magister",
+"parents": [
+1128
+],
+"parent_wnids": [
+"n01976957"
+]
+},
+{
+"cls": 119,
+"wnid": "n01978455",
+"devkit_id": 614,
+"words": "rock crab, Cancer irroratus",
+"parents": [
+1128
+],
+"parent_wnids": [
+"n01976957"
+]
+},
+{
+"cls": 120,
+"wnid": "n01980166",
+"devkit_id": 615,
+"words": "fiddler crab",
+"parents": [
+1128
+],
+"parent_wnids": [
+"n01976957"
+]
+},
+{
+"cls": 121,
+"wnid": "n01981276",
+"devkit_id": 616,
+"words": "king crab, Alaska crab, Alaskan king crab, Alaska king crab, Paralithodes camtschatica",
+"parents": [
+1128
+],
+"parent_wnids": [
+"n01976957"
+]
+},
+{
+"cls": 122,
+"wnid": "n01983481",
+"devkit_id": 617,
+"words": "American lobster, Northern lobster, Maine lobster, Homarus americanus",
+"parents": [
+1130
+],
+"parent_wnids": [
+"n01983048"
+]
+},
+{
+"cls": 123,
+"wnid": "n01984695",
+"devkit_id": 618,
+"words": "spiny lobster, langouste, rock lobster, crawfish, crayfish, sea crawfish",
+"parents": [
+1129
+],
+"parent_wnids": [
+"n01982650"
+]
+},
+{
+"cls": 124,
+"wnid": "n01985128",
+"devkit_id": 619,
+"words": "crayfish, crawfish, crawdad, crawdaddy",
+"parents": [
+1127
+],
+"parent_wnids": [
+"n01976146"
+]
+},
+{
+"cls": 125,
+"wnid": "n01986214",
+"devkit_id": 620,
+"words": "hermit crab",
+"parents": [
+1127
+],
+"parent_wnids": [
+"n01976146"
+]
+},
+{
+"cls": 126,
+"wnid": "n01990800",
+"devkit_id": 612,
+"words": "isopod",
+"parents": [
+1126
+],
+"parent_wnids": [
+"n01975687"
+]
+},
+{
+"cls": 127,
+"wnid": "n02002556",
+"devkit_id": 422,
+"words": "white stork, Ciconia ciconia",
+"parents": [
+1305
+],
+"parent_wnids": [
+"n02002075"
+]
+},
+{
+"cls": 128,
+"wnid": "n02002724",
+"devkit_id": 423,
+"words": "black stork, Ciconia nigra",
+"parents": [
+1305
+],
+"parent_wnids": [
+"n02002075"
+]
+},
+{
+"cls": 129,
+"wnid": "n02006656",
+"devkit_id": 424,
+"words": "spoonbill",
+"parents": [
+1304
+],
+"parent_wnids": [
+"n02000954"
+]
+},
+{
+"cls": 130,
+"wnid": "n02007558",
+"devkit_id": 425,
+"words": "flamingo",
+"parents": [
+1304
+],
+"parent_wnids": [
+"n02000954"
+]
+},
+{
+"cls": 131,
+"wnid": "n02009229",
+"devkit_id": 427,
+"words": "little blue heron, Egretta caerulea",
+"parents": [
+1306
+],
+"parent_wnids": [
+"n02008041"
+]
+},
+{
+"cls": 132,
+"wnid": "n02009912",
+"devkit_id": 426,
+"words": "American egret, great white heron, Egretta albus",
+"parents": [
+1307
+],
+"parent_wnids": [
+"n02008796"
+]
+},
+{
+"cls": 133,
+"wnid": "n02011460",
+"devkit_id": 428,
+"words": "bittern",
+"parents": [
+1306
+],
+"parent_wnids": [
+"n02008041"
+]
+},
+{
+"cls": 134,
+"wnid": "n02012849",
+"devkit_id": 429,
+"words": "crane",
+"parents": [
+1304
+],
+"parent_wnids": [
+"n02000954"
+]
+},
+{
+"cls": 135,
+"wnid": "n02013706",
+"devkit_id": 430,
+"words": "limpkin, Aramus pictus",
+"parents": [
+1304
+],
+"parent_wnids": [
+"n02000954"
+]
+},
+{
+"cls": 136,
+"wnid": "n02017213",
+"devkit_id": 438,
+"words": "European gallinule, Porphyrio porphyrio",
+"parents": [
+1316
+],
+"parent_wnids": [
+"n02016956"
+]
+},
+{
+"cls": 137,
+"wnid": "n02018207",
+"devkit_id": 431,
+"words": "American coot, marsh hen, mud hen, water hen, Fulica americana",
+"parents": [
+1309
+],
+"parent_wnids": [
+"n02018027"
+]
+},
+{
+"cls": 138,
+"wnid": "n02018795",
+"devkit_id": 432,
+"words": "bustard",
+"parents": [
+1304
+],
+"parent_wnids": [
+"n02000954"
+]
+},
+{
+"cls": 139,
+"wnid": "n02025239",
+"devkit_id": 433,
+"words": "ruddy turnstone, Arenaria interpres",
+"parents": [
+1312
+],
+"parent_wnids": [
+"n02025043"
+]
+},
+{
+"cls": 140,
+"wnid": "n02027492",
+"devkit_id": 434,
+"words": "red-backed sandpiper, dunlin, Erolia alpina",
+"parents": [
+1313
+],
+"parent_wnids": [
+"n02026059"
+]
+},
+{
+"cls": 141,
+"wnid": "n02028035",
+"devkit_id": 435,
+"words": "redshank, Tringa totanus",
+"parents": [
+1313
+],
+"parent_wnids": [
+"n02026059"
+]
+},
+{
+"cls": 142,
+"wnid": "n02033041",
+"devkit_id": 436,
+"words": "dowitcher",
+"parents": [
+1314
+],
+"parent_wnids": [
+"n02031934"
+]
+},
+{
+"cls": 143,
+"wnid": "n02037110",
+"devkit_id": 437,
+"words": "oystercatcher, oyster catcher",
+"parents": [
+1310
+],
+"parent_wnids": [
+"n02022684"
+]
+},
+{
+"cls": 144,
+"wnid": "n02051845",
+"devkit_id": 439,
+"words": "pelican",
+"parents": [
+1318
+],
+"parent_wnids": [
+"n02051474"
+]
+},
+{
+"cls": 145,
+"wnid": "n02056570",
+"devkit_id": 440,
+"words": "king penguin, Aptenodytes patagonica",
+"parents": [
+1320
+],
+"parent_wnids": [
+"n02055803"
+]
+},
+{
+"cls": 146,
+"wnid": "n02058221",
+"devkit_id": 441,
+"words": "albatross, mollymawk",
+"parents": [
+1321
+],
+"parent_wnids": [
+"n02057731"
+]
+},
+{
+"cls": 147,
+"wnid": "n02066245",
+"devkit_id": 6,
+"words": "grey whale, gray whale, devilfish, Eschrichtius gibbosus, Eschrichtius robustus",
+"parents": [
+1242
+],
+"parent_wnids": [
+"n02063224"
+]
+},
+{
+"cls": 148,
+"wnid": "n02071294",
+"devkit_id": 22,
+"words": "killer whale, killer, orca, grampus, sea wolf, Orcinus orca",
+"parents": [
+1241
+],
+"parent_wnids": [
+"n02068974"
+]
+},
+{
+"cls": 149,
+"wnid": "n02074367",
+"devkit_id": 193,
+"words": "dugong, Dugong dugon",
+"parents": [
+1234
+],
+"parent_wnids": [
+"n02073250"
+]
+},
+{
+"cls": 150,
+"wnid": "n02077923",
+"devkit_id": 14,
+"words": "sea lion",
+"parents": [
+1237
+],
+"parent_wnids": [
+"n02076779"
+]
+},
+{
+"cls": 151,
+"wnid": "n02085620",
+"devkit_id": 173,
+"words": "Chihuahua",
+"parents": [
+1192
+],
+"parent_wnids": [
+"n02085374"
+]
+},
+{
+"cls": 152,
+"wnid": "n02085782",
+"devkit_id": 99,
+"words": "Japanese spaniel",
+"parents": [
+1192
+],
+"parent_wnids": [
+"n02085374"
+]
+},
+{
+"cls": 153,
+"wnid": "n02085936",
+"devkit_id": 87,
+"words": "Maltese dog, Maltese terrier, Maltese",
+"parents": [
+1192
+],
+"parent_wnids": [
+"n02085374"
+]
+},
+{
+"cls": 154,
+"wnid": "n02086079",
+"devkit_id": 69,
+"words": "Pekinese, Pekingese, Peke",
+"parents": [
+1192
+],
+"parent_wnids": [
+"n02085374"
+]
+},
+{
+"cls": 155,
+"wnid": "n02086240",
+"devkit_id": 116,
+"words": "Shih-Tzu",
+"parents": [
+1192
+],
+"parent_wnids": [
+"n02085374"
+]
+},
+{
+"cls": 156,
+"wnid": "n02086646",
+"devkit_id": 198,
+"words": "Blenheim spaniel",
+"parents": [
+1194
+],
+"parent_wnids": [
+"n02086478"
+]
+},
+{
+"cls": 157,
+"wnid": "n02086910",
+"devkit_id": 43,
+"words": "papillon",
+"parents": [
+1193
+],
+"parent_wnids": [
+"n02086346"
+]
+},
+{
+"cls": 158,
+"wnid": "n02087046",
+"devkit_id": 89,
+"words": "toy terrier",
+"parents": [
+1192
+],
+"parent_wnids": [
+"n02085374"
+]
+},
+{
+"cls": 159,
+"wnid": "n02087394",
+"devkit_id": 200,
+"words": "Rhodesian ridgeback",
+"parents": [
+1160
+],
+"parent_wnids": [
+"n02087122"
+]
+},
+{
+"cls": 160,
+"wnid": "n02088094",
+"devkit_id": 98,
+"words": "Afghan hound, Afghan",
+"parents": [
+1174
+],
+"parent_wnids": [
+"n02087551"
+]
+},
+{
+"cls": 161,
+"wnid": "n02088238",
+"devkit_id": 161,
+"words": "basset, basset hound",
+"parents": [
+1174
+],
+"parent_wnids": [
+"n02087551"
+]
+},
+{
+"cls": 162,
+"wnid": "n02088364",
+"devkit_id": 132,
+"words": "beagle",
+"parents": [
+1174
+],
+"parent_wnids": [
+"n02087551"
+]
+},
+{
+"cls": 163,
+"wnid": "n02088466",
+"devkit_id": 32,
+"words": "bloodhound, sleuthhound",
+"parents": [
+1174
+],
+"parent_wnids": [
+"n02087551"
+]
+},
+{
+"cls": 164,
+"wnid": "n02088632",
+"devkit_id": 180,
+"words": "bluetick",
+"parents": [
+1174
+],
+"parent_wnids": [
+"n02087551"
+]
+},
+{
+"cls": 165,
+"wnid": "n02089078",
+"devkit_id": 42,
+"words": "black-and-tan coonhound",
+"parents": [
+1176
+],
+"parent_wnids": [
+"n02088839"
+]
+},
+{
+"cls": 166,
+"wnid": "n02089867",
+"devkit_id": 18,
+"words": "Walker hound, Walker foxhound",
+"parents": [
+1177
+],
+"parent_wnids": [
+"n02089555"
+]
+},
+{
+"cls": 167,
+"wnid": "n02089973",
+"devkit_id": 207,
+"words": "English foxhound",
+"parents": [
+1177
+],
+"parent_wnids": [
+"n02089555"
+]
+},
+{
+"cls": 168,
+"wnid": "n02090379",
+"devkit_id": 181,
+"words": "redbone",
+"parents": [
+1174
+],
+"parent_wnids": [
+"n02087551"
+]
+},
+{
+"cls": 169,
+"wnid": "n02090622",
+"devkit_id": 105,
+"words": "borzoi, Russian wolfhound",
+"parents": [
+1175
+],
+"parent_wnids": [
+"n02090475"
+]
+},
+{
+"cls": 170,
+"wnid": "n02090721",
+"devkit_id": 77,
+"words": "Irish wolfhound",
+"parents": [
+1175
+],
+"parent_wnids": [
+"n02090475"
+]
+},
+{
+"cls": 171,
+"wnid": "n02091032",
+"devkit_id": 189,
+"words": "Italian greyhound",
+"parents": [
+1178
+],
+"parent_wnids": [
+"n02090827"
+]
+},
+{
+"cls": 172,
+"wnid": "n02091134",
+"devkit_id": 20,
+"words": "whippet",
+"parents": [
+1178
+],
+"parent_wnids": [
+"n02090827"
+]
+},
+{
+"cls": 173,
+"wnid": "n02091244",
+"devkit_id": 204,
+"words": "Ibizan hound, Ibizan Podenco",
+"parents": [
+1174
+],
+"parent_wnids": [
+"n02087551"
+]
+},
+{
+"cls": 174,
+"wnid": "n02091467",
+"devkit_id": 63,
+"words": "Norwegian elkhound, elkhound",
+"parents": [
+1174
+],
+"parent_wnids": [
+"n02087551"
+]
+},
+{
+"cls": 175,
+"wnid": "n02091635",
+"devkit_id": 31,
+"words": "otterhound, otter hound",
+"parents": [
+1174
+],
+"parent_wnids": [
+"n02087551"
+]
+},
+{
+"cls": 176,
+"wnid": "n02091831",
+"devkit_id": 66,
+"words": "Saluki, gazelle hound",
+"parents": [
+1174
+],
+"parent_wnids": [
+"n02087551"
+]
+},
+{
+"cls": 177,
+"wnid": "n02092002",
+"devkit_id": 21,
+"words": "Scottish deerhound, deerhound",
+"parents": [
+1174
+],
+"parent_wnids": [
+"n02087551"
+]
+},
+{
+"cls": 178,
+"wnid": "n02092339",
+"devkit_id": 25,
+"words": "Weimaraner",
+"parents": [
+1174
+],
+"parent_wnids": [
+"n02087551"
+]
+},
+{
+"cls": 179,
+"wnid": "n02093256",
+"devkit_id": 45,
+"words": "Staffordshire bullterrier, Staffordshire bull terrier",
+"parents": [
+1173
+],
+"parent_wnids": [
+"n02093056"
+]
+},
+{
+"cls": 180,
+"wnid": "n02093428",
+"devkit_id": 170,
+"words": "American Staffordshire terrier, Staffordshire terrier, American pit bull terrier, pit bull terrier",
+"parents": [
+1173
+],
+"parent_wnids": [
+"n02093056"
+]
+},
+{
+"cls": 181,
+"wnid": "n02093647",
+"devkit_id": 119,
+"words": "Bedlington terrier",
+"parents": [
+1168
+],
+"parent_wnids": [
+"n02092468"
+]
+},
+{
+"cls": 182,
+"wnid": "n02093754",
+"devkit_id": 210,
+"words": "Border terrier",
+"parents": [
+1168
+],
+"parent_wnids": [
+"n02092468"
+]
+},
+{
+"cls": 183,
+"wnid": "n02093859",
+"devkit_id": 107,
+"words": "Kerry blue terrier",
+"parents": [
+1168
+],
+"parent_wnids": [
+"n02092468"
+]
+},
+{
+"cls": 184,
+"wnid": "n02093991",
+"devkit_id": 126,
+"words": "Irish terrier",
+"parents": [
+1168
+],
+"parent_wnids": [
+"n02092468"
+]
+},
+{
+"cls": 185,
+"wnid": "n02094114",
+"devkit_id": 88,
+"words": "Norfolk terrier",
+"parents": [
+1168
+],
+"parent_wnids": [
+"n02092468"
+]
+},
+{
+"cls": 186,
+"wnid": "n02094258",
+"devkit_id": 145,
+"words": "Norwich terrier",
+"parents": [
+1168
+],
+"parent_wnids": [
+"n02092468"
+]
+},
+{
+"cls": 187,
+"wnid": "n02094433",
+"devkit_id": 59,
+"words": "Yorkshire terrier",
+"parents": [
+1168
+],
+"parent_wnids": [
+"n02092468"
+]
+},
+{
+"cls": 188,
+"wnid": "n02095314",
+"devkit_id": 160,
+"words": "wire-haired fox terrier",
+"parents": [
+1169
+],
+"parent_wnids": [
+"n02095050"
+]
+},
+{
+"cls": 189,
+"wnid": "n02095570",
+"devkit_id": 152,
+"words": "Lakeland terrier",
+"parents": [
+1170
+],
+"parent_wnids": [
+"n02095412"
+]
+},
+{
+"cls": 190,
+"wnid": "n02095889",
+"devkit_id": 72,
+"words": "Sealyham terrier, Sealyham",
+"parents": [
+1171
+],
+"parent_wnids": [
+"n02095727"
+]
+},
+{
+"cls": 191,
+"wnid": "n02096051",
+"devkit_id": 33,
+"words": "Airedale, Airedale terrier",
+"parents": [
+1168
+],
+"parent_wnids": [
+"n02092468"
+]
+},
+{
+"cls": 192,
+"wnid": "n02096177",
+"devkit_id": 91,
+"words": "cairn, cairn terrier",
+"parents": [
+1168
+],
+"parent_wnids": [
+"n02092468"
+]
+},
+{
+"cls": 193,
+"wnid": "n02096294",
+"devkit_id": 4,
+"words": "Australian terrier",
+"parents": [
+1168
+],
+"parent_wnids": [
+"n02092468"
+]
+},
+{
+"cls": 194,
+"wnid": "n02096437",
+"devkit_id": 27,
+"words": "Dandie Dinmont, Dandie Dinmont terrier",
+"parents": [
+1168
+],
+"parent_wnids": [
+"n02092468"
+]
+},
+{
+"cls": 195,
+"wnid": "n02096585",
+"devkit_id": 113,
+"words": "Boston bull, Boston terrier",
+"parents": [
+1168
+],
+"parent_wnids": [
+"n02092468"
+]
+},
+{
+"cls": 196,
+"wnid": "n02097047",
+"devkit_id": 123,
+"words": "miniature schnauzer",
+"parents": [
+1172
+],
+"parent_wnids": [
+"n02096756"
+]
+},
+{
+"cls": 197,
+"wnid": "n02097130",
+"devkit_id": 36,
+"words": "giant schnauzer",
+"parents": [
+1172
+],
+"parent_wnids": [
+"n02096756"
+]
+},
+{
+"cls": 198,
+"wnid": "n02097209",
+"devkit_id": 156,
+"words": "standard schnauzer",
+"parents": [
+1172
+],
+"parent_wnids": [
+"n02096756"
+]
+},
+{
+"cls": 199,
+"wnid": "n02097298",
+"devkit_id": 109,
+"words": "Scotch terrier, Scottish terrier, Scottie",
+"parents": [
+1168
+],
+"parent_wnids": [
+"n02092468"
+]
+},
+{
+"cls": 200,
+"wnid": "n02097474",
+"devkit_id": 158,
+"words": "Tibetan terrier, chrysanthemum dog",
+"parents": [
+1168
+],
+"parent_wnids": [
+"n02092468"
+]
+},
+{
+"cls": 201,
+"wnid": "n02097658",
+"devkit_id": 131,
+"words": "silky terrier, Sydney silky",
+"parents": [
+1168
+],
+"parent_wnids": [
+"n02092468"
+]
+},
+{
+"cls": 202,
+"wnid": "n02098105",
+"devkit_id": 26,
+"words": "soft-coated wheaten terrier",
+"parents": [
+1168
+],
+"parent_wnids": [
+"n02092468"
+]
+},
+{
+"cls": 203,
+"wnid": "n02098286",
+"devkit_id": 71,
+"words": "West Highland white terrier",
+"parents": [
+1168
+],
+"parent_wnids": [
+"n02092468"
+]
+},
+{
+"cls": 204,
+"wnid": "n02098413",
+"devkit_id": 56,
+"words": "Lhasa, Lhasa apso",
+"parents": [
+1168
+],
+"parent_wnids": [
+"n02092468"
+]
+},
+{
+"cls": 205,
+"wnid": "n02099267",
+"devkit_id": 146,
+"words": "flat-coated retriever",
+"parents": [
+1167
+],
+"parent_wnids": [
+"n02099029"
+]
+},
+{
+"cls": 206,
+"wnid": "n02099429",
+"devkit_id": 144,
+"words": "curly-coated retriever",
+"parents": [
+1167
+],
+"parent_wnids": [
+"n02099029"
+]
+},
+{
+"cls": 207,
+"wnid": "n02099601",
+"devkit_id": 125,
+"words": "golden retriever",
+"parents": [
+1167
+],
+"parent_wnids": [
+"n02099029"
+]
+},
+{
+"cls": 208,
+"wnid": "n02099712",
+"devkit_id": 176,
+"words": "Labrador retriever",
+"parents": [
+1167
+],
+"parent_wnids": [
+"n02099029"
+]
+},
+{
+"cls": 209,
+"wnid": "n02099849",
+"devkit_id": 139,
+"words": "Chesapeake Bay retriever",
+"parents": [
+1167
+],
+"parent_wnids": [
+"n02099029"
+]
+},
+{
+"cls": 210,
+"wnid": "n02100236",
+"devkit_id": 134,
+"words": "German short-haired pointer",
+"parents": [
+1162
+],
+"parent_wnids": [
+"n02099997"
+]
+},
+{
+"cls": 211,
+"wnid": "n02100583",
+"devkit_id": 90,
+"words": "vizsla, Hungarian pointer",
+"parents": [
+1162
+],
+"parent_wnids": [
+"n02099997"
+]
+},
+{
+"cls": 212,
+"wnid": "n02100735",
+"devkit_id": 2,
+"words": "English setter",
+"parents": [
+1163
+],
+"parent_wnids": [
+"n02100399"
+]
+},
+{
+"cls": 213,
+"wnid": "n02100877",
+"devkit_id": 192,
+"words": "Irish setter, red setter",
+"parents": [
+1163
+],
+"parent_wnids": [
+"n02100399"
+]
+},
+{
+"cls": 214,
+"wnid": "n02101006",
+"devkit_id": 154,
+"words": "Gordon setter",
+"parents": [
+1163
+],
+"parent_wnids": [
+"n02100399"
+]
+},
+{
+"cls": 215,
+"wnid": "n02101388",
+"devkit_id": 150,
+"words": "Brittany spaniel",
+"parents": [
+1164
+],
+"parent_wnids": [
+"n02101108"
+]
+},
+{
+"cls": 216,
+"wnid": "n02101556",
+"devkit_id": 94,
+"words": "clumber, clumber spaniel",
+"parents": [
+1164
+],
+"parent_wnids": [
+"n02101108"
+]
+},
+{
+"cls": 217,
+"wnid": "n02102040",
+"devkit_id": 5,
+"words": "English springer, English springer spaniel",
+"parents": [
+1166
+],
+"parent_wnids": [
+"n02101861"
+]
+},
+{
+"cls": 218,
+"wnid": "n02102177",
+"devkit_id": 19,
+"words": "Welsh springer spaniel",
+"parents": [
+1166
+],
+"parent_wnids": [
+"n02101861"
+]
+},
+{
+"cls": 219,
+"wnid": "n02102318",
+"devkit_id": 191,
+"words": "cocker spaniel, English cocker spaniel, cocker",
+"parents": [
+1164
+],
+"parent_wnids": [
+"n02101108"
+]
+},
+{
+"cls": 220,
+"wnid": "n02102480",
+"devkit_id": 196,
+"words": "Sussex spaniel",
+"parents": [
+1164
+],
+"parent_wnids": [
+"n02101108"
+]
+},
+{
+"cls": 221,
+"wnid": "n02102973",
+"devkit_id": 117,
+"words": "Irish water spaniel",
+"parents": [
+1165
+],
+"parent_wnids": [
+"n02102605"
+]
+},
+{
+"cls": 222,
+"wnid": "n02104029",
+"devkit_id": 141,
+"words": "kuvasz",
+"parents": [
+1185
+],
+"parent_wnids": [
+"n02103841"
+]
+},
+{
+"cls": 223,
+"wnid": "n02104365",
+"devkit_id": 68,
+"words": "schipperke",
+"parents": [
+1185
+],
+"parent_wnids": [
+"n02103841"
+]
+},
+{
+"cls": 224,
+"wnid": "n02105056",
+"devkit_id": 93,
+"words": "groenendael",
+"parents": [
+1184
+],
+"parent_wnids": [
+"n02104882"
+]
+},
+{
+"cls": 225,
+"wnid": "n02105162",
+"devkit_id": 51,
+"words": "malinois",
+"parents": [
+1184
+],
+"parent_wnids": [
+"n02104882"
+]
+},
+{
+"cls": 226,
+"wnid": "n02105251",
+"devkit_id": 208,
+"words": "briard",
+"parents": [
+1183
+],
+"parent_wnids": [
+"n02104523"
+]
+},
+{
+"cls": 227,
+"wnid": "n02105412",
+"devkit_id": 184,
+"words": "kelpie",
+"parents": [
+1183
+],
+"parent_wnids": [
+"n02104523"
+]
+},
+{
+"cls": 228,
+"wnid": "n02105505",
+"devkit_id": 97,
+"words": "komondor",
+"parents": [
+1183
+],
+"parent_wnids": [
+"n02104523"
+]
+},
+{
+"cls": 229,
+"wnid": "n02105641",
+"devkit_id": 29,
+"words": "Old English sheepdog, bobtail",
+"parents": [
+1183
+],
+"parent_wnids": [
+"n02104523"
+]
+},
+{
+"cls": 230,
+"wnid": "n02105855",
+"devkit_id": 171,
+"words": "Shetland sheepdog, Shetland sheep dog, Shetland",
+"parents": [
+1183
+],
+"parent_wnids": [
+"n02104523"
+]
+},
+{
+"cls": 231,
+"wnid": "n02106030",
+"devkit_id": 124,
+"words": "collie",
+"parents": [
+1183
+],
+"parent_wnids": [
+"n02104523"
+]
+},
+{
+"cls": 232,
+"wnid": "n02106166",
+"devkit_id": 128,
+"words": "Border collie",
+"parents": [
+1183
+],
+"parent_wnids": [
+"n02104523"
+]
+},
+{
+"cls": 233,
+"wnid": "n02106382",
+"devkit_id": 47,
+"words": "Bouvier des Flandres, Bouviers des Flandres",
+"parents": [
+1183
+],
+"parent_wnids": [
+"n02104523"
+]
+},
+{
+"cls": 234,
+"wnid": "n02106550",
+"devkit_id": 64,
+"words": "Rottweiler",
+"parents": [
+1183
+],
+"parent_wnids": [
+"n02104523"
+]
+},
+{
+"cls": 235,
+"wnid": "n02106662",
+"devkit_id": 211,
+"words": "German shepherd, German shepherd dog, German police dog, alsatian",
+"parents": [
+1183
+],
+"parent_wnids": [
+"n02104523"
+]
+},
+{
+"cls": 236,
+"wnid": "n02107142",
+"devkit_id": 112,
+"words": "Doberman, Doberman pinscher",
+"parents": [
+1186
+],
+"parent_wnids": [
+"n02106966"
+]
+},
+{
+"cls": 237,
+"wnid": "n02107312",
+"devkit_id": 187,
+"words": "miniature pinscher",
+"parents": [
+1186
+],
+"parent_wnids": [
+"n02106966"
+]
+},
+{
+"cls": 238,
+"wnid": "n02107574",
+"devkit_id": 114,
+"words": "Greater Swiss Mountain dog",
+"parents": [
+1188
+],
+"parent_wnids": [
+"n02107420"
+]
+},
+{
+"cls": 239,
+"wnid": "n02107683",
+"devkit_id": 86,
+"words": "Bernese mountain dog",
+"parents": [
+1188
+],
+"parent_wnids": [
+"n02107420"
+]
+},
+{
+"cls": 240,
+"wnid": "n02107908",
+"devkit_id": 115,
+"words": "Appenzeller",
+"parents": [
+1188
+],
+"parent_wnids": [
+"n02107420"
+]
+},
+{
+"cls": 241,
+"wnid": "n02108000",
+"devkit_id": 79,
+"words": "EntleBucher",
+"parents": [
+1188
+],
+"parent_wnids": [
+"n02107420"
+]
+},
+{
+"cls": 242,
+"wnid": "n02108089",
+"devkit_id": 130,
+"words": "boxer",
+"parents": [
+1182
+],
+"parent_wnids": [
+"n02103406"
+]
+},
+{
+"cls": 243,
+"wnid": "n02108422",
+"devkit_id": 140,
+"words": "bull mastiff",
+"parents": [
+1182
+],
+"parent_wnids": [
+"n02103406"
+]
+},
+{
+"cls": 244,
+"wnid": "n02108551",
+"devkit_id": 110,
+"words": "Tibetan mastiff",
+"parents": [
+1189
+],
+"parent_wnids": [
+"n02108254"
+]
+},
+{
+"cls": 245,
+"wnid": "n02108915",
+"devkit_id": 82,
+"words": "French bulldog",
+"parents": [
+1190
+],
+"parent_wnids": [
+"n02108672"
+]
+},
+{
+"cls": 246,
+"wnid": "n02109047",
+"devkit_id": 17,
+"words": "Great Dane",
+"parents": [
+1182
+],
+"parent_wnids": [
+"n02103406"
+]
+},
+{
+"cls": 247,
+"wnid": "n02109525",
+"devkit_id": 177,
+"words": "Saint Bernard, St Bernard",
+"parents": [
+1182
+],
+"parent_wnids": [
+"n02103406"
+]
+},
+{
+"cls": 248,
+"wnid": "n02109961",
+"devkit_id": 149,
+"words": "Eskimo dog, husky",
+"parents": [
+1182
+],
+"parent_wnids": [
+"n02103406"
+]
+},
+{
+"cls": 249,
+"wnid": "n02110063",
+"devkit_id": 15,
+"words": "malamute, malemute, Alaskan malamute",
+"parents": [
+1187
+],
+"parent_wnids": [
+"n02109811"
+]
+},
+{
+"cls": 250,
+"wnid": "n02110185",
+"devkit_id": 3,
+"words": "Siberian husky",
+"parents": [
+1187
+],
+"parent_wnids": [
+"n02109811"
+]
+},
+{
+"cls": 251,
+"wnid": "n02110341",
+"devkit_id": 41,
+"words": "dalmatian, coach dog, carriage dog",
+"parents": [
+1159
+],
+"parent_wnids": [
+"n02084071"
+]
+},
+{
+"cls": 252,
+"wnid": "n02110627",
+"devkit_id": 127,
+"words": "affenpinscher, monkey pinscher, monkey dog",
+"parents": [
+1186
+],
+"parent_wnids": [
+"n02106966"
+]
+},
+{
+"cls": 253,
+"wnid": "n02110806",
+"devkit_id": 84,
+"words": "basenji",
+"parents": [
+1159
+],
+"parent_wnids": [
+"n02084071"
+]
+},
+{
+"cls": 254,
+"wnid": "n02110958",
+"devkit_id": 143,
+"words": "pug, pug-dog",
+"parents": [
+1159
+],
+"parent_wnids": [
+"n02084071"
+]
+},
+{
+"cls": 255,
+"wnid": "n02111129",
+"devkit_id": 133,
+"words": "Leonberg",
+"parents": [
+1159
+],
+"parent_wnids": [
+"n02084071"
+]
+},
+{
+"cls": 256,
+"wnid": "n02111277",
+"devkit_id": 60,
+"words": "Newfoundland, Newfoundland dog",
+"parents": [
+1159
+],
+"parent_wnids": [
+"n02084071"
+]
+},
+{
+"cls": 257,
+"wnid": "n02111500",
+"devkit_id": 172,
+"words": "Great Pyrenees",
+"parents": [
+1159
+],
+"parent_wnids": [
+"n02084071"
+]
+},
+{
+"cls": 258,
+"wnid": "n02111889",
+"devkit_id": 179,
+"words": "Samoyed, Samoyede",
+"parents": [
+1191
+],
+"parent_wnids": [
+"n02111626"
+]
+},
+{
+"cls": 259,
+"wnid": "n02112018",
+"devkit_id": 118,
+"words": "Pomeranian",
+"parents": [
+1191
+],
+"parent_wnids": [
+"n02111626"
+]
+},
+{
+"cls": 260,
+"wnid": "n02112137",
+"devkit_id": 168,
+"words": "chow, chow chow",
+"parents": [
+1191
+],
+"parent_wnids": [
+"n02111626"
+]
+},
+{
+"cls": 261,
+"wnid": "n02112350",
+"devkit_id": 148,
+"words": "keeshond",
+"parents": [
+1191
+],
+"parent_wnids": [
+"n02111626"
+]
+},
+{
+"cls": 262,
+"wnid": "n02112706",
+"devkit_id": 70,
+"words": "Brabancon griffon",
+"parents": [
+1181
+],
+"parent_wnids": [
+"n02112497"
+]
+},
+{
+"cls": 263,
+"wnid": "n02113023",
+"devkit_id": 197,
+"words": "Pembroke, Pembroke Welsh corgi",
+"parents": [
+1179
+],
+"parent_wnids": [
+"n02112826"
+]
+},
+{
+"cls": 264,
+"wnid": "n02113186",
+"devkit_id": 50,
+"words": "Cardigan, Cardigan Welsh corgi",
+"parents": [
+1179
+],
+"parent_wnids": [
+"n02112826"
+]
+},
+{
+"cls": 265,
+"wnid": "n02113624",
+"devkit_id": 106,
+"words": "toy poodle",
+"parents": [
+1180
+],
+"parent_wnids": [
+"n02113335"
+]
+},
+{
+"cls": 266,
+"wnid": "n02113712",
+"devkit_id": 49,
+"words": "miniature poodle",
+"parents": [
+1180
+],
+"parent_wnids": [
+"n02113335"
+]
+},
+{
+"cls": 267,
+"wnid": "n02113799",
+"devkit_id": 151,
+"words": "standard poodle",
+"parents": [
+1180
+],
+"parent_wnids": [
+"n02113335"
+]
+},
+{
+"cls": 268,
+"wnid": "n02113978",
+"devkit_id": 46,
+"words": "Mexican hairless",
+"parents": [
+1159
+],
+"parent_wnids": [
+"n02084071"
+]
+},
+{
+"cls": 269,
+"wnid": "n02114367",
+"devkit_id": 205,
+"words": "timber wolf, grey wolf, gray wolf, Canis lupus",
+"parents": [
+1228
+],
+"parent_wnids": [
+"n02114100"
+]
+},
+{
+"cls": 270,
+"wnid": "n02114548",
+"devkit_id": 102,
+"words": "white wolf, Arctic wolf, Canis lupus tundrarum",
+"parents": [
+1228
+],
+"parent_wnids": [
+"n02114100"
+]
+},
+{
+"cls": 271,
+"wnid": "n02114712",
+"devkit_id": 28,
+"words": "red wolf, maned wolf, Canis rufus, Canis niger",
+"parents": [
+1228
+],
+"parent_wnids": [
+"n02114100"
+]
+},
+{
+"cls": 272,
+"wnid": "n02114855",
+"devkit_id": 58,
+"words": "coyote, prairie wolf, brush wolf, Canis latrans",
+"parents": [
+1228
+],
+"parent_wnids": [
+"n02114100"
+]
+},
+{
+"cls": 273,
+"wnid": "n02115641",
+"devkit_id": 155,
+"words": "dingo, warrigal, warragal, Canis dingo",
+"parents": [
+1226
+],
+"parent_wnids": [
+"n02115335"
+]
+},
+{
+"cls": 274,
+"wnid": "n02115913",
+"devkit_id": 136,
+"words": "dhole, Cuon alpinus",
+"parents": [
+1226
+],
+"parent_wnids": [
+"n02115335"
+]
+},
+{
+"cls": 275,
+"wnid": "n02116738",
+"devkit_id": 202,
+"words": "African hunting dog, hyena dog, Cape hunting dog, Lycaon pictus",
+"parents": [
+1226
+],
+"parent_wnids": [
+"n02115335"
+]
+},
+{
+"cls": 276,
+"wnid": "n02117135",
+"devkit_id": 34,
+"words": "hyena, hyaena",
+"parents": [
+1225
+],
+"parent_wnids": [
+"n02083346"
+]
+},
+{
+"cls": 277,
+"wnid": "n02119022",
+"devkit_id": 62,
+"words": "red fox, Vulpes vulpes",
+"parents": [
+1227
+],
+"parent_wnids": [
+"n02118333"
+]
+},
+{
+"cls": 278,
+"wnid": "n02119789",
+"devkit_id": 1,
+"words": "kit fox, Vulpes macrotis",
+"parents": [
+1227
+],
+"parent_wnids": [
+"n02118333"
+]
+},
+{
+"cls": 279,
+"wnid": "n02120079",
+"devkit_id": 159,
+"words": "Arctic fox, white fox, Alopex lagopus",
+"parents": [
+1227
+],
+"parent_wnids": [
+"n02118333"
+]
+},
+{
+"cls": 280,
+"wnid": "n02120505",
+"devkit_id": 67,
+"words": "grey fox, gray fox, Urocyon cinereoargenteus",
+"parents": [
+1227
+],
+"parent_wnids": [
+"n02118333"
+]
+},
+{
+"cls": 281,
+"wnid": "n02123045",
+"devkit_id": 174,
+"words": "tabby, tabby cat",
+"parents": [
+1158
+],
+"parent_wnids": [
+"n02121808"
+]
+},
+{
+"cls": 282,
+"wnid": "n02123159",
+"devkit_id": 55,
+"words": "tiger cat",
+"parents": [
+1158
+],
+"parent_wnids": [
+"n02121808"
+]
+},
+{
+"cls": 283,
+"wnid": "n02123394",
+"devkit_id": 10,
+"words": "Persian cat",
+"parents": [
+1158
+],
+"parent_wnids": [
+"n02121808"
+]
+},
+{
+"cls": 284,
+"wnid": "n02123597",
+"devkit_id": 95,
+"words": "Siamese cat, Siamese",
+"parents": [
+1158
+],
+"parent_wnids": [
+"n02121808"
+]
+},
+{
+"cls": 285,
+"wnid": "n02124075",
+"devkit_id": 8,
+"words": "Egyptian cat",
+"parents": [
+1158
+],
+"parent_wnids": [
+"n02121808"
+]
+},
+{
+"cls": 286,
+"wnid": "n02125311",
+"devkit_id": 11,
+"words": "cougar, puma, catamount, mountain lion, painter, panther, Felis concolor",
+"parents": [
+1231
+],
+"parent_wnids": [
+"n02124623"
+]
+},
+{
+"cls": 287,
+"wnid": "n02127052",
+"devkit_id": 201,
+"words": "lynx, catamount",
+"parents": [
+1231
+],
+"parent_wnids": [
+"n02124623"
+]
+},
+{
+"cls": 288,
+"wnid": "n02128385",
+"devkit_id": 85,
+"words": "leopard, Panthera pardus",
+"parents": [
+1232
+],
+"parent_wnids": [
+"n02127808"
+]
+},
+{
+"cls": 289,
+"wnid": "n02128757",
+"devkit_id": 153,
+"words": "snow leopard, ounce, Panthera uncia",
+"parents": [
+1232
+],
+"parent_wnids": [
+"n02127808"
+]
+},
+{
+"cls": 290,
+"wnid": "n02128925",
+"devkit_id": 30,
+"words": "jaguar, panther, Panthera onca, Felis onca",
+"parents": [
+1232
+],
+"parent_wnids": [
+"n02127808"
+]
+},
+{
+"cls": 291,
+"wnid": "n02129165",
+"devkit_id": 190,
+"words": "lion, king of beasts, Panthera leo",
+"parents": [
+1232
+],
+"parent_wnids": [
+"n02127808"
+]
+},
+{
+"cls": 292,
+"wnid": "n02129604",
+"devkit_id": 76,
+"words": "tiger, Panthera tigris",
+"parents": [
+1232
+],
+"parent_wnids": [
+"n02127808"
+]
+},
+{
+"cls": 293,
+"wnid": "n02130308",
+"devkit_id": 206,
+"words": "cheetah, chetah, Acinonyx jubatus",
+"parents": [
+1232
+],
+"parent_wnids": [
+"n02127808"
+]
+},
+{
+"cls": 294,
+"wnid": "n02132136",
+"devkit_id": 61,
+"words": "brown bear, bruin, Ursus arctos",
+"parents": [
+1221
+],
+"parent_wnids": [
+"n02131653"
+]
+},
+{
+"cls": 295,
+"wnid": "n02133161",
+"devkit_id": 163,
+"words": "American black bear, black bear, Ursus americanus, Euarctos americanus",
+"parents": [
+1221
+],
+"parent_wnids": [
+"n02131653"
+]
+},
+{
+"cls": 296,
+"wnid": "n02134084",
+"devkit_id": 103,
+"words": "ice bear, polar bear, Ursus Maritimus, Thalarctos maritimus",
+"parents": [
+1221
+],
+"parent_wnids": [
+"n02131653"
+]
+},
+{
+"cls": 297,
+"wnid": "n02134418",
+"devkit_id": 209,
+"words": "sloth bear, Melursus ursinus, Ursus ursinus",
+"parents": [
+1221
+],
+"parent_wnids": [
+"n02131653"
+]
+},
+{
+"cls": 298,
+"wnid": "n02137549",
+"devkit_id": 74,
+"words": "mongoose",
+"parents": [
+1224
+],
+"parent_wnids": [
+"n02134971"
+]
+},
+{
+"cls": 299,
+"wnid": "n02138441",
+"devkit_id": 35,
+"words": "meerkat, mierkat",
+"parents": [
+1224
+],
+"parent_wnids": [
+"n02134971"
+]
+},
+{
+"cls": 300,
+"wnid": "n02165105",
+"devkit_id": 621,
+"words": "tiger beetle",
+"parents": [
+1132
+],
+"parent_wnids": [
+"n02164464"
+]
+},
+{
+"cls": 301,
+"wnid": "n02165456",
+"devkit_id": 622,
+"words": "ladybug, ladybeetle, lady beetle, ladybird, ladybird beetle",
+"parents": [
+1132
+],
+"parent_wnids": [
+"n02164464"
+]
+},
+{
+"cls": 302,
+"wnid": "n02167151",
+"devkit_id": 623,
+"words": "ground beetle, carabid beetle",
+"parents": [
+1132
+],
+"parent_wnids": [
+"n02164464"
+]
+},
+{
+"cls": 303,
+"wnid": "n02168699",
+"devkit_id": 624,
+"words": "long-horned beetle, longicorn, longicorn beetle",
+"parents": [
+1132
+],
+"parent_wnids": [
+"n02164464"
+]
+},
+{
+"cls": 304,
+"wnid": "n02169497",
+"devkit_id": 625,
+"words": "leaf beetle, chrysomelid",
+"parents": [
+1132
+],
+"parent_wnids": [
+"n02164464"
+]
+},
+{
+"cls": 305,
+"wnid": "n02172182",
+"devkit_id": 626,
+"words": "dung beetle",
+"parents": [
+1134
+],
+"parent_wnids": [
+"n02171869"
+]
+},
+{
+"cls": 306,
+"wnid": "n02174001",
+"devkit_id": 627,
+"words": "rhinoceros beetle",
+"parents": [
+1134
+],
+"parent_wnids": [
+"n02171869"
+]
+},
+{
+"cls": 307,
+"wnid": "n02177972",
+"devkit_id": 628,
+"words": "weevil",
+"parents": [
+1132
+],
+"parent_wnids": [
+"n02164464"
+]
+},
+{
+"cls": 308,
+"wnid": "n02190166",
+"devkit_id": 629,
+"words": "fly",
+"parents": [
+1135
+],
+"parent_wnids": [
+"n02188699"
+]
+},
+{
+"cls": 309,
+"wnid": "n02206856",
+"devkit_id": 630,
+"words": "bee",
+"parents": [
+1136
+],
+"parent_wnids": [
+"n02206270"
+]
+},
+{
+"cls": 310,
+"wnid": "n02219486",
+"devkit_id": 224,
+"words": "ant, emmet, pismire",
+"parents": [
+1136
+],
+"parent_wnids": [
+"n02206270"
+]
+},
+{
+"cls": 311,
+"wnid": "n02226429",
+"devkit_id": 631,
+"words": "grasshopper, hopper",
+"parents": [
+1137
+],
+"parent_wnids": [
+"n02226183"
+]
+},
+{
+"cls": 312,
+"wnid": "n02229544",
+"devkit_id": 632,
+"words": "cricket",
+"parents": [
+1137
+],
+"parent_wnids": [
+"n02226183"
+]
+},
+{
+"cls": 313,
+"wnid": "n02231487",
+"devkit_id": 633,
+"words": "walking stick, walkingstick, stick insect",
+"parents": [
+1138
+],
+"parent_wnids": [
+"n02231052"
+]
+},
+{
+"cls": 314,
+"wnid": "n02233338",
+"devkit_id": 634,
+"words": "cockroach, roach",
+"parents": [
+1139
+],
+"parent_wnids": [
+"n02232951"
+]
+},
+{
+"cls": 315,
+"wnid": "n02236044",
+"devkit_id": 635,
+"words": "mantis, mantid",
+"parents": [
+1139
+],
+"parent_wnids": [
+"n02232951"
+]
+},
+{
+"cls": 316,
+"wnid": "n02256656",
+"devkit_id": 636,
+"words": "cicada, cicala",
+"parents": [
+1140
+],
+"parent_wnids": [
+"n02246011"
+]
+},
+{
+"cls": 317,
+"wnid": "n02259212",
+"devkit_id": 637,
+"words": "leafhopper",
+"parents": [
+1140
+],
+"parent_wnids": [
+"n02246011"
+]
+},
+{
+"cls": 318,
+"wnid": "n02264363",
+"devkit_id": 638,
+"words": "lacewing, lacewing fly",
+"parents": [
+1141
+],
+"parent_wnids": [
+"n02263378"
+]
+},
+{
+"cls": 319,
+"wnid": "n02268443",
+"devkit_id": 639,
+"words": "dragonfly, darning needle, devil's darning needle, sewing needle, snake feeder, snake doctor, mosquito hawk, skeeter hawk",
+"parents": [
+1142
+],
+"parent_wnids": [
+"n02268148"
+]
+},
+{
+"cls": 320,
+"wnid": "n02268853",
+"devkit_id": 640,
+"words": "damselfly",
+"parents": [
+1142
+],
+"parent_wnids": [
+"n02268148"
+]
+},
+{
+"cls": 321,
+"wnid": "n02276258",
+"devkit_id": 641,
+"words": "admiral",
+"parents": [
+1145
+],
+"parent_wnids": [
+"n02274822"
+]
+},
+{
+"cls": 322,
+"wnid": "n02277742",
+"devkit_id": 642,
+"words": "ringlet, ringlet butterfly",
+"parents": [
+1144
+],
+"parent_wnids": [
+"n02274259"
+]
+},
+{
+"cls": 323,
+"wnid": "n02279972",
+"devkit_id": 643,
+"words": "monarch, monarch butterfly, milkweed butterfly, Danaus plexippus",
+"parents": [
+1146
+],
+"parent_wnids": [
+"n02279637"
+]
+},
+{
+"cls": 324,
+"wnid": "n02280649",
+"devkit_id": 644,
+"words": "cabbage butterfly",
+"parents": [
+1147
+],
+"parent_wnids": [
+"n02280458"
+]
+},
+{
+"cls": 325,
+"wnid": "n02281406",
+"devkit_id": 645,
+"words": "sulphur butterfly, sulfur butterfly",
+"parents": [
+1144
+],
+"parent_wnids": [
+"n02274259"
+]
+},
+{
+"cls": 326,
+"wnid": "n02281787",
+"devkit_id": 646,
+"words": "lycaenid, lycaenid butterfly",
+"parents": [
+1144
+],
+"parent_wnids": [
+"n02274259"
+]
+},
+{
+"cls": 327,
+"wnid": "n02317335",
+"devkit_id": 225,
+"words": "starfish, sea star",
+"parents": [
+1156
+],
+"parent_wnids": [
+"n02316707"
+]
+},
+{
+"cls": 328,
+"wnid": "n02319095",
+"devkit_id": 657,
+"words": "sea urchin",
+"parents": [
+1156
+],
+"parent_wnids": [
+"n02316707"
+]
+},
+{
+"cls": 329,
+"wnid": "n02321529",
+"devkit_id": 658,
+"words": "sea cucumber, holothurian",
+"parents": [
+1156
+],
+"parent_wnids": [
+"n02316707"
+]
+},
+{
+"cls": 330,
+"wnid": "n02325366",
+"devkit_id": 188,
+"words": "wood rabbit, cottontail, cottontail rabbit",
+"parents": [
+1208
+],
+"parent_wnids": [
+"n02324045"
+]
+},
+{
+"cls": 331,
+"wnid": "n02326432",
+"devkit_id": 129,
+"words": "hare",
+"parents": [
+1207
+],
+"parent_wnids": [
+"n02323902"
+]
+},
+{
+"cls": 332,
+"wnid": "n02328150",
+"devkit_id": 164,
+"words": "Angora, Angora rabbit",
+"parents": [
+1208
+],
+"parent_wnids": [
+"n02324045"
+]
+},
+{
+"cls": 333,
+"wnid": "n02342885",
+"devkit_id": 157,
+"words": "hamster",
+"parents": [
+1264
+],
+"parent_wnids": [
+"n02329401"
+]
+},
+{
+"cls": 334,
+"wnid": "n02346627",
+"devkit_id": 13,
+"words": "porcupine, hedgehog",
+"parents": [
+1264
+],
+"parent_wnids": [
+"n02329401"
+]
+},
+{
+"cls": 335,
+"wnid": "n02356798",
+"devkit_id": 53,
+"words": "fox squirrel, eastern fox squirrel, Sciurus niger",
+"parents": [
+1267
+],
+"parent_wnids": [
+"n02355477"
+]
+},
+{
+"cls": 336,
+"wnid": "n02361337",
+"devkit_id": 183,
+"words": "marmot",
+"parents": [
+1264
+],
+"parent_wnids": [
+"n02329401"
+]
+},
+{
+"cls": 337,
+"wnid": "n02363005",
+"devkit_id": 195,
+"words": "beaver",
+"parents": [
+1264
+],
+"parent_wnids": [
+"n02329401"
+]
+},
+{
+"cls": 338,
+"wnid": "n02364673",
+"devkit_id": 101,
+"words": "guinea pig, Cavia cobaya",
+"parents": [
+1265
+],
+"parent_wnids": [
+"n02364520"
+]
+},
+{
+"cls": 339,
+"wnid": "n02389026",
+"devkit_id": 39,
+"words": "sorrel",
+"parents": [
+1246
+],
+"parent_wnids": [
+"n02374451"
+]
+},
+{
+"cls": 340,
+"wnid": "n02391049",
+"devkit_id": 80,
+"words": "zebra",
+"parents": [
+1245
+],
+"parent_wnids": [
+"n02374149"
+]
+},
+{
+"cls": 341,
+"wnid": "n02395406",
+"devkit_id": 147,
+"words": "hog, pig, grunter, squealer, Sus scrofa",
+"parents": [
+1260
+],
+"parent_wnids": [
+"n02395003"
+]
+},
+{
+"cls": 342,
+"wnid": "n02396427",
+"devkit_id": 78,
+"words": "wild boar, boar, Sus scrofa",
+"parents": [
+1260
+],
+"parent_wnids": [
+"n02395003"
+]
+},
+{
+"cls": 343,
+"wnid": "n02397096",
+"devkit_id": 120,
+"words": "warthog",
+"parents": [
+1260
+],
+"parent_wnids": [
+"n02395003"
+]
+},
+{
+"cls": 344,
+"wnid": "n02398521",
+"devkit_id": 167,
+"words": "hippopotamus, hippo, river horse, Hippopotamus amphibius",
+"parents": [
+1247
+],
+"parent_wnids": [
+"n02394477"
+]
+},
+{
+"cls": 345,
+"wnid": "n02403003",
+"devkit_id": 108,
+"words": "ox",
+"parents": [
+1259
+],
+"parent_wnids": [
+"n02402425"
+]
+},
+{
+"cls": 346,
+"wnid": "n02408429",
+"devkit_id": 162,
+"words": "water buffalo, water ox, Asiatic buffalo, Bubalus bubalis",
+"parents": [
+1257
+],
+"parent_wnids": [
+"n02407959"
+]
+},
+{
+"cls": 347,
+"wnid": "n02410509",
+"devkit_id": 165,
+"words": "bison",
+"parents": [
+1250
+],
+"parent_wnids": [
+"n02401031"
+]
+},
+{
+"cls": 348,
+"wnid": "n02412080",
+"devkit_id": 81,
+"words": "ram, tup",
+"parents": [
+1251
+],
+"parent_wnids": [
+"n02411705"
+]
+},
+{
+"cls": 349,
+"wnid": "n02415577",
+"devkit_id": 52,
+"words": "bighorn, bighorn sheep, cimarron, Rocky Mountain bighorn, Rocky Mountain sheep, Ovis canadensis",
+"parents": [
+1254
+],
+"parent_wnids": [
+"n02415435"
+]
+},
+{
+"cls": 350,
+"wnid": "n02417914",
+"devkit_id": 9,
+"words": "ibex, Capra ibex",
+"parents": [
+1256
+],
+"parent_wnids": [
+"n02417534"
+]
+},
+{
+"cls": 351,
+"wnid": "n02422106",
+"devkit_id": 65,
+"words": "hartebeest",
+"parents": [
+1252
+],
+"parent_wnids": [
+"n02419796"
+]
+},
+{
+"cls": 352,
+"wnid": "n02422699",
+"devkit_id": 57,
+"words": "impala, Aepyceros melampus",
+"parents": [
+1252
+],
+"parent_wnids": [
+"n02419796"
+]
+},
+{
+"cls": 353,
+"wnid": "n02423022",
+"devkit_id": 12,
+"words": "gazelle",
+"parents": [
+1252
+],
+"parent_wnids": [
+"n02419796"
+]
+},
+{
+"cls": 354,
+"wnid": "n02437312",
+"devkit_id": 121,
+"words": "Arabian camel, dromedary, Camelus dromedarius",
+"parents": [
+1248
+],
+"parent_wnids": [
+"n02437136"
+]
+},
+{
+"cls": 355,
+"wnid": "n02437616",
+"devkit_id": 186,
+"words": "llama",
+"parents": [
+1247
+],
+"parent_wnids": [
+"n02394477"
+]
+},
+{
+"cls": 356,
+"wnid": "n02441942",
+"devkit_id": 48,
+"words": "weasel",
+"parents": [
+1222
+],
+"parent_wnids": [
+"n02441326"
+]
+},
+{
+"cls": 357,
+"wnid": "n02442845",
+"devkit_id": 23,
+"words": "mink",
+"parents": [
+1222
+],
+"parent_wnids": [
+"n02441326"
+]
+},
+{
+"cls": 358,
+"wnid": "n02443114",
+"devkit_id": 182,
+"words": "polecat, fitch, foulmart, foumart, Mustela putorius",
+"parents": [
+1222
+],
+"parent_wnids": [
+"n02441326"
+]
+},
+{
+"cls": 359,
+"wnid": "n02443484",
+"devkit_id": 40,
+"words": "black-footed ferret, ferret, Mustela nigripes",
+"parents": [
+1222
+],
+"parent_wnids": [
+"n02441326"
+]
+},
+{
+"cls": 360,
+"wnid": "n02444819",
+"devkit_id": 212,
+"words": "otter",
+"parents": [
+1222
+],
+"parent_wnids": [
+"n02441326"
+]
+},
+{
+"cls": 361,
+"wnid": "n02445715",
+"devkit_id": 44,
+"words": "skunk, polecat, wood pussy",
+"parents": [
+1222
+],
+"parent_wnids": [
+"n02441326"
+]
+},
+{
+"cls": 362,
+"wnid": "n02447366",
+"devkit_id": 16,
+"words": "badger",
+"parents": [
+1222
+],
+"parent_wnids": [
+"n02441326"
+]
+},
+{
+"cls": 363,
+"wnid": "n02454379",
+"devkit_id": 178,
+"words": "armadillo",
+"parents": [
+1261
+],
+"parent_wnids": [
+"n02453611"
+]
+},
+{
+"cls": 364,
+"wnid": "n02457408",
+"devkit_id": 38,
+"words": "three-toed sloth, ai, Bradypus tridactylus",
+"parents": [
+1262
+],
+"parent_wnids": [
+"n02456962"
+]
+},
+{
+"cls": 365,
+"wnid": "n02480495",
+"devkit_id": 83,
+"words": "orangutan, orang, orangutang, Pongo pygmaeus",
+"parents": [
+1213
+],
+"parent_wnids": [
+"n02480153"
+]
+},
+{
+"cls": 366,
+"wnid": "n02480855",
+"devkit_id": 104,
+"words": "gorilla, Gorilla gorilla",
+"parents": [
+1213
+],
+"parent_wnids": [
+"n02480153"
+]
+},
+{
+"cls": 367,
+"wnid": "n02481823",
+"devkit_id": 96,
+"words": "chimpanzee, chimp, Pan troglodytes",
+"parents": [
+1213
+],
+"parent_wnids": [
+"n02480153"
+]
+},
+{
+"cls": 368,
+"wnid": "n02483362",
+"devkit_id": 185,
+"words": "gibbon, Hylobates lar",
+"parents": [
+1214
+],
+"parent_wnids": [
+"n02483092"
+]
+},
+{
+"cls": 369,
+"wnid": "n02483708",
+"devkit_id": 122,
+"words": "siamang, Hylobates syndactylus, Symphalangus syndactylus",
+"parents": [
+1214
+],
+"parent_wnids": [
+"n02483092"
+]
+},
+{
+"cls": 370,
+"wnid": "n02484975",
+"devkit_id": 73,
+"words": "guenon, guenon monkey",
+"parents": [
+1217
+],
+"parent_wnids": [
+"n02484473"
+]
+},
+{
+"cls": 371,
+"wnid": "n02486261",
+"devkit_id": 135,
+"words": "patas, hussar monkey, Erythrocebus patas",
+"parents": [
+1217
+],
+"parent_wnids": [
+"n02484473"
+]
+},
+{
+"cls": 372,
+"wnid": "n02486410",
+"devkit_id": 137,
+"words": "baboon",
+"parents": [
+1217
+],
+"parent_wnids": [
+"n02484473"
+]
+},
+{
+"cls": 373,
+"wnid": "n02487347",
+"devkit_id": 138,
+"words": "macaque",
+"parents": [
+1217
+],
+"parent_wnids": [
+"n02484473"
+]
+},
+{
+"cls": 374,
+"wnid": "n02488291",
+"devkit_id": 203,
+"words": "langur",
+"parents": [
+1217
+],
+"parent_wnids": [
+"n02484473"
+]
+},
+{
+"cls": 375,
+"wnid": "n02488702",
+"devkit_id": 54,
+"words": "colobus, colobus monkey",
+"parents": [
+1217
+],
+"parent_wnids": [
+"n02484473"
+]
+},
+{
+"cls": 376,
+"wnid": "n02489166",
+"devkit_id": 100,
+"words": "proboscis monkey, Nasalis larvatus",
+"parents": [
+1217
+],
+"parent_wnids": [
+"n02484473"
+]
+},
+{
+"cls": 377,
+"wnid": "n02490219",
+"devkit_id": 175,
+"words": "marmoset",
+"parents": [
+1216
+],
+"parent_wnids": [
+"n02489589"
+]
+},
+{
+"cls": 378,
+"wnid": "n02492035",
+"devkit_id": 142,
+"words": "capuchin, ringtail, Cebus capucinus",
+"parents": [
+1216
+],
+"parent_wnids": [
+"n02489589"
+]
+},
+{
+"cls": 379,
+"wnid": "n02492660",
+"devkit_id": 166,
+"words": "howler monkey, howler",
+"parents": [
+1216
+],
+"parent_wnids": [
+"n02489589"
+]
+},
+{
+"cls": 380,
+"wnid": "n02493509",
+"devkit_id": 37,
+"words": "titi, titi monkey",
+"parents": [
+1216
+],
+"parent_wnids": [
+"n02489589"
+]
+},
+{
+"cls": 381,
+"wnid": "n02493793",
+"devkit_id": 111,
+"words": "spider monkey, Ateles geoffroyi",
+"parents": [
+1216
+],
+"parent_wnids": [
+"n02489589"
+]
+},
+{
+"cls": 382,
+"wnid": "n02494079",
+"devkit_id": 92,
+"words": "squirrel monkey, Saimiri sciureus",
+"parents": [
+1216
+],
+"parent_wnids": [
+"n02489589"
+]
+},
+{
+"cls": 383,
+"wnid": "n02497673",
+"devkit_id": 199,
+"words": "Madagascar cat, ring-tailed lemur, Lemur catta",
+"parents": [
+1210
+],
+"parent_wnids": [
+"n02496913"
+]
+},
+{
+"cls": 384,
+"wnid": "n02500267",
+"devkit_id": 75,
+"words": "indri, indris, Indri indri, Indri brevicaudatus",
+"parents": [
+1210
+],
+"parent_wnids": [
+"n02496913"
+]
+},
+{
+"cls": 385,
+"wnid": "n02504013",
+"devkit_id": 194,
+"words": "Indian elephant, Elephas maximus",
+"parents": [
+1219
+],
+"parent_wnids": [
+"n02503517"
+]
+},
+{
+"cls": 386,
+"wnid": "n02504458",
+"devkit_id": 24,
+"words": "African elephant, Loxodonta africana",
+"parents": [
+1219
+],
+"parent_wnids": [
+"n02503517"
+]
+},
+{
+"cls": 387,
+"wnid": "n02509815",
+"devkit_id": 7,
+"words": "lesser panda, red panda, panda, bear cat, cat bear, Ailurus fulgens",
+"parents": [
+1223
+],
+"parent_wnids": [
+"n02507649"
+]
+},
+{
+"cls": 388,
+"wnid": "n02510455",
+"devkit_id": 169,
+"words": "giant panda, panda, panda bear, coon bear, Ailuropoda melanoleuca",
+"parents": [
+1223
+],
+"parent_wnids": [
+"n02507649"
+]
+},
+{
+"cls": 389,
+"wnid": "n02514041",
+"devkit_id": 447,
+"words": "barracouta, snoek",
+"parents": [
+1372
+],
+"parent_wnids": [
+"n02512938"
+]
+},
+{
+"cls": 390,
+"wnid": "n02526121",
+"devkit_id": 451,
+"words": "eel",
+"parents": [
+1376
+],
+"parent_wnids": [
+"n01428580"
+]
+},
+{
+"cls": 391,
+"wnid": "n02536864",
+"devkit_id": 448,
+"words": "coho, cohoe, coho salmon, blue jack, silver salmon, Oncorhynchus kisutch",
+"parents": [
+1373
+],
+"parent_wnids": [
+"n02534734"
+]
+},
+{
+"cls": 392,
+"wnid": "n02606052",
+"devkit_id": 452,
+"words": "rock beauty, Holocanthus tricolor",
+"parents": [
+1382
+],
+"parent_wnids": [
+"n02605316"
+]
+},
+{
+"cls": 393,
+"wnid": "n02607072",
+"devkit_id": 453,
+"words": "anemone fish",
+"parents": [
+1383
+],
+"parent_wnids": [
+"n02606384"
+]
+},
+{
+"cls": 394,
+"wnid": "n02640242",
+"devkit_id": 456,
+"words": "sturgeon",
+"parents": [
+1387
+],
+"parent_wnids": [
+"n02638596"
+]
+},
+{
+"cls": 395,
+"wnid": "n02641379",
+"devkit_id": 457,
+"words": "gar, garfish, garpike, billfish, Lepisosteus osseus",
+"parents": [
+1387
+],
+"parent_wnids": [
+"n02638596"
+]
+},
+{
+"cls": 396,
+"wnid": "n02643566",
+"devkit_id": 454,
+"words": "lionfish",
+"parents": [
+1385
+],
+"parent_wnids": [
+"n02642644"
+]
+},
+{
+"cls": 397,
+"wnid": "n02655020",
+"devkit_id": 455,
+"words": "puffer, pufferfish, blowfish, globefish",
+"parents": [
+1386
+],
+"parent_wnids": [
+"n02652668"
+]
+},
+{
+"cls": 398,
+"wnid": "n02666196",
+"devkit_id": 547,
+"words": "abacus",
+"parents": [
+1455
+],
+"parent_wnids": [
+"n02938886"
+]
+},
+{
+"cls": 399,
+"wnid": "n02667093",
+"devkit_id": 853,
+"words": "abaya",
+"parents": [
+1773
+],
+"parent_wnids": [
+"n04097866"
+]
+},
+{
+"cls": 400,
+"wnid": "n02669723",
+"devkit_id": 896,
+"words": "academic gown, academic robe, judge's robe",
+"parents": [
+1758
+],
+"parent_wnids": [
+"n03450516"
+]
+},
+{
+"cls": 401,
+"wnid": "n02672831",
+"devkit_id": 223,
+"words": "accordion, piano accordion, squeeze box",
+"parents": [
+1392,
+1401
+],
+"parent_wnids": [
+"n03614532",
+"n03393324"
+]
+},
+{
+"cls": 402,
+"wnid": "n02676566",
+"devkit_id": 345,
+"words": "acoustic guitar",
+"parents": [
+1398
+],
+"parent_wnids": [
+"n03467517"
+]
+},
+{
+"cls": 403,
+"wnid": "n02687172",
+"devkit_id": 246,
+"words": "aircraft carrier, carrier, flattop, attack aircraft carrier",
+"parents": [
+1638
+],
+"parent_wnids": [
+"n04552696"
+]
+},
+{
+"cls": 404,
+"wnid": "n02690373",
+"devkit_id": 230,
+"words": "airliner",
+"parents": [
+1626
+],
+"parent_wnids": [
+"n02691156"
+]
+},
+{
+"cls": 405,
+"wnid": "n02692877",
+"devkit_id": 232,
+"words": "airship, dirigible",
+"parents": [
+1627
+],
+"parent_wnids": [
+"n03666917"
+]
+},
+{
+"cls": 406,
+"wnid": "n02699494",
+"devkit_id": 677,
+"words": "altar",
+"parents": [
+1678
+],
+"parent_wnids": [
+"n04341686"
+]
+},
+{
+"cls": 407,
+"wnid": "n02701002",
+"devkit_id": 265,
+"words": "ambulance",
+"parents": [
+1549
+],
+"parent_wnids": [
+"n02958343"
+]
+},
+{
+"cls": 408,
+"wnid": "n02704792",
+"devkit_id": 264,
+"words": "amphibian, amphibious vehicle",
+"parents": [
+1548
+],
+"parent_wnids": [
+"n03791235"
+]
+},
+{
+"cls": 409,
+"wnid": "n02708093",
+"devkit_id": 522,
+"words": "analog clock",
+"parents": [
+1427
+],
+"parent_wnids": [
+"n03046257"
+]
+},
+{
+"cls": 410,
+"wnid": "n02727426",
+"devkit_id": 688,
+"words": "apiary, bee house",
+"parents": [
+1688
+],
+"parent_wnids": [
+"n04187547"
+]
+},
+{
+"cls": 411,
+"wnid": "n02730930",
+"devkit_id": 845,
+"words": "apron",
+"parents": [
+1754
+],
+"parent_wnids": [
+"n04015204"
+]
+},
+{
+"cls": 412,
+"wnid": "n02747177",
+"devkit_id": 752,
+"words": "ashcan, trash can, garbage can, wastebin, ash bin, ash-bin, ashbin, dustbin, trash barrel, trash bin",
+"parents": [
+1565
+],
+"parent_wnids": [
+"n02839910"
+]
+},
+{
+"cls": 413,
+"wnid": "n02749479",
+"devkit_id": 540,
+"words": "assault rifle, assault gun",
+"parents": [
+1447
+],
+"parent_wnids": [
+"n02760855"
+]
+},
+{
+"cls": 414,
+"wnid": "n02769748",
+"devkit_id": 847,
+"words": "backpack, back pack, knapsack, packsack, rucksack, haversack",
+"parents": [
+1560
+],
+"parent_wnids": [
+"n02773037"
+]
+},
+{
+"cls": 415,
+"wnid": "n02776631",
+"devkit_id": 704,
+"words": "bakery, bakeshop, bakehouse",
+"parents": [
+1094,
+1705
+],
+"parent_wnids": [
+"n04602044",
+"n04202417"
+]
+},
+{
+"cls": 416,
+"wnid": "n02777292",
+"devkit_id": 767,
+"words": "balance beam, beam",
+"parents": [
+1590
+],
+"parent_wnids": [
+"n03472232"
+]
+},
+{
+"cls": 417,
+"wnid": "n02782093",
+"devkit_id": 233,
+"words": "balloon",
+"parents": [
+1627
+],
+"parent_wnids": [
+"n03666917"
+]
+},
+{
+"cls": 418,
+"wnid": "n02783161",
+"devkit_id": 907,
+"words": "ballpoint, ballpoint pen, ballpen, Biro",
+"parents": [
+1533
+],
+"parent_wnids": [
+"n03906997"
+]
+},
+{
+"cls": 419,
+"wnid": "n02786058",
+"devkit_id": 967,
+"words": "Band Aid",
+"parents": [
+1746
+],
+"parent_wnids": [
+"n02680110"
+]
+},
+{
+"cls": 420,
+"wnid": "n02787622",
+"devkit_id": 341,
+"words": "banjo",
+"parents": [
+1395
+],
+"parent_wnids": [
+"n04338517"
+]
+},
+{
+"cls": 421,
+"wnid": "n02788148",
+"devkit_id": 718,
+"words": "bannister, banister, balustrade, balusters, handrail",
+"parents": [
+1711
+],
+"parent_wnids": [
+"n02796623"
+]
+},
+{
+"cls": 422,
+"wnid": "n02790996",
+"devkit_id": 916,
+"words": "barbell",
+"parents": [
+1593
+],
+"parent_wnids": [
+"n04571292"
+]
+},
+{
+"cls": 423,
+"wnid": "n02791124",
+"devkit_id": 307,
+"words": "barber chair",
+"parents": [
+1662
+],
+"parent_wnids": [
+"n03001627"
+]
+},
+{
+"cls": 424,
+"wnid": "n02791270",
+"devkit_id": 705,
+"words": "barbershop",
+"parents": [
+1705
+],
+"parent_wnids": [
+"n04202417"
+]
+},
+{
+"cls": 425,
+"wnid": "n02793495",
+"devkit_id": 683,
+"words": "barn",
+"parents": [
+1683
+],
+"parent_wnids": [
+"n03322570"
+]
+},
+{
+"cls": 426,
+"wnid": "n02794156",
+"devkit_id": 518,
+"words": "barometer",
+"parents": [
+1422
+],
+"parent_wnids": [
+"n03733925"
+]
+},
+{
+"cls": 427,
+"wnid": "n02795169",
+"devkit_id": 905,
+"words": "barrel, cask",
+"parents": [
+1567
+],
+"parent_wnids": [
+"n04531098"
+]
+},
+{
+"cls": 428,
+"wnid": "n02797295",
+"devkit_id": 258,
+"words": "barrow, garden cart, lawn cart, wheelbarrow",
+"parents": [
+1544
+],
+"parent_wnids": [
+"n03484083"
+]
+},
+{
+"cls": 429,
+"wnid": "n02799071",
+"devkit_id": 807,
+"words": "baseball",
+"parents": [
+1589,
+1597
+],
+"parent_wnids": [
+"n02799897",
+"n02778669"
+]
+},
+{
+"cls": 430,
+"wnid": "n02802426",
+"devkit_id": 908,
+"words": "basketball",
+"parents": [
+1591,
+1597
+],
+"parent_wnids": [
+"n02802721",
+"n02778669"
+]
+},
+{
+"cls": 431,
+"wnid": "n02804414",
+"devkit_id": 296,
+"words": "bassinet",
+"parents": [
+1653
+],
+"parent_wnids": [
+"n02766320"
+]
+},
+{
+"cls": 432,
+"wnid": "n02804610",
+"devkit_id": 353,
+"words": "bassoon",
+"parents": [
+1405
+],
+"parent_wnids": [
+"n03228016"
+]
+},
+{
+"cls": 433,
+"wnid": "n02807133",
+"devkit_id": 785,
+"words": "bathing cap, swimming cap",
+"parents": [
+1780
+],
+"parent_wnids": [
+"n02954340"
+]
+},
+{
+"cls": 434,
+"wnid": "n02808304",
+"devkit_id": 909,
+"words": "bath towel",
+"parents": [
+1735,
+1827
+],
+"parent_wnids": [
+"n04459362",
+"n02807260"
+]
+},
+{
+"cls": 435,
+"wnid": "n02808440",
+"devkit_id": 884,
+"words": "bathtub, bathing tub, bath, tub",
+"parents": [
+1567
+],
+"parent_wnids": [
+"n04531098"
+]
+},
+{
+"cls": 436,
+"wnid": "n02814533",
+"devkit_id": 266,
+"words": "beach wagon, station wagon, wagon, estate car, beach waggon, station waggon, waggon",
+"parents": [
+1549
+],
+"parent_wnids": [
+"n02958343"
+]
+},
+{
+"cls": 437,
+"wnid": "n02814860",
+"devkit_id": 733,
+"words": "beacon, lighthouse, beacon light, pharos",
+"parents": [
+1725
+],
+"parent_wnids": [
+"n04460130"
+]
+},
+{
+"cls": 438,
+"wnid": "n02815834",
+"devkit_id": 991,
+"words": "beaker",
+"parents": [
+1569
+],
+"parent_wnids": [
+"n03593526"
+]
+},
+{
+"cls": 439,
+"wnid": "n02817516",
+"devkit_id": 849,
+"words": "bearskin, busby, shako",
+"parents": [
+1781
+],
+"parent_wnids": [
+"n03497657"
+]
+},
+{
+"cls": 440,
+"wnid": "n02823428",
+"devkit_id": 777,
+"words": "beer bottle",
+"parents": [
+1570
+],
+"parent_wnids": [
+"n02876657"
+]
+},
+{
+"cls": 441,
+"wnid": "n02823750",
+"devkit_id": 811,
+"words": "beer glass",
+"parents": [
+1578
+],
+"parent_wnids": [
+"n03438257"
+]
+},
+{
+"cls": 442,
+"wnid": "n02825657",
+"devkit_id": 933,
+"words": "bell cote, bell cot",
+"parents": [
+1808
+],
+"parent_wnids": [
+"n04191943"
+]
+},
+{
+"cls": 443,
+"wnid": "n02834397",
+"devkit_id": 941,
+"words": "bib",
+"parents": [
+1734
+],
+"parent_wnids": [
+"n03932670"
+]
+},
+{
+"cls": 444,
+"wnid": "n02835271",
+"devkit_id": 254,
+"words": "bicycle-built-for-two, tandem bicycle, tandem",
+"parents": [
+1542
+],
+"parent_wnids": [
+"n02834778"
+]
+},
+{
+"cls": 445,
+"wnid": "n02837789",
+"devkit_id": 985,
+"words": "bikini, two-piece",
+"parents": [
+1761
+],
+"parent_wnids": [
+"n04371563"
+]
+},
+{
+"cls": 446,
+"wnid": "n02840245",
+"devkit_id": 835,
+"words": "binder, ring-binder",
+"parents": [
+1792
+],
+"parent_wnids": [
+"n04014297"
+]
+},
+{
+"cls": 447,
+"wnid": "n02841315",
+"devkit_id": 533,
+"words": "binoculars, field glasses, opera glasses",
+"parents": [
+1433
+],
+"parent_wnids": [
+"n03852280"
+]
+},
+{
+"cls": 448,
+"wnid": "n02843684",
+"devkit_id": 839,
+"words": "birdhouse",
+"parents": [
+1808
+],
+"parent_wnids": [
+"n04191943"
+]
+},
+{
+"cls": 449,
+"wnid": "n02859443",
+"devkit_id": 689,
+"words": "boathouse",
+"parents": [
+1688
+],
+"parent_wnids": [
+"n04187547"
+]
+},
+{
+"cls": 450,
+"wnid": "n02860847",
+"devkit_id": 252,
+"words": "bobsled, bobsleigh, bob",
+"parents": [
+1642
+],
+"parent_wnids": [
+"n04235291"
+]
+},
+{
+"cls": 451,
+"wnid": "n02865351",
+"devkit_id": 940,
+"words": "bolo tie, bolo, bola tie, bola",
+"parents": [
+1765
+],
+"parent_wnids": [
+"n03815615"
+]
+},
+{
+"cls": 452,
+"wnid": "n02869837",
+"devkit_id": 805,
+"words": "bonnet, poke bonnet",
+"parents": [
+1781
+],
+"parent_wnids": [
+"n03497657"
+]
+},
+{
+"cls": 453,
+"wnid": "n02870880",
+"devkit_id": 300,
+"words": "bookcase",
+"parents": [
+1652
+],
+"parent_wnids": [
+"n03405725"
+]
+},
+{
+"cls": 454,
+"wnid": "n02871525",
+"devkit_id": 706,
+"words": "bookshop, bookstore, bookstall",
+"parents": [
+1705
+],
+"parent_wnids": [
+"n04202417"
+]
+},
+{
+"cls": 455,
+"wnid": "n02877765",
+"devkit_id": 779,
+"words": "bottlecap",
+"parents": [
+1811
+],
+"parent_wnids": [
+"n02954938"
+]
+},
+{
+"cls": 456,
+"wnid": "n02879718",
+"devkit_id": 538,
+"words": "bow",
+"parents": [
+1442
+],
+"parent_wnids": [
+"n04565375"
+]
+},
+{
+"cls": 457,
+"wnid": "n02883205",
+"devkit_id": 817,
+"words": "bow tie, bow-tie, bowtie",
+"parents": [
+1765
+],
+"parent_wnids": [
+"n03815615"
+]
+},
+{
+"cls": 458,
+"wnid": "n02892201",
+"devkit_id": 716,
+"words": "brass, memorial tablet, plaque",
+"parents": [
+1709
+],
+"parent_wnids": [
+"n03743902"
+]
+},
+{
+"cls": 459,
+"wnid": "n02892767",
+"devkit_id": 872,
+"words": "brassiere, bra, bandeau",
+"parents": [
+1775,
+1790
+],
+"parent_wnids": [
+"n04508163",
+"n04596852"
+]
+},
+{
+"cls": 460,
+"wnid": "n02894605",
+"devkit_id": 719,
+"words": "breakwater, groin, groyne, mole, bulwark, seawall, jetty",
+"parents": [
+1711
+],
+"parent_wnids": [
+"n02796623"
+]
+},
+{
+"cls": 461,
+"wnid": "n02895154",
+"devkit_id": 949,
+"words": "breastplate, aegis, egis",
+"parents": [
+1795
+],
+"parent_wnids": [
+"n02740764"
+]
+},
+{
+"cls": 462,
+"wnid": "n02906734",
+"devkit_id": 851,
+"words": "broom",
+"parents": [
+1526
+],
+"parent_wnids": [
+"n03039947"
+]
+},
+{
+"cls": 463,
+"wnid": "n02909870",
+"devkit_id": 820,
+"words": "bucket, pail",
+"parents": [
+1567
+],
+"parent_wnids": [
+"n04531098"
+]
+},
+{
+"cls": 464,
+"wnid": "n02910353",
+"devkit_id": 580,
+"words": "buckle",
+"parents": [
+1487
+],
+"parent_wnids": [
+"n03323703"
+]
+},
+{
+"cls": 465,
+"wnid": "n02916936",
+"devkit_id": 833,
+"words": "bulletproof vest",
+"parents": [
+1760,
+1804
+],
+"parent_wnids": [
+"n04531873",
+"n02862048"
+]
+},
+{
+"cls": 466,
+"wnid": "n02917067",
+"devkit_id": 887,
+"words": "bullet train, bullet",
+"parents": [
+1646
+],
+"parent_wnids": [
+"n03896233"
+]
+},
+{
+"cls": 467,
+"wnid": "n02927161",
+"devkit_id": 707,
+"words": "butcher shop, meat market",
+"parents": [
+1705
+],
+"parent_wnids": [
+"n04202417"
+]
+},
+{
+"cls": 468,
+"wnid": "n02930766",
+"devkit_id": 267,
+"words": "cab, hack, taxi, taxicab",
+"parents": [
+1549
+],
+"parent_wnids": [
+"n02958343"
+]
+},
+{
+"cls": 469,
+"wnid": "n02939185",
+"devkit_id": 673,
+"words": "caldron, cauldron",
+"parents": [
+1524
+],
+"parent_wnids": [
+"n03990474"
+]
+},
+{
+"cls": 470,
+"wnid": "n02948072",
+"devkit_id": 591,
+"words": "candle, taper, wax light",
+"parents": [
+1495
+],
+"parent_wnids": [
+"n03636248"
+]
+},
+{
+"cls": 471,
+"wnid": "n02950826",
+"devkit_id": 539,
+"words": "cannon",
+"parents": [
+1443
+],
+"parent_wnids": [
+"n03467984"
+]
+},
+{
+"cls": 472,
+"wnid": "n02951358",
+"devkit_id": 239,
+"words": "canoe",
+"parents": [
+1632
+],
+"parent_wnids": [
+"n04244997"
+]
+},
+{
+"cls": 473,
+"wnid": "n02951585",
+"devkit_id": 377,
+"words": "can opener, tin opener",
+"parents": [
+1517
+],
+"parent_wnids": [
+"n03848348"
+]
+},
+{
+"cls": 474,
+"wnid": "n02963159",
+"devkit_id": 836,
+"words": "cardigan",
+"parents": [
+1771
+],
+"parent_wnids": [
+"n04370048"
+]
+},
+{
+"cls": 475,
+"wnid": "n02965783",
+"devkit_id": 576,
+"words": "car mirror",
+"parents": [
+1482
+],
+"parent_wnids": [
+"n03773035"
+]
+},
+{
+"cls": 476,
+"wnid": "n02966193",
+"devkit_id": 568,
+"words": "carousel, carrousel, merry-go-round, roundabout, whirligig",
+"parents": [
+1471
+],
+"parent_wnids": [
+"n04088797"
+]
+},
+{
+"cls": 477,
+"wnid": "n02966687",
+"devkit_id": 891,
+"words": "carpenter's kit, tool kit",
+"parents": [
+1601
+],
+"parent_wnids": [
+"n03619396"
+]
+},
+{
+"cls": 478,
+"wnid": "n02971356",
+"devkit_id": 749,
+"words": "carton",
+"parents": [
+1582
+],
+"parent_wnids": [
+"n02883344"
+]
+},
+{
+"cls": 479,
+"wnid": "n02974003",
+"devkit_id": 563,
+"words": "car wheel",
+"parents": [
+1469
+],
+"parent_wnids": [
+"n04574999"
+]
+},
+{
+"cls": 480,
+"wnid": "n02977058",
+"devkit_id": 548,
+"words": "cash machine, cash dispenser, automated teller machine, automatic teller machine, automated teller, automatic teller, ATM",
+"parents": [
+1452
+],
+"parent_wnids": [
+"n03699975"
+]
+},
+{
+"cls": 481,
+"wnid": "n02978881",
+"devkit_id": 890,
+"words": "cassette",
+"parents": [
+1540
+],
+"parent_wnids": [
+"n03094503"
+]
+},
+{
+"cls": 482,
+"wnid": "n02979186",
+"devkit_id": 929,
+"words": "cassette player",
+"parents": [
+1606
+],
+"parent_wnids": [
+"n03278248"
+]
+},
+{
+"cls": 483,
+"wnid": "n02980441",
+"devkit_id": 701,
+"words": "castle",
+"parents": [
+1697
+],
+"parent_wnids": [
+"n03385557"
+]
+},
+{
+"cls": 484,
+"wnid": "n02981792",
+"devkit_id": 241,
+"words": "catamaran",
+"parents": [
+1634
+],
+"parent_wnids": [
+"n04128499"
+]
+},
+{
+"cls": 485,
+"wnid": "n02988304",
+"devkit_id": 987,
+"words": "CD player",
+"parents": [
+1606
+],
+"parent_wnids": [
+"n03278248"
+]
+},
+{
+"cls": 486,
+"wnid": "n02992211",
+"devkit_id": 342,
+"words": "cello, violoncello",
+"parents": [
+1396
+],
+"parent_wnids": [
+"n02880546"
+]
+},
+{
+"cls": 487,
+"wnid": "n02992529",
+"devkit_id": 914,
+"words": "cellular telephone, cellular phone, cellphone, cell, mobile phone",
+"parents": [
+1613
+],
+"parent_wnids": [
+"n04044498"
+]
+},
+{
+"cls": 488,
+"wnid": "n02999410",
+"devkit_id": 827,
+"words": "chain",
+"parents": [
+1650
+],
+"parent_wnids": [
+"n03664943"
+]
+},
+{
+"cls": 489,
+"wnid": "n03000134",
+"devkit_id": 721,
+"words": "chainlink fence",
+"parents": [
+1712
+],
+"parent_wnids": [
+"n03327234"
+]
+},
+{
+"cls": 490,
+"wnid": "n03000247",
+"devkit_id": 902,
+"words": "chain mail, ring mail, mail, chain armor, chain armour, ring armor, ring armour",
+"parents": [
+1804
+],
+"parent_wnids": [
+"n02862048"
+]
+},
+{
+"cls": 491,
+"wnid": "n03000684",
+"devkit_id": 382,
+"words": "chain saw, chainsaw",
+"parents": [
+1454
+],
+"parent_wnids": [
+"n03996145"
+]
+},
+{
+"cls": 492,
+"wnid": "n03014705",
+"devkit_id": 762,
+"words": "chest",
+"parents": [
+1582
+],
+"parent_wnids": [
+"n02883344"
+]
+},
+{
+"cls": 493,
+"wnid": "n03016953",
+"devkit_id": 303,
+"words": "chiffonier, commode",
+"parents": [
+1657
+],
+"parent_wnids": [
+"n03015254"
+]
+},
+{
+"cls": 494,
+"wnid": "n03017168",
+"devkit_id": 335,
+"words": "chime, bell, gong",
+"parents": [
+1394
+],
+"parent_wnids": [
+"n03915437"
+]
+},
+{
+"cls": 495,
+"wnid": "n03018349",
+"devkit_id": 301,
+"words": "china cabinet, china closet",
+"parents": [
+1656
+],
+"parent_wnids": [
+"n02933112"
+]
+},
+{
+"cls": 496,
+"wnid": "n03026506",
+"devkit_id": 801,
+"words": "Christmas stocking",
+"parents": [
+1785
+],
+"parent_wnids": [
+"n04323819"
+]
+},
+{
+"cls": 497,
+"wnid": "n03028079",
+"devkit_id": 690,
+"words": "church, church building",
+"parents": [
+1689
+],
+"parent_wnids": [
+"n03953416"
+]
+},
+{
+"cls": 498,
+"wnid": "n03032252",
+"devkit_id": 695,
+"words": "cinema, movie theater, movie theatre, movie house, picture palace",
+"parents": [
+1691
+],
+"parent_wnids": [
+"n04417809"
+]
+},
+{
+"cls": 499,
+"wnid": "n03041632",
+"devkit_id": 370,
+"words": "cleaver, meat cleaver, chopper",
+"parents": [
+1513
+],
+"parent_wnids": [
+"n03623556"
+]
+},
+{
+"cls": 500,
+"wnid": "n03042490",
+"devkit_id": 713,
+"words": "cliff dwelling",
+"parents": [
+1707
+],
+"parent_wnids": [
+"n03259505"
+]
+},
+{
+"cls": 501,
+"wnid": "n03045698",
+"devkit_id": 797,
+"words": "cloak",
+"parents": [
+1736
+],
+"parent_wnids": [
+"n03122748"
+]
+},
+{
+"cls": 502,
+"wnid": "n03047690",
+"devkit_id": 979,
+"words": "clog, geta, patten, sabot",
+"parents": [
+1740
+],
+"parent_wnids": [
+"n03380867"
+]
+},
+{
+"cls": 503,
+"wnid": "n03062245",
+"devkit_id": 761,
+"words": "cocktail shaker",
+"parents": [
+1566
+],
+"parent_wnids": [
+"n04183329"
+]
+},
+{
+"cls": 504,
+"wnid": "n03063599",
+"devkit_id": 996,
+"words": "coffee mug",
+"parents": [
+1576
+],
+"parent_wnids": [
+"n03797390"
+]
+},
+{
+"cls": 505,
+"wnid": "n03063689",
+"devkit_id": 674,
+"words": "coffeepot",
+"parents": [
+1524
+],
+"parent_wnids": [
+"n03990474"
+]
+},
+{
+"cls": 506,
+"wnid": "n03065424",
+"devkit_id": 698,
+"words": "coil, spiral, volute, whorl, helix",
+"parents": [
+1678
+],
+"parent_wnids": [
+"n04341686"
+]
+},
+{
+"cls": 507,
+"wnid": "n03075370",
+"devkit_id": 583,
+"words": "combination lock",
+"parents": [
+1489
+],
+"parent_wnids": [
+"n03682487"
+]
+},
+{
+"cls": 508,
+"wnid": "n03085013",
+"devkit_id": 543,
+"words": "computer keyboard, keypad",
+"parents": [
+1450,
+1611
+],
+"parent_wnids": [
+"n03614007",
+"n03163973"
+]
+},
+{
+"cls": 509,
+"wnid": "n03089624",
+"devkit_id": 708,
+"words": "confectionery, confectionary, candy store",
+"parents": [
+1705
+],
+"parent_wnids": [
+"n04202417"
+]
+},
+{
+"cls": 510,
+"wnid": "n03095699",
+"devkit_id": 243,
+"words": "container ship, containership, container vessel",
+"parents": [
+1636
+],
+"parent_wnids": [
+"n02965300"
+]
+},
+{
+"cls": 511,
+"wnid": "n03100240",
+"devkit_id": 268,
+"words": "convertible",
+"parents": [
+1549
+],
+"parent_wnids": [
+"n02958343"
+]
+},
+{
+"cls": 512,
+"wnid": "n03109150",
+"devkit_id": 376,
+"words": "corkscrew, bottle screw",
+"parents": [
+1518
+],
+"parent_wnids": [
+"n02877962"
+]
+},
+{
+"cls": 513,
+"wnid": "n03110669",
+"devkit_id": 347,
+"words": "cornet, horn, trumpet, trump",
+"parents": [
+1400
+],
+"parent_wnids": [
+"n02891788"
+]
+},
+{
+"cls": 514,
+"wnid": "n03124043",
+"devkit_id": 910,
+"words": "cowboy boot",
+"parents": [
+1742
+],
+"parent_wnids": [
+"n02872752"
+]
+},
+{
+"cls": 515,
+"wnid": "n03124170",
+"devkit_id": 881,
+"words": "cowboy hat, ten-gallon hat",
+"parents": [
+1781
+],
+"parent_wnids": [
+"n03497657"
+]
+},
+{
+"cls": 516,
+"wnid": "n03125729",
+"devkit_id": 297,
+"words": "cradle",
+"parents": [
+1653
+],
+"parent_wnids": [
+"n02766320"
+]
+},
+{
+"cls": 517,
+"wnid": "n03126707",
+"devkit_id": 545,
+"words": "crane",
+"parents": [
+1451
+],
+"parent_wnids": [
+"n03664675"
+]
+},
+{
+"cls": 518,
+"wnid": "n03127747",
+"devkit_id": 778,
+"words": "crash helmet",
+"parents": [
+1779
+],
+"parent_wnids": [
+"n03513137"
+]
+},
+{
+"cls": 519,
+"wnid": "n03127925",
+"devkit_id": 898,
+"words": "crate",
+"parents": [
+1582
+],
+"parent_wnids": [
+"n02883344"
+]
+},
+{
+"cls": 520,
+"wnid": "n03131574",
+"devkit_id": 298,
+"words": "crib, cot",
+"parents": [
+1653
+],
+"parent_wnids": [
+"n02766320"
+]
+},
+{
+"cls": 521,
+"wnid": "n03133878",
+"devkit_id": 670,
+"words": "Crock Pot",
+"parents": [
+1522
+],
+"parent_wnids": [
+"n03101156"
+]
+},
+{
+"cls": 522,
+"wnid": "n03134739",
+"devkit_id": 756,
+"words": "croquet ball",
+"parents": [
+1592,
+1597
+],
+"parent_wnids": [
+"n03134853",
+"n02778669"
+]
+},
+{
+"cls": 523,
+"wnid": "n03141823",
+"devkit_id": 856,
+"words": "crutch",
+"parents": [
+1535
+],
+"parent_wnids": [
+"n04296261"
+]
+},
+{
+"cls": 524,
+"wnid": "n03146219",
+"devkit_id": 865,
+"words": "cuirass",
+"parents": [
+1804
+],
+"parent_wnids": [
+"n02862048"
+]
+},
+{
+"cls": 525,
+"wnid": "n03160309",
+"devkit_id": 720,
+"words": "dam, dike, dyke",
+"parents": [
+1711
+],
+"parent_wnids": [
+"n02796623"
+]
+},
+{
+"cls": 526,
+"wnid": "n03179701",
+"devkit_id": 313,
+"words": "desk",
+"parents": [
+1666
+],
+"parent_wnids": [
+"n04379243"
+]
+},
+{
+"cls": 527,
+"wnid": "n03180011",
+"devkit_id": 550,
+"words": "desktop computer",
+"parents": [
+1459
+],
+"parent_wnids": [
+"n03918480"
+]
+},
+{
+"cls": 528,
+"wnid": "n03187595",
+"devkit_id": 959,
+"words": "dial telephone, dial phone",
+"parents": [
+1612
+],
+"parent_wnids": [
+"n04401088"
+]
+},
+{
+"cls": 529,
+"wnid": "n03188531",
+"devkit_id": 966,
+"words": "diaper, nappy, napkin",
+"parents": [
+1759
+],
+"parent_wnids": [
+"n03419014"
+]
+},
+{
+"cls": 530,
+"wnid": "n03196217",
+"devkit_id": 523,
+"words": "digital clock",
+"parents": [
+1427
+],
+"parent_wnids": [
+"n03046257"
+]
+},
+{
+"cls": 531,
+"wnid": "n03197337",
+"devkit_id": 529,
+"words": "digital watch",
+"parents": [
+1426
+],
+"parent_wnids": [
+"n04555897"
+]
+},
+{
+"cls": 532,
+"wnid": "n03201208",
+"devkit_id": 315,
+"words": "dining table, board",
+"parents": [
+1667
+],
+"parent_wnids": [
+"n04379964"
+]
+},
+{
+"cls": 533,
+"wnid": "n03207743",
+"devkit_id": 821,
+"words": "dishrag, dishcloth",
+"parents": [
+1734
+],
+"parent_wnids": [
+"n03932670"
+]
+},
+{
+"cls": 534,
+"wnid": "n03207941",
+"devkit_id": 667,
+"words": "dishwasher, dish washer, dishwashing machine",
+"parents": [
+1823
+],
+"parent_wnids": [
+"n04580493"
+]
+},
+{
+"cls": 535,
+"wnid": "n03208938",
+"devkit_id": 579,
+"words": "disk brake, disc brake",
+"parents": [
+1486
+],
+"parent_wnids": [
+"n03551084"
+]
+},
+{
+"cls": 536,
+"wnid": "n03216828",
+"devkit_id": 715,
+"words": "dock, dockage, docking facility",
+"parents": [
+1708
+],
+"parent_wnids": [
+"n03638321"
+]
+},
+{
+"cls": 537,
+"wnid": "n03218198",
+"devkit_id": 253,
+"words": "dogsled, dog sled, dog sleigh",
+"parents": [
+1642
+],
+"parent_wnids": [
+"n04235291"
+]
+},
+{
+"cls": 538,
+"wnid": "n03220513",
+"devkit_id": 897,
+"words": "dome",
+"parents": [
+1798
+],
+"parent_wnids": [
+"n04105068"
+]
+},
+{
+"cls": 539,
+"wnid": "n03223299",
+"devkit_id": 972,
+"words": "doormat, welcome mat",
+"parents": [
+1749
+],
+"parent_wnids": [
+"n03727837"
+]
+},
+{
+"cls": 540,
+"wnid": "n03240683",
+"devkit_id": 834,
+"words": "drilling platform, offshore rig",
+"parents": [
+1603
+],
+"parent_wnids": [
+"n03241093"
+]
+},
+{
+"cls": 541,
+"wnid": "n03249569",
+"devkit_id": 336,
+"words": "drum, membranophone, tympan",
+"parents": [
+1394
+],
+"parent_wnids": [
+"n03915437"
+]
+},
+{
+"cls": 542,
+"wnid": "n03250847",
+"devkit_id": 799,
+"words": "drumstick",
+"parents": [
+1534
+],
+"parent_wnids": [
+"n04317420"
+]
+},
+{
+"cls": 543,
+"wnid": "n03255030",
+"devkit_id": 1000,
+"words": "dumbbell",
+"parents": [
+1593
+],
+"parent_wnids": [
+"n04571292"
+]
+},
+{
+"cls": 544,
+"wnid": "n03259280",
+"devkit_id": 662,
+"words": "Dutch oven",
+"parents": [
+1822
+],
+"parent_wnids": [
+"n03862676"
+]
+},
+{
+"cls": 545,
+"wnid": "n03271574",
+"devkit_id": 512,
+"words": "electric fan, blower",
+"parents": [
+1417
+],
+"parent_wnids": [
+"n03320046"
+]
+},
+{
+"cls": 546,
+"wnid": "n03272010",
+"devkit_id": 346,
+"words": "electric guitar",
+"parents": [
+1398
+],
+"parent_wnids": [
+"n03467517"
+]
+},
+{
+"cls": 547,
+"wnid": "n03272562",
+"devkit_id": 262,
+"words": "electric locomotive",
+"parents": [
+1547
+],
+"parent_wnids": [
+"n03684823"
+]
+},
+{
+"cls": 548,
+"wnid": "n03290653",
+"devkit_id": 316,
+"words": "entertainment center",
+"parents": [
+1668
+],
+"parent_wnids": [
+"n04549122"
+]
+},
+{
+"cls": 549,
+"wnid": "n03291819",
+"devkit_id": 879,
+"words": "envelope",
+"parents": [
+1540
+],
+"parent_wnids": [
+"n03094503"
+]
+},
+{
+"cls": 550,
+"wnid": "n03297495",
+"devkit_id": 660,
+"words": "espresso maker",
+"parents": [
+1821
+],
+"parent_wnids": [
+"n03063338"
+]
+},
+{
+"cls": 551,
+"wnid": "n03314780",
+"devkit_id": 808,
+"words": "face powder",
+"parents": [
+1045,
+1620
+],
+"parent_wnids": [
+"n03994008",
+"n03714235"
+]
+},
+{
+"cls": 552,
+"wnid": "n03325584",
+"devkit_id": 796,
+"words": "feather boa, boa",
+"parents": [
+1763
+],
+"parent_wnids": [
+"n04143897"
+]
+},
+{
+"cls": 553,
+"wnid": "n03337140",
+"devkit_id": 305,
+"words": "file, file cabinet, filing cabinet",
+"parents": [
+1659
+],
+"parent_wnids": [
+"n03842156"
+]
+},
+{
+"cls": 554,
+"wnid": "n03344393",
+"devkit_id": 235,
+"words": "fireboat",
+"parents": [
+1629
+],
+"parent_wnids": [
+"n02858304"
+]
+},
+{
+"cls": 555,
+"wnid": "n03345487",
+"devkit_id": 279,
+"words": "fire engine, fire truck",
+"parents": [
+1552
+],
+"parent_wnids": [
+"n04490091"
+]
+},
+{
+"cls": 556,
+"wnid": "n03347037",
+"devkit_id": 919,
+"words": "fire screen, fireguard",
+"parents": [
+1802
+],
+"parent_wnids": [
+"n04151581"
+]
+},
+{
+"cls": 557,
+"wnid": "n03355925",
+"devkit_id": 995,
+"words": "flagpole, flagstaff",
+"parents": [
+1535
+],
+"parent_wnids": [
+"n04296261"
+]
+},
+{
+"cls": 558,
+"wnid": "n03372029",
+"devkit_id": 356,
+"words": "flute, transverse flute",
+"parents": [
+1403
+],
+"parent_wnids": [
+"n04598582"
+]
+},
+{
+"cls": 559,
+"wnid": "n03376595",
+"devkit_id": 309,
+"words": "folding chair",
+"parents": [
+1662
+],
+"parent_wnids": [
+"n03001627"
+]
+},
+{
+"cls": 560,
+"wnid": "n03379051",
+"devkit_id": 784,
+"words": "football helmet",
+"parents": [
+1779
+],
+"parent_wnids": [
+"n03513137"
+]
+},
+{
+"cls": 561,
+"wnid": "n03384352",
+"devkit_id": 261,
+"words": "forklift",
+"parents": [
+1545
+],
+"parent_wnids": [
+"n04170037"
+]
+},
+{
+"cls": 562,
+"wnid": "n03388043",
+"devkit_id": 712,
+"words": "fountain",
+"parents": [
+1678
+],
+"parent_wnids": [
+"n04341686"
+]
+},
+{
+"cls": 563,
+"wnid": "n03388183",
+"devkit_id": 934,
+"words": "fountain pen",
+"parents": [
+1533
+],
+"parent_wnids": [
+"n03906997"
+]
+},
+{
+"cls": 564,
+"wnid": "n03388549",
+"devkit_id": 299,
+"words": "four-poster",
+"parents": [
+1655
+],
+"parent_wnids": [
+"n02818832"
+]
+},
+{
+"cls": 565,
+"wnid": "n03393912",
+"devkit_id": 256,
+"words": "freight car",
+"parents": [
+1543
+],
+"parent_wnids": [
+"n02959942"
+]
+},
+{
+"cls": 566,
+"wnid": "n03394916",
+"devkit_id": 348,
+"words": "French horn, horn",
+"parents": [
+1400
+],
+"parent_wnids": [
+"n02891788"
+]
+},
+{
+"cls": 567,
+"wnid": "n03400231",
+"devkit_id": 671,
+"words": "frying pan, frypan, skillet",
+"parents": [
+1523
+],
+"parent_wnids": [
+"n03880531"
+]
+},
+{
+"cls": 568,
+"wnid": "n03404251",
+"devkit_id": 757,
+"words": "fur coat",
+"parents": [
+1769
+],
+"parent_wnids": [
+"n03057021"
+]
+},
+{
+"cls": 569,
+"wnid": "n03417042",
+"devkit_id": 280,
+"words": "garbage truck, dustcart",
+"parents": [
+1552
+],
+"parent_wnids": [
+"n04490091"
+]
+},
+{
+"cls": 570,
+"wnid": "n03424325",
+"devkit_id": 971,
+"words": "gasmask, respirator, gas helmet",
+"parents": [
+1805
+],
+"parent_wnids": [
+"n03725035"
+]
+},
+{
+"cls": 571,
+"wnid": "n03425413",
+"devkit_id": 567,
+"words": "gas pump, gasoline pump, petrol pump, island dispenser",
+"parents": [
+1470
+],
+"parent_wnids": [
+"n04021798"
+]
+},
+{
+"cls": 572,
+"wnid": "n03443371",
+"devkit_id": 955,
+"words": "goblet",
+"parents": [
+1578
+],
+"parent_wnids": [
+"n03438257"
+]
+},
+{
+"cls": 573,
+"wnid": "n03444034",
+"devkit_id": 275,
+"words": "go-kart",
+"parents": [
+1548
+],
+"parent_wnids": [
+"n03791235"
+]
+},
+{
+"cls": 574,
+"wnid": "n03445777",
+"devkit_id": 792,
+"words": "golf ball",
+"parents": [
+1588,
+1597
+],
+"parent_wnids": [
+"n03446832",
+"n02778669"
+]
+},
+{
+"cls": 575,
+"wnid": "n03445924",
+"devkit_id": 276,
+"words": "golfcart, golf cart",
+"parents": [
+1548,
+1588
+],
+"parent_wnids": [
+"n03791235",
+"n03446832"
+]
+},
+{
+"cls": 576,
+"wnid": "n03447447",
+"devkit_id": 236,
+"words": "gondola",
+"parents": [
+1629
+],
+"parent_wnids": [
+"n02858304"
+]
+},
+{
+"cls": 577,
+"wnid": "n03447721",
+"devkit_id": 337,
+"words": "gong, tam-tam",
+"parents": [
+1394
+],
+"parent_wnids": [
+"n03915437"
+]
+},
+{
+"cls": 578,
+"wnid": "n03450230",
+"devkit_id": 911,
+"words": "gown",
+"parents": [
+1791
+],
+"parent_wnids": [
+"n03236735"
+]
+},
+{
+"cls": 579,
+"wnid": "n03452741",
+"devkit_id": 227,
+"words": "grand piano, grand",
+"parents": [
+1393
+],
+"parent_wnids": [
+"n03928116"
+]
+},
+{
+"cls": 580,
+"wnid": "n03457902",
+"devkit_id": 684,
+"words": "greenhouse, nursery, glasshouse",
+"parents": [
+1682
+],
+"parent_wnids": [
+"n02913152"
+]
+},
+{
+"cls": 581,
+"wnid": "n03459775",
+"devkit_id": 725,
+"words": "grille, radiator grille",
+"parents": [
+1714
+],
+"parent_wnids": [
+"n03454707"
+]
+},
+{
+"cls": 582,
+"wnid": "n03461385",
+"devkit_id": 703,
+"words": "grocery store, grocery, food market, market",
+"parents": [
+1704
+],
+"parent_wnids": [
+"n03722288"
+]
+},
+{
+"cls": 583,
+"wnid": "n03467068",
+"devkit_id": 517,
+"words": "guillotine",
+"parents": [
+1421
+],
+"parent_wnids": [
+"n03575691"
+]
+},
+{
+"cls": 584,
+"wnid": "n03476684",
+"devkit_id": 581,
+"words": "hair slide",
+"parents": [
+1488
+],
+"parent_wnids": [
+"n03043958"
+]
+},
+{
+"cls": 585,
+"wnid": "n03476991",
+"devkit_id": 895,
+"words": "hair spray",
+"parents": [
+1617
+],
+"parent_wnids": [
+"n04447443"
+]
+},
+{
+"cls": 586,
+"wnid": "n03478589",
+"devkit_id": 249,
+"words": "half track",
+"parents": [
+1555,
+1640
+],
+"parent_wnids": [
+"n04464852",
+"n03764276"
+]
+},
+{
+"cls": 587,
+"wnid": "n03481172",
+"devkit_id": 375,
+"words": "hammer",
+"parents": [
+1516
+],
+"parent_wnids": [
+"n03489162"
+]
+},
+{
+"cls": 588,
+"wnid": "n03482405",
+"devkit_id": 840,
+"words": "hamper",
+"parents": [
+1559
+],
+"parent_wnids": [
+"n02801938"
+]
+},
+{
+"cls": 589,
+"wnid": "n03483316",
+"devkit_id": 505,
+"words": "hand blower, blow dryer, blow drier, hair dryer, hair drier",
+"parents": [
+1410,
+1818
+],
+"parent_wnids": [
+"n02855089",
+"n03251766"
+]
+},
+{
+"cls": 590,
+"wnid": "n03485407",
+"devkit_id": 551,
+"words": "hand-held computer, hand-held microcomputer",
+"parents": [
+1460
+],
+"parent_wnids": [
+"n03985232"
+]
+},
+{
+"cls": 591,
+"wnid": "n03485794",
+"devkit_id": 750,
+"words": "handkerchief, hankie, hanky, hankey",
+"parents": [
+1734
+],
+"parent_wnids": [
+"n03932670"
+]
+},
+{
+"cls": 592,
+"wnid": "n03492542",
+"devkit_id": 573,
+"words": "hard disc, hard disk, fixed disk",
+"parents": [
+1477
+],
+"parent_wnids": [
+"n03706653"
+]
+},
+{
+"cls": 593,
+"wnid": "n03494278",
+"devkit_id": 350,
+"words": "harmonica, mouth organ, harp, mouth harp",
+"parents": [
+1401
+],
+"parent_wnids": [
+"n03393324"
+]
+},
+{
+"cls": 594,
+"wnid": "n03495258",
+"devkit_id": 344,
+"words": "harp",
+"parents": [
+1397
+],
+"parent_wnids": [
+"n03025886"
+]
+},
+{
+"cls": 595,
+"wnid": "n03496892",
+"devkit_id": 554,
+"words": "harvester, reaper",
+"parents": [
+1461
+],
+"parent_wnids": [
+"n03322940"
+]
+},
+{
+"cls": 596,
+"wnid": "n03498962",
+"devkit_id": 369,
+"words": "hatchet",
+"parents": [
+1512
+],
+"parent_wnids": [
+"n02764044"
+]
+},
+{
+"cls": 597,
+"wnid": "n03527444",
+"devkit_id": 787,
+"words": "holster",
+"parents": [
+1807
+],
+"parent_wnids": [
+"n04187061"
+]
+},
+{
+"cls": 598,
+"wnid": "n03529860",
+"devkit_id": 696,
+"words": "home theater, home theatre",
+"parents": [
+1691
+],
+"parent_wnids": [
+"n04417809"
+]
+},
+{
+"cls": 599,
+"wnid": "n03530642",
+"devkit_id": 730,
+"words": "honeycomb",
+"parents": [
+1722
+],
+"parent_wnids": [
+"n03391770"
+]
+},
+{
+"cls": 600,
+"wnid": "n03532672",
+"devkit_id": 562,
+"words": "hook, claw",
+"parents": [
+1467
+],
+"parent_wnids": [
+"n03736970"
+]
+},
+{
+"cls": 601,
+"wnid": "n03534580",
+"devkit_id": 802,
+"words": "hoopskirt, crinoline",
+"parents": [
+1766
+],
+"parent_wnids": [
+"n04230808"
+]
+},
+{
+"cls": 602,
+"wnid": "n03535780",
+"devkit_id": 924,
+"words": "horizontal bar, high bar",
+"parents": [
+1590
+],
+"parent_wnids": [
+"n03472232"
+]
+},
+{
+"cls": 603,
+"wnid": "n03538406",
+"devkit_id": 293,
+"words": "horse cart, horse-cart",
+"parents": [
+1558
+],
+"parent_wnids": [
+"n02970849"
+]
+},
+{
+"cls": 604,
+"wnid": "n03544143",
+"devkit_id": 525,
+"words": "hourglass",
+"parents": [
+1428
+],
+"parent_wnids": [
+"n04134632"
+]
+},
+{
+"cls": 605,
+"wnid": "n03584254",
+"devkit_id": 980,
+"words": "iPod",
+"parents": [
+1609
+],
+"parent_wnids": [
+"n04315948"
+]
+},
+{
+"cls": 606,
+"wnid": "n03584829",
+"devkit_id": 659,
+"words": "iron, smoothing iron",
+"parents": [
+1819
+],
+"parent_wnids": [
+"n03528263"
+]
+},
+{
+"cls": 607,
+"wnid": "n03590841",
+"devkit_id": 592,
+"words": "jack-o'-lantern",
+"parents": [
+1496
+],
+"parent_wnids": [
+"n03640988"
+]
+},
+{
+"cls": 608,
+"wnid": "n03594734",
+"devkit_id": 748,
+"words": "jean, blue jean, denim",
+"parents": [
+1762,
+1789
+],
+"parent_wnids": [
+"n04489008",
+"n04603872"
+]
+},
+{
+"cls": 609,
+"wnid": "n03594945",
+"devkit_id": 269,
+"words": "jeep, landrover",
+"parents": [
+1549
+],
+"parent_wnids": [
+"n02958343"
+]
+},
+{
+"cls": 610,
+"wnid": "n03595614",
+"devkit_id": 961,
+"words": "jersey, T-shirt, tee shirt",
+"parents": [
+1774
+],
+"parent_wnids": [
+"n04197391"
+]
+},
+{
+"cls": 611,
+"wnid": "n03598930",
+"devkit_id": 963,
+"words": "jigsaw puzzle",
+"parents": [
+1596
+],
+"parent_wnids": [
+"n04028315"
+]
+},
+{
+"cls": 612,
+"wnid": "n03599486",
+"devkit_id": 294,
+"words": "jinrikisha, ricksha, rickshaw",
+"parents": [
+1558
+],
+"parent_wnids": [
+"n02970849"
+]
+},
+{
+"cls": 613,
+"wnid": "n03602883",
+"devkit_id": 560,
+"words": "joystick",
+"parents": [
+1466,
+1611
+],
+"parent_wnids": [
+"n03096960",
+"n03163973"
+]
+},
+{
+"cls": 614,
+"wnid": "n03617480",
+"devkit_id": 770,
+"words": "kimono",
+"parents": [
+1773
+],
+"parent_wnids": [
+"n04097866"
+]
+},
+{
+"cls": 615,
+"wnid": "n03623198",
+"devkit_id": 773,
+"words": "knee pad",
+"parents": [
+1754
+],
+"parent_wnids": [
+"n04015204"
+]
+},
+{
+"cls": 616,
+"wnid": "n03627232",
+"devkit_id": 582,
+"words": "knot",
+"parents": [
+1487
+],
+"parent_wnids": [
+"n03323703"
+]
+},
+{
+"cls": 617,
+"wnid": "n03630383",
+"devkit_id": 918,
+"words": "lab coat, laboratory coat",
+"parents": [
+1769
+],
+"parent_wnids": [
+"n03057021"
+]
+},
+{
+"cls": 618,
+"wnid": "n03633091",
+"devkit_id": 892,
+"words": "ladle",
+"parents": [
+1567
+],
+"parent_wnids": [
+"n04531098"
+]
+},
+{
+"cls": 619,
+"wnid": "n03637318",
+"devkit_id": 814,
+"words": "lampshade, lamp shade",
+"parents": [
+1801
+],
+"parent_wnids": [
+"n04181718"
+]
+},
+{
+"cls": 620,
+"wnid": "n03642806",
+"devkit_id": 228,
+"words": "laptop, laptop computer",
+"parents": [
+1460
+],
+"parent_wnids": [
+"n03985232"
+]
+},
+{
+"cls": 621,
+"wnid": "n03649909",
+"devkit_id": 374,
+"words": "lawn mower, mower",
+"parents": [
+1515
+],
+"parent_wnids": [
+"n03418242"
+]
+},
+{
+"cls": 622,
+"wnid": "n03657121",
+"devkit_id": 988,
+"words": "lens cap, lens cover",
+"parents": [
+1797
+],
+"parent_wnids": [
+"n02955065"
+]
+},
+{
+"cls": 623,
+"wnid": "n03658185",
+"devkit_id": 371,
+"words": "letter opener, paper knife, paperknife",
+"parents": [
+1513
+],
+"parent_wnids": [
+"n03623556"
+]
+},
+{
+"cls": 624,
+"wnid": "n03661043",
+"devkit_id": 687,
+"words": "library",
+"parents": [
+1682
+],
+"parent_wnids": [
+"n02913152"
+]
+},
+{
+"cls": 625,
+"wnid": "n03662601",
+"devkit_id": 238,
+"words": "lifeboat",
+"parents": [
+1631
+],
+"parent_wnids": [
+"n04158807"
+]
+},
+{
+"cls": 626,
+"wnid": "n03666591",
+"devkit_id": 546,
+"words": "lighter, light, igniter, ignitor",
+"parents": [
+1390
+],
+"parent_wnids": [
+"n03183080"
+]
+},
+{
+"cls": 627,
+"wnid": "n03670208",
+"devkit_id": 270,
+"words": "limousine, limo",
+"parents": [
+1549
+],
+"parent_wnids": [
+"n02958343"
+]
+},
+{
+"cls": 628,
+"wnid": "n03673027",
+"devkit_id": 244,
+"words": "liner, ocean liner",
+"parents": [
+1637
+],
+"parent_wnids": [
+"n03896103"
+]
+},
+{
+"cls": 629,
+"wnid": "n03676483",
+"devkit_id": 867,
+"words": "lipstick, lip rouge",
+"parents": [
+1620
+],
+"parent_wnids": [
+"n03714235"
+]
+},
+{
+"cls": 630,
+"wnid": "n03680355",
+"devkit_id": 973,
+"words": "Loafer",
+"parents": [
+1741
+],
+"parent_wnids": [
+"n04199027"
+]
+},
+{
+"cls": 631,
+"wnid": "n03690938",
+"devkit_id": 894,
+"words": "lotion",
+"parents": [
+1617
+],
+"parent_wnids": [
+"n04447443"
+]
+},
+{
+"cls": 632,
+"wnid": "n03691459",
+"devkit_id": 508,
+"words": "loudspeaker, speaker, speaker unit, loudspeaker system, speaker system",
+"parents": [
+1414
+],
+"parent_wnids": [
+"n03274561"
+]
+},
+{
+"cls": 633,
+"wnid": "n03692522",
+"devkit_id": 536,
+"words": "loupe, jeweler's loupe",
+"parents": [
+1439
+],
+"parent_wnids": [
+"n03484931"
+]
+},
+{
+"cls": 634,
+"wnid": "n03697007",
+"devkit_id": 697,
+"words": "lumbermill, sawmill",
+"parents": [
+1694
+],
+"parent_wnids": [
+"n03316406"
+]
+},
+{
+"cls": 635,
+"wnid": "n03706229",
+"devkit_id": 532,
+"words": "magnetic compass",
+"parents": [
+1432
+],
+"parent_wnids": [
+"n03080497"
+]
+},
+{
+"cls": 636,
+"wnid": "n03709823",
+"devkit_id": 818,
+"words": "mailbag, postbag",
+"parents": [
+1560
+],
+"parent_wnids": [
+"n02773037"
+]
+},
+{
+"cls": 637,
+"wnid": "n03710193",
+"devkit_id": 917,
+"words": "mailbox, letter box",
+"parents": [
+1582
+],
+"parent_wnids": [
+"n02883344"
+]
+},
+{
+"cls": 638,
+"wnid": "n03710637",
+"devkit_id": 782,
+"words": "maillot",
+"parents": [
+1784
+],
+"parent_wnids": [
+"n04434932"
+]
+},
+{
+"cls": 639,
+"wnid": "n03710721",
+"devkit_id": 977,
+"words": "maillot, tank suit",
+"parents": [
+1761
+],
+"parent_wnids": [
+"n04371563"
+]
+},
+{
+"cls": 640,
+"wnid": "n03717622",
+"devkit_id": 763,
+"words": "manhole cover",
+"parents": [
+1810
+],
+"parent_wnids": [
+"n04453910"
+]
+},
+{
+"cls": 641,
+"wnid": "n03720891",
+"devkit_id": 338,
+"words": "maraca",
+"parents": [
+1394
+],
+"parent_wnids": [
+"n03915437"
+]
+},
+{
+"cls": 642,
+"wnid": "n03721384",
+"devkit_id": 339,
+"words": "marimba, xylophone",
+"parents": [
+1394
+],
+"parent_wnids": [
+"n03915437"
+]
+},
+{
+"cls": 643,
+"wnid": "n03724870",
+"devkit_id": 781,
+"words": "mask",
+"parents": [
+1736,
+1752
+],
+"parent_wnids": [
+"n03122748",
+"n03206718"
+]
+},
+{
+"cls": 644,
+"wnid": "n03729826",
+"devkit_id": 984,
+"words": "matchstick",
+"parents": [
+1534
+],
+"parent_wnids": [
+"n04317420"
+]
+},
+{
+"cls": 645,
+"wnid": "n03733131",
+"devkit_id": 598,
+"words": "maypole",
+"parents": [
+1504
+],
+"parent_wnids": [
+"n03988170"
+]
+},
+{
+"cls": 646,
+"wnid": "n03733281",
+"devkit_id": 922,
+"words": "maze, labyrinth",
+"parents": [
+1675
+],
+"parent_wnids": [
+"n04377057"
+]
+},
+{
+"cls": 647,
+"wnid": "n03733805",
+"devkit_id": 946,
+"words": "measuring cup",
+"parents": [
+1584
+],
+"parent_wnids": [
+"n03733644"
+]
+},
+{
+"cls": 648,
+"wnid": "n03742115",
+"devkit_id": 302,
+"words": "medicine chest, medicine cabinet",
+"parents": [
+1656
+],
+"parent_wnids": [
+"n02933112"
+]
+},
+{
+"cls": 649,
+"wnid": "n03743016",
+"devkit_id": 717,
+"words": "megalith, megalithic structure",
+"parents": [
+1709
+],
+"parent_wnids": [
+"n03743902"
+]
+},
+{
+"cls": 650,
+"wnid": "n03759954",
+"devkit_id": 509,
+"words": "microphone, mike",
+"parents": [
+1414
+],
+"parent_wnids": [
+"n03274561"
+]
+},
+{
+"cls": 651,
+"wnid": "n03761084",
+"devkit_id": 661,
+"words": "microwave, microwave oven",
+"parents": [
+1820
+],
+"parent_wnids": [
+"n03620052"
+]
+},
+{
+"cls": 652,
+"wnid": "n03763968",
+"devkit_id": 866,
+"words": "military uniform",
+"parents": [
+1786
+],
+"parent_wnids": [
+"n04509592"
+]
+},
+{
+"cls": 653,
+"wnid": "n03764736",
+"devkit_id": 875,
+"words": "milk can",
+"parents": [
+1577
+],
+"parent_wnids": [
+"n02946921"
+]
+},
+{
+"cls": 654,
+"wnid": "n03769881",
+"devkit_id": 920,
+"words": "minibus",
+"parents": [
+1647
+],
+"parent_wnids": [
+"n02924116"
+]
+},
+{
+"cls": 655,
+"wnid": "n03770439",
+"devkit_id": 880,
+"words": "miniskirt, mini",
+"parents": [
+1766
+],
+"parent_wnids": [
+"n04230808"
+]
+},
+{
+"cls": 656,
+"wnid": "n03770679",
+"devkit_id": 271,
+"words": "minivan",
+"parents": [
+1549,
+1554
+],
+"parent_wnids": [
+"n02958343",
+"n03896419"
+]
+},
+{
+"cls": 657,
+"wnid": "n03773504",
+"devkit_id": 251,
+"words": "missile",
+"parents": [
+1442,
+1641
+],
+"parent_wnids": [
+"n04565375",
+"n04099429"
+]
+},
+{
+"cls": 658,
+"wnid": "n03775071",
+"devkit_id": 871,
+"words": "mitten",
+"parents": [
+1777
+],
+"parent_wnids": [
+"n03441112"
+]
+},
+{
+"cls": 659,
+"wnid": "n03775546",
+"devkit_id": 829,
+"words": "mixing bowl",
+"parents": [
+1564
+],
+"parent_wnids": [
+"n02880940"
+]
+},
+{
+"cls": 660,
+"wnid": "n03776460",
+"devkit_id": 290,
+"words": "mobile home, manufactured home",
+"parents": [
+1556,
+1706
+],
+"parent_wnids": [
+"n04467099",
+"n03546340"
+]
+},
+{
+"cls": 661,
+"wnid": "n03777568",
+"devkit_id": 272,
+"words": "Model T",
+"parents": [
+1549
+],
+"parent_wnids": [
+"n02958343"
+]
+},
+{
+"cls": 662,
+"wnid": "n03777754",
+"devkit_id": 764,
+"words": "modem",
+"parents": [
+1606
+],
+"parent_wnids": [
+"n03278248"
+]
+},
+{
+"cls": 663,
+"wnid": "n03781244",
+"devkit_id": 686,
+"words": "monastery",
+"parents": [
+1686
+],
+"parent_wnids": [
+"n04073948"
+]
+},
+{
+"cls": 664,
+"wnid": "n03782006",
+"devkit_id": 869,
+"words": "monitor",
+"parents": [
+1606
+],
+"parent_wnids": [
+"n03278248"
+]
+},
+{
+"cls": 665,
+"wnid": "n03785016",
+"devkit_id": 277,
+"words": "moped",
+"parents": [
+1551
+],
+"parent_wnids": [
+"n03769722"
+]
+},
+{
+"cls": 666,
+"wnid": "n03786901",
+"devkit_id": 824,
+"words": "mortar",
+"parents": [
+1567
+],
+"parent_wnids": [
+"n04531098"
+]
+},
+{
+"cls": 667,
+"wnid": "n03787032",
+"devkit_id": 854,
+"words": "mortarboard",
+"parents": [
+1780
+],
+"parent_wnids": [
+"n02954340"
+]
+},
+{
+"cls": 668,
+"wnid": "n03788195",
+"devkit_id": 691,
+"words": "mosque",
+"parents": [
+1689
+],
+"parent_wnids": [
+"n03953416"
+]
+},
+{
+"cls": 669,
+"wnid": "n03788365",
+"devkit_id": 852,
+"words": "mosquito net",
+"parents": [
+1802
+],
+"parent_wnids": [
+"n04151581"
+]
+},
+{
+"cls": 670,
+"wnid": "n03791053",
+"devkit_id": 260,
+"words": "motor scooter, scooter",
+"parents": [
+1541
+],
+"parent_wnids": [
+"n04576211"
+]
+},
+{
+"cls": 671,
+"wnid": "n03792782",
+"devkit_id": 255,
+"words": "mountain bike, all-terrain bike, off-roader",
+"parents": [
+1542
+],
+"parent_wnids": [
+"n02834778"
+]
+},
+{
+"cls": 672,
+"wnid": "n03792972",
+"devkit_id": 728,
+"words": "mountain tent",
+"parents": [
+1719
+],
+"parent_wnids": [
+"n04411264"
+]
+},
+{
+"cls": 673,
+"wnid": "n03793489",
+"devkit_id": 511,
+"words": "mouse, computer mouse",
+"parents": [
+1415
+],
+"parent_wnids": [
+"n03277771"
+]
+},
+{
+"cls": 674,
+"wnid": "n03794056",
+"devkit_id": 599,
+"words": "mousetrap",
+"parents": [
+1505
+],
+"parent_wnids": [
+"n04474466"
+]
+},
+{
+"cls": 675,
+"wnid": "n03796401",
+"devkit_id": 284,
+"words": "moving van",
+"parents": [
+1553
+],
+"parent_wnids": [
+"n04520170"
+]
+},
+{
+"cls": 676,
+"wnid": "n03803284",
+"devkit_id": 588,
+"words": "muzzle",
+"parents": [
+1483
+],
+"parent_wnids": [
+"n04081844"
+]
+},
+{
+"cls": 677,
+"wnid": "n03804744",
+"devkit_id": 585,
+"words": "nail",
+"parents": [
+1487
+],
+"parent_wnids": [
+"n03323703"
+]
+},
+{
+"cls": 678,
+"wnid": "n03814639",
+"devkit_id": 595,
+"words": "neck brace",
+"parents": [
+1499
+],
+"parent_wnids": [
+"n02887209"
+]
+},
+{
+"cls": 679,
+"wnid": "n03814906",
+"devkit_id": 755,
+"words": "necklace",
+"parents": [
+1832
+],
+"parent_wnids": [
+"n03597469"
+]
+},
+{
+"cls": 680,
+"wnid": "n03825788",
+"devkit_id": 915,
+"words": "nipple",
+"parents": [
+1811
+],
+"parent_wnids": [
+"n02954938"
+]
+},
+{
+"cls": 681,
+"wnid": "n03832673",
+"devkit_id": 552,
+"words": "notebook, notebook computer",
+"parents": [
+1460
+],
+"parent_wnids": [
+"n03985232"
+]
+},
+{
+"cls": 682,
+"wnid": "n03837869",
+"devkit_id": 699,
+"words": "obelisk",
+"parents": [
+1695
+],
+"parent_wnids": [
+"n03074380"
+]
+},
+{
+"cls": 683,
+"wnid": "n03838899",
+"devkit_id": 354,
+"words": "oboe, hautboy, hautbois",
+"parents": [
+1405
+],
+"parent_wnids": [
+"n03228016"
+]
+},
+{
+"cls": 684,
+"wnid": "n03840681",
+"devkit_id": 351,
+"words": "ocarina, sweet potato",
+"parents": [
+1399
+],
+"parent_wnids": [
+"n04586932"
+]
+},
+{
+"cls": 685,
+"wnid": "n03841143",
+"devkit_id": 520,
+"words": "odometer, hodometer, mileometer, milometer",
+"parents": [
+1424
+],
+"parent_wnids": [
+"n03753077"
+]
+},
+{
+"cls": 686,
+"wnid": "n03843555",
+"devkit_id": 513,
+"words": "oil filter",
+"parents": [
+1418
+],
+"parent_wnids": [
+"n03339643"
+]
+},
+{
+"cls": 687,
+"wnid": "n03854065",
+"devkit_id": 333,
+"words": "organ, pipe organ",
+"parents": [
+1392,
+1399
+],
+"parent_wnids": [
+"n03614532",
+"n04586932"
+]
+},
+{
+"cls": 688,
+"wnid": "n03857828",
+"devkit_id": 870,
+"words": "oscilloscope, scope, cathode-ray oscilloscope, CRO",
+"parents": [
+1606
+],
+"parent_wnids": [
+"n03278248"
+]
+},
+{
+"cls": 689,
+"wnid": "n03866082",
+"devkit_id": 937,
+"words": "overskirt",
+"parents": [
+1766
+],
+"parent_wnids": [
+"n04230808"
+]
+},
+{
+"cls": 690,
+"wnid": "n03868242",
+"devkit_id": 295,
+"words": "oxcart",
+"parents": [
+1558
+],
+"parent_wnids": [
+"n02970849"
+]
+},
+{
+"cls": 691,
+"wnid": "n03868863",
+"devkit_id": 506,
+"words": "oxygen mask",
+"parents": [
+1411
+],
+"parent_wnids": [
+"n02895606"
+]
+},
+{
+"cls": 692,
+"wnid": "n03871628",
+"devkit_id": 921,
+"words": "packet",
+"parents": [
+1581
+],
+"parent_wnids": [
+"n03871083"
+]
+},
+{
+"cls": 693,
+"wnid": "n03873416",
+"devkit_id": 826,
+"words": "paddle, boat paddle",
+"parents": [
+1530
+],
+"parent_wnids": [
+"n03837422"
+]
+},
+{
+"cls": 694,
+"wnid": "n03874293",
+"devkit_id": 564,
+"words": "paddlewheel, paddle wheel",
+"parents": [
+1469
+],
+"parent_wnids": [
+"n04574999"
+]
+},
+{
+"cls": 695,
+"wnid": "n03874599",
+"devkit_id": 584,
+"words": "padlock",
+"parents": [
+1489
+],
+"parent_wnids": [
+"n03682487"
+]
+},
+{
+"cls": 696,
+"wnid": "n03876231",
+"devkit_id": 504,
+"words": "paintbrush",
+"parents": [
+1409,
+1527
+],
+"parent_wnids": [
+"n02730265",
+"n02908217"
+]
+},
+{
+"cls": 697,
+"wnid": "n03877472",
+"devkit_id": 759,
+"words": "pajama, pyjama, pj's, jammies",
+"parents": [
+1787
+],
+"parent_wnids": [
+"n03825080"
+]
+},
+{
+"cls": 698,
+"wnid": "n03877845",
+"devkit_id": 685,
+"words": "palace",
+"parents": [
+1685
+],
+"parent_wnids": [
+"n04079244"
+]
+},
+{
+"cls": 699,
+"wnid": "n03884397",
+"devkit_id": 352,
+"words": "panpipe, pandean pipe, syrinx",
+"parents": [
+1402
+],
+"parent_wnids": [
+"n03945615"
+]
+},
+{
+"cls": 700,
+"wnid": "n03887697",
+"devkit_id": 877,
+"words": "paper towel",
+"parents": [
+1735
+],
+"parent_wnids": [
+"n04459362"
+]
+},
+{
+"cls": 701,
+"wnid": "n03888257",
+"devkit_id": 942,
+"words": "parachute, chute",
+"parents": [
+1616
+],
+"parent_wnids": [
+"n04077734"
+]
+},
+{
+"cls": 702,
+"wnid": "n03888605",
+"devkit_id": 994,
+"words": "parallel bars, bars",
+"parents": [
+1590
+],
+"parent_wnids": [
+"n03472232"
+]
+},
+{
+"cls": 703,
+"wnid": "n03891251",
+"devkit_id": 306,
+"words": "park bench",
+"parents": [
+1661
+],
+"parent_wnids": [
+"n02828884"
+]
+},
+{
+"cls": 704,
+"wnid": "n03891332",
+"devkit_id": 527,
+"words": "parking meter",
+"parents": [
+1429
+],
+"parent_wnids": [
+"n04438304"
+]
+},
+{
+"cls": 705,
+"wnid": "n03895866",
+"devkit_id": 257,
+"words": "passenger car, coach, carriage",
+"parents": [
+1543
+],
+"parent_wnids": [
+"n02959942"
+]
+},
+{
+"cls": 706,
+"wnid": "n03899768",
+"devkit_id": 679,
+"words": "patio, terrace",
+"parents": [
+1680
+],
+"parent_wnids": [
+"n02735688"
+]
+},
+{
+"cls": 707,
+"wnid": "n03902125",
+"devkit_id": 843,
+"words": "pay-phone, pay-station",
+"parents": [
+1612
+],
+"parent_wnids": [
+"n04401088"
+]
+},
+{
+"cls": 708,
+"wnid": "n03903868",
+"devkit_id": 732,
+"words": "pedestal, plinth, footstall",
+"parents": [
+1724
+],
+"parent_wnids": [
+"n04360501"
+]
+},
+{
+"cls": 709,
+"wnid": "n03908618",
+"devkit_id": 842,
+"words": "pencil box, pencil case",
+"parents": [
+1582
+],
+"parent_wnids": [
+"n02883344"
+]
+},
+{
+"cls": 710,
+"wnid": "n03908714",
+"devkit_id": 850,
+"words": "pencil sharpener",
+"parents": [
+1529
+],
+"parent_wnids": [
+"n04185071"
+]
+},
+{
+"cls": 711,
+"wnid": "n03916031",
+"devkit_id": 883,
+"words": "perfume, essence",
+"parents": [
+1617
+],
+"parent_wnids": [
+"n04447443"
+]
+},
+{
+"cls": 712,
+"wnid": "n03920288",
+"devkit_id": 783,
+"words": "Petri dish",
+"parents": [
+1563
+],
+"parent_wnids": [
+"n03206908"
+]
+},
+{
+"cls": 713,
+"wnid": "n03924679",
+"devkit_id": 789,
+"words": "photocopier",
+"parents": [
+1615
+],
+"parent_wnids": [
+"n03257586"
+]
+},
+{
+"cls": 714,
+"wnid": "n03929660",
+"devkit_id": 575,
+"words": "pick, plectrum, plectron",
+"parents": [
+1390
+],
+"parent_wnids": [
+"n03183080"
+]
+},
+{
+"cls": 715,
+"wnid": "n03929855",
+"devkit_id": 926,
+"words": "pickelhaube",
+"parents": [
+1796
+],
+"parent_wnids": [
+"n03513376"
+]
+},
+{
+"cls": 716,
+"wnid": "n03930313",
+"devkit_id": 722,
+"words": "picket fence, paling",
+"parents": [
+1712
+],
+"parent_wnids": [
+"n03327234"
+]
+},
+{
+"cls": 717,
+"wnid": "n03930630",
+"devkit_id": 281,
+"words": "pickup, pickup truck",
+"parents": [
+1552
+],
+"parent_wnids": [
+"n04490091"
+]
+},
+{
+"cls": 718,
+"wnid": "n03933933",
+"devkit_id": 596,
+"words": "pier",
+"parents": [
+1500
+],
+"parent_wnids": [
+"n04359589"
+]
+},
+{
+"cls": 719,
+"wnid": "n03935335",
+"devkit_id": 931,
+"words": "piggy bank, penny bank",
+"parents": [
+1562
+],
+"parent_wnids": [
+"n04139859"
+]
+},
+{
+"cls": 720,
+"wnid": "n03937543",
+"devkit_id": 901,
+"words": "pill bottle",
+"parents": [
+1570
+],
+"parent_wnids": [
+"n02876657"
+]
+},
+{
+"cls": 721,
+"wnid": "n03938244",
+"devkit_id": 888,
+"words": "pillow",
+"parents": [
+1813
+],
+"parent_wnids": [
+"n03151500"
+]
+},
+{
+"cls": 722,
+"wnid": "n03942813",
+"devkit_id": 841,
+"words": "ping-pong ball",
+"parents": [
+1597
+],
+"parent_wnids": [
+"n02778669"
+]
+},
+{
+"cls": 723,
+"wnid": "n03944341",
+"devkit_id": 565,
+"words": "pinwheel",
+"parents": [
+1469
+],
+"parent_wnids": [
+"n04574999"
+]
+},
+{
+"cls": 724,
+"wnid": "n03947888",
+"devkit_id": 245,
+"words": "pirate, pirate ship",
+"parents": [
+1635
+],
+"parent_wnids": [
+"n04194289"
+]
+},
+{
+"cls": 725,
+"wnid": "n03950228",
+"devkit_id": 983,
+"words": "pitcher, ewer",
+"parents": [
+1567
+],
+"parent_wnids": [
+"n04531098"
+]
+},
+{
+"cls": 726,
+"wnid": "n03954731",
+"devkit_id": 372,
+"words": "plane, carpenter's plane, woodworking plane",
+"parents": [
+1511,
+1516
+],
+"parent_wnids": [
+"n03265032",
+"n03489162"
+]
+},
+{
+"cls": 727,
+"wnid": "n03956157",
+"devkit_id": 693,
+"words": "planetarium",
+"parents": [
+1682
+],
+"parent_wnids": [
+"n02913152"
+]
+},
+{
+"cls": 728,
+"wnid": "n03958227",
+"devkit_id": 964,
+"words": "plastic bag",
+"parents": [
+1560
+],
+"parent_wnids": [
+"n02773037"
+]
+},
+{
+"cls": 729,
+"wnid": "n03961711",
+"devkit_id": 731,
+"words": "plate rack",
+"parents": [
+1723
+],
+"parent_wnids": [
+"n04038727"
+]
+},
+{
+"cls": 730,
+"wnid": "n03967562",
+"devkit_id": 381,
+"words": "plow, plough",
+"parents": [
+1508
+],
+"parent_wnids": [
+"n04451818"
+]
+},
+{
+"cls": 731,
+"wnid": "n03970156",
+"devkit_id": 378,
+"words": "plunger, plumber's helper",
+"parents": [
+1516
+],
+"parent_wnids": [
+"n03489162"
+]
+},
+{
+"cls": 732,
+"wnid": "n03976467",
+"devkit_id": 857,
+"words": "Polaroid camera, Polaroid Land camera",
+"parents": [
+1599
+],
+"parent_wnids": [
+"n02942699"
+]
+},
+{
+"cls": 733,
+"wnid": "n03976657",
+"devkit_id": 923,
+"words": "pole",
+"parents": [
+1531
+],
+"parent_wnids": [
+"n04100174"
+]
+},
+{
+"cls": 734,
+"wnid": "n03977966",
+"devkit_id": 285,
+"words": "police van, police wagon, paddy wagon, patrol wagon, wagon, black Maria",
+"parents": [
+1553
+],
+"parent_wnids": [
+"n04520170"
+]
+},
+{
+"cls": 735,
+"wnid": "n03980874",
+"devkit_id": 855,
+"words": "poncho",
+"parents": [
+1768
+],
+"parent_wnids": [
+"n03045337"
+]
+},
+{
+"cls": 736,
+"wnid": "n03982430",
+"devkit_id": 314,
+"words": "pool table, billiard table, snooker table",
+"parents": [
+1594,
+1666
+],
+"parent_wnids": [
+"n03414162",
+"n04379243"
+]
+},
+{
+"cls": 737,
+"wnid": "n03983396",
+"devkit_id": 788,
+"words": "pop bottle, soda bottle",
+"parents": [
+1570
+],
+"parent_wnids": [
+"n02876657"
+]
+},
+{
+"cls": 738,
+"wnid": "n03991062",
+"devkit_id": 838,
+"words": "pot, flowerpot",
+"parents": [
+1540
+],
+"parent_wnids": [
+"n03094503"
+]
+},
+{
+"cls": 739,
+"wnid": "n03992509",
+"devkit_id": 566,
+"words": "potter's wheel",
+"parents": [
+1469
+],
+"parent_wnids": [
+"n04574999"
+]
+},
+{
+"cls": 740,
+"wnid": "n03995372",
+"devkit_id": 373,
+"words": "power drill",
+"parents": [
+1453,
+1514
+],
+"parent_wnids": [
+"n03997484",
+"n03239726"
+]
+},
+{
+"cls": 741,
+"wnid": "n03998194",
+"devkit_id": 769,
+"words": "prayer rug, prayer mat",
+"parents": [
+1669
+],
+"parent_wnids": [
+"n04118021"
+]
+},
+{
+"cls": 742,
+"wnid": "n04004767",
+"devkit_id": 556,
+"words": "printer",
+"parents": [
+1462,
+1610
+],
+"parent_wnids": [
+"n04004475",
+"n03916720"
+]
+},
+{
+"cls": 743,
+"wnid": "n04005630",
+"devkit_id": 702,
+"words": "prison, prison house",
+"parents": [
+1701
+],
+"parent_wnids": [
+"n03111690"
+]
+},
+{
+"cls": 744,
+"wnid": "n04008634",
+"devkit_id": 542,
+"words": "projectile, missile",
+"parents": [
+1442
+],
+"parent_wnids": [
+"n04565375"
+]
+},
+{
+"cls": 745,
+"wnid": "n04009552",
+"devkit_id": 534,
+"words": "projector",
+"parents": [
+1433
+],
+"parent_wnids": [
+"n03852280"
+]
+},
+{
+"cls": 746,
+"wnid": "n04019541",
+"devkit_id": 572,
+"words": "puck, hockey puck",
+"parents": [
+1475
+],
+"parent_wnids": [
+"n03208556"
+]
+},
+{
+"cls": 747,
+"wnid": "n04023962",
+"devkit_id": 846,
+"words": "punching bag, punch bag, punching ball, punchball",
+"parents": [
+1597
+],
+"parent_wnids": [
+"n02778669"
+]
+},
+{
+"cls": 748,
+"wnid": "n04026417",
+"devkit_id": 939,
+"words": "purse",
+"parents": [
+1560
+],
+"parent_wnids": [
+"n02773037"
+]
+},
+{
+"cls": 749,
+"wnid": "n04033901",
+"devkit_id": 862,
+"words": "quill, quill pen",
+"parents": [
+1533
+],
+"parent_wnids": [
+"n03906997"
+]
+},
+{
+"cls": 750,
+"wnid": "n04033995",
+"devkit_id": 976,
+"words": "quilt, comforter, comfort, puff",
+"parents": [
+1747
+],
+"parent_wnids": [
+"n02820210"
+]
+},
+{
+"cls": 751,
+"wnid": "n04037443",
+"devkit_id": 273,
+"words": "racer, race car, racing car",
+"parents": [
+1549
+],
+"parent_wnids": [
+"n02958343"
+]
+},
+{
+"cls": 752,
+"wnid": "n04039381",
+"devkit_id": 860,
+"words": "racket, racquet",
+"parents": [
+1539
+],
+"parent_wnids": [
+"n04285622"
+]
+},
+{
+"cls": 753,
+"wnid": "n04040759",
+"devkit_id": 571,
+"words": "radiator",
+"parents": [
+1465
+],
+"parent_wnids": [
+"n03738472"
+]
+},
+{
+"cls": 754,
+"wnid": "n04041544",
+"devkit_id": 863,
+"words": "radio, wireless",
+"parents": [
+1676
+],
+"parent_wnids": [
+"n03078287"
+]
+},
+{
+"cls": 755,
+"wnid": "n04044716",
+"devkit_id": 537,
+"words": "radio telescope, radio reflector",
+"parents": [
+1441
+],
+"parent_wnids": [
+"n02751295"
+]
+},
+{
+"cls": 756,
+"wnid": "n04049303",
+"devkit_id": 927,
+"words": "rain barrel",
+"parents": [
+1574
+],
+"parent_wnids": [
+"n03035510"
+]
+},
+{
+"cls": 757,
+"wnid": "n04065272",
+"devkit_id": 286,
+"words": "recreational vehicle, RV, R.V.",
+"parents": [
+1545
+],
+"parent_wnids": [
+"n04170037"
+]
+},
+{
+"cls": 758,
+"wnid": "n04067472",
+"devkit_id": 570,
+"words": "reel",
+"parents": [
+1472
+],
+"parent_wnids": [
+"n04586421"
+]
+},
+{
+"cls": 759,
+"wnid": "n04069434",
+"devkit_id": 965,
+"words": "reflex camera",
+"parents": [
+1599
+],
+"parent_wnids": [
+"n02942699"
+]
+},
+{
+"cls": 760,
+"wnid": "n04070727",
+"devkit_id": 668,
+"words": "refrigerator, icebox",
+"parents": [
+1823
+],
+"parent_wnids": [
+"n04580493"
+]
+},
+{
+"cls": 761,
+"wnid": "n04074963",
+"devkit_id": 578,
+"words": "remote control, remote",
+"parents": [
+1390
+],
+"parent_wnids": [
+"n03183080"
+]
+},
+{
+"cls": 762,
+"wnid": "n04081281",
+"devkit_id": 694,
+"words": "restaurant, eating house, eating place, eatery",
+"parents": [
+1682
+],
+"parent_wnids": [
+"n02913152"
+]
+},
+{
+"cls": 763,
+"wnid": "n04086273",
+"devkit_id": 219,
+"words": "revolver, six-gun, six-shooter",
+"parents": [
+1449
+],
+"parent_wnids": [
+"n03948459"
+]
+},
+{
+"cls": 764,
+"wnid": "n04090263",
+"devkit_id": 541,
+"words": "rifle",
+"parents": [
+1444
+],
+"parent_wnids": [
+"n03343853"
+]
+},
+{
+"cls": 765,
+"wnid": "n04099969",
+"devkit_id": 310,
+"words": "rocking chair, rocker",
+"parents": [
+1662
+],
+"parent_wnids": [
+"n03001627"
+]
+},
+{
+"cls": 766,
+"wnid": "n04111531",
+"devkit_id": 663,
+"words": "rotisserie",
+"parents": [
+1822
+],
+"parent_wnids": [
+"n03862676"
+]
+},
+{
+"cls": 767,
+"wnid": "n04116512",
+"devkit_id": 997,
+"words": "rubber eraser, rubber, pencil eraser",
+"parents": [
+1528
+],
+"parent_wnids": [
+"n03294833"
+]
+},
+{
+"cls": 768,
+"wnid": "n04118538",
+"devkit_id": 876,
+"words": "rugby ball",
+"parents": [
+1597
+],
+"parent_wnids": [
+"n02778669"
+]
+},
+{
+"cls": 769,
+"wnid": "n04118776",
+"devkit_id": 519,
+"words": "rule, ruler",
+"parents": [
+1423
+],
+"parent_wnids": [
+"n03735637"
+]
+},
+{
+"cls": 770,
+"wnid": "n04120489",
+"devkit_id": 760,
+"words": "running shoe",
+"parents": [
+1741
+],
+"parent_wnids": [
+"n04199027"
+]
+},
+{
+"cls": 771,
+"wnid": "n04125021",
+"devkit_id": 753,
+"words": "safe",
+"parents": [
+1583
+],
+"parent_wnids": [
+"n04340750"
+]
+},
+{
+"cls": 772,
+"wnid": "n04127249",
+"devkit_id": 586,
+"words": "safety pin",
+"parents": [
+1490
+],
+"parent_wnids": [
+"n03940256"
+]
+},
+{
+"cls": 773,
+"wnid": "n04131690",
+"devkit_id": 952,
+"words": "saltshaker, salt shaker",
+"parents": [
+1566
+],
+"parent_wnids": [
+"n04183329"
+]
+},
+{
+"cls": 774,
+"wnid": "n04133789",
+"devkit_id": 751,
+"words": "sandal",
+"parents": [
+1741
+],
+"parent_wnids": [
+"n04199027"
+]
+},
+{
+"cls": 775,
+"wnid": "n04136333",
+"devkit_id": 938,
+"words": "sarong",
+"parents": [
+1766
+],
+"parent_wnids": [
+"n04230808"
+]
+},
+{
+"cls": 776,
+"wnid": "n04141076",
+"devkit_id": 355,
+"words": "sax, saxophone",
+"parents": [
+1406
+],
+"parent_wnids": [
+"n04222847"
+]
+},
+{
+"cls": 777,
+"wnid": "n04141327",
+"devkit_id": 809,
+"words": "scabbard",
+"parents": [
+1807
+],
+"parent_wnids": [
+"n04187061"
+]
+},
+{
+"cls": 778,
+"wnid": "n04141975",
+"devkit_id": 521,
+"words": "scale, weighing machine",
+"parents": [
+1422
+],
+"parent_wnids": [
+"n03733925"
+]
+},
+{
+"cls": 779,
+"wnid": "n04146614",
+"devkit_id": 962,
+"words": "school bus",
+"parents": [
+1647
+],
+"parent_wnids": [
+"n02924116"
+]
+},
+{
+"cls": 780,
+"wnid": "n04147183",
+"devkit_id": 221,
+"words": "schooner",
+"parents": [
+1633
+],
+"parent_wnids": [
+"n04128837"
+]
+},
+{
+"cls": 781,
+"wnid": "n04149813",
+"devkit_id": 729,
+"words": "scoreboard",
+"parents": [
+1720,
+1731
+],
+"parent_wnids": [
+"n04217882",
+"n02856463"
+]
+},
+{
+"cls": 782,
+"wnid": "n04152593",
+"devkit_id": 510,
+"words": "screen, CRT screen",
+"parents": [
+1416
+],
+"parent_wnids": [
+"n03211117"
+]
+},
+{
+"cls": 783,
+"wnid": "n04153751",
+"devkit_id": 587,
+"words": "screw",
+"parents": [
+1487
+],
+"parent_wnids": [
+"n03323703"
+]
+},
+{
+"cls": 784,
+"wnid": "n04154565",
+"devkit_id": 379,
+"words": "screwdriver",
+"parents": [
+1516
+],
+"parent_wnids": [
+"n03489162"
+]
+},
+{
+"cls": 785,
+"wnid": "n04162706",
+"devkit_id": 589,
+"words": "seat belt, seatbelt",
+"parents": [
+1491
+],
+"parent_wnids": [
+"n04125853"
+]
+},
+{
+"cls": 786,
+"wnid": "n04179913",
+"devkit_id": 559,
+"words": "sewing machine",
+"parents": [
+1464,
+1819
+],
+"parent_wnids": [
+"n04417180",
+"n03528263"
+]
+},
+{
+"cls": 787,
+"wnid": "n04192698",
+"devkit_id": 800,
+"words": "shield, buckler",
+"parents": [
+1803
+],
+"parent_wnids": [
+"n02739668"
+]
+},
+{
+"cls": 788,
+"wnid": "n04200800",
+"devkit_id": 709,
+"words": "shoe shop, shoe-shop, shoe store",
+"parents": [
+1705
+],
+"parent_wnids": [
+"n04202417"
+]
+},
+{
+"cls": 789,
+"wnid": "n04201297",
+"devkit_id": 832,
+"words": "shoji",
+"parents": [
+1739
+],
+"parent_wnids": [
+"n04151940"
+]
+},
+{
+"cls": 790,
+"wnid": "n04204238",
+"devkit_id": 950,
+"words": "shopping basket",
+"parents": [
+1559
+],
+"parent_wnids": [
+"n02801938"
+]
+},
+{
+"cls": 791,
+"wnid": "n04204347",
+"devkit_id": 259,
+"words": "shopping cart",
+"parents": [
+1544
+],
+"parent_wnids": [
+"n03484083"
+]
+},
+{
+"cls": 792,
+"wnid": "n04208210",
+"devkit_id": 380,
+"words": "shovel",
+"parents": [
+1516
+],
+"parent_wnids": [
+"n03489162"
+]
+},
+{
+"cls": 793,
+"wnid": "n04209133",
+"devkit_id": 868,
+"words": "shower cap",
+"parents": [
+1780
+],
+"parent_wnids": [
+"n02954340"
+]
+},
+{
+"cls": 794,
+"wnid": "n04209239",
+"devkit_id": 747,
+"words": "shower curtain",
+"parents": [
+1670
+],
+"parent_wnids": [
+"n03151077"
+]
+},
+{
+"cls": 795,
+"wnid": "n04228054",
+"devkit_id": 590,
+"words": "ski",
+"parents": [
+1492
+],
+"parent_wnids": [
+"n04120093"
+]
+},
+{
+"cls": 796,
+"wnid": "n04229816",
+"devkit_id": 776,
+"words": "ski mask",
+"parents": [
+1806
+],
+"parent_wnids": [
+"n03314378"
+]
+},
+{
+"cls": 797,
+"wnid": "n04235860",
+"devkit_id": 943,
+"words": "sleeping bag",
+"parents": [
+1560
+],
+"parent_wnids": [
+"n02773037"
+]
+},
+{
+"cls": 798,
+"wnid": "n04238763",
+"devkit_id": 549,
+"words": "slide rule, slipstick",
+"parents": [
+1457
+],
+"parent_wnids": [
+"n02708224"
+]
+},
+{
+"cls": 799,
+"wnid": "n04239074",
+"devkit_id": 726,
+"words": "sliding door",
+"parents": [
+1716
+],
+"parent_wnids": [
+"n03221720"
+]
+},
+{
+"cls": 800,
+"wnid": "n04243546",
+"devkit_id": 557,
+"words": "slot, one-armed bandit",
+"parents": [
+1463
+],
+"parent_wnids": [
+"n04243941"
+]
+},
+{
+"cls": 801,
+"wnid": "n04251144",
+"devkit_id": 507,
+"words": "snorkel",
+"parents": [
+1411
+],
+"parent_wnids": [
+"n02895606"
+]
+},
+{
+"cls": 802,
+"wnid": "n04252077",
+"devkit_id": 288,
+"words": "snowmobile",
+"parents": [
+1555
+],
+"parent_wnids": [
+"n04464852"
+]
+},
+{
+"cls": 803,
+"wnid": "n04252225",
+"devkit_id": 278,
+"words": "snowplow, snowplough",
+"parents": [
+1548
+],
+"parent_wnids": [
+"n03791235"
+]
+},
+{
+"cls": 804,
+"wnid": "n04254120",
+"devkit_id": 960,
+"words": "soap dispenser",
+"parents": [
+1580
+],
+"parent_wnids": [
+"n03210683"
+]
+},
+{
+"cls": 805,
+"wnid": "n04254680",
+"devkit_id": 222,
+"words": "soccer ball",
+"parents": [
+1597
+],
+"parent_wnids": [
+"n02778669"
+]
+},
+{
+"cls": 806,
+"wnid": "n04254777",
+"devkit_id": 986,
+"words": "sock",
+"parents": [
+1783
+],
+"parent_wnids": [
+"n03540267"
+]
+},
+{
+"cls": 807,
+"wnid": "n04258138",
+"devkit_id": 577,
+"words": "solar dish, solar collector, solar furnace",
+"parents": [
+1481
+],
+"parent_wnids": [
+"n04069276"
+]
+},
+{
+"cls": 808,
+"wnid": "n04259630",
+"devkit_id": 925,
+"words": "sombrero",
+"parents": [
+1781
+],
+"parent_wnids": [
+"n03497657"
+]
+},
+{
+"cls": 809,
+"wnid": "n04263257",
+"devkit_id": 822,
+"words": "soup bowl",
+"parents": [
+1564
+],
+"parent_wnids": [
+"n02880940"
+]
+},
+{
+"cls": 810,
+"wnid": "n04264628",
+"devkit_id": 858,
+"words": "space bar",
+"parents": [
+1538
+],
+"parent_wnids": [
+"n03613592"
+]
+},
+{
+"cls": 811,
+"wnid": "n04265275",
+"devkit_id": 515,
+"words": "space heater",
+"parents": [
+1419
+],
+"parent_wnids": [
+"n03508101"
+]
+},
+{
+"cls": 812,
+"wnid": "n04266014",
+"devkit_id": 234,
+"words": "space shuttle",
+"parents": [
+1605
+],
+"parent_wnids": [
+"n04264914"
+]
+},
+{
+"cls": 813,
+"wnid": "n04270147",
+"devkit_id": 676,
+"words": "spatula",
+"parents": [
+1525
+],
+"parent_wnids": [
+"n04500060"
+]
+},
+{
+"cls": 814,
+"wnid": "n04273569",
+"devkit_id": 237,
+"words": "speedboat",
+"parents": [
+1630
+],
+"parent_wnids": [
+"n03790230"
+]
+},
+{
+"cls": 815,
+"wnid": "n04275548",
+"devkit_id": 600,
+"words": "spider web, spider's web",
+"parents": [
+1506
+],
+"parent_wnids": [
+"n04568557"
+]
+},
+{
+"cls": 816,
+"wnid": "n04277352",
+"devkit_id": 775,
+"words": "spindle",
+"parents": [
+1534
+],
+"parent_wnids": [
+"n04317420"
+]
+},
+{
+"cls": 817,
+"wnid": "n04285008",
+"devkit_id": 274,
+"words": "sports car, sport car",
+"parents": [
+1549
+],
+"parent_wnids": [
+"n02958343"
+]
+},
+{
+"cls": 818,
+"wnid": "n04286575",
+"devkit_id": 593,
+"words": "spotlight, spot",
+"parents": [
+1495
+],
+"parent_wnids": [
+"n03636248"
+]
+},
+{
+"cls": 819,
+"wnid": "n04296562",
+"devkit_id": 804,
+"words": "stage",
+"parents": [
+1844
+],
+"parent_wnids": [
+"n03961939"
+]
+},
+{
+"cls": 820,
+"wnid": "n04310018",
+"devkit_id": 263,
+"words": "steam locomotive",
+"parents": [
+1547
+],
+"parent_wnids": [
+"n03684823"
+]
+},
+{
+"cls": 821,
+"wnid": "n04311004",
+"devkit_id": 680,
+"words": "steel arch bridge",
+"parents": [
+1681
+],
+"parent_wnids": [
+"n02898711"
+]
+},
+{
+"cls": 822,
+"wnid": "n04311174",
+"devkit_id": 340,
+"words": "steel drum",
+"parents": [
+1394
+],
+"parent_wnids": [
+"n03915437"
+]
+},
+{
+"cls": 823,
+"wnid": "n04317175",
+"devkit_id": 530,
+"words": "stethoscope",
+"parents": [
+1430
+],
+"parent_wnids": [
+"n03739693"
+]
+},
+{
+"cls": 824,
+"wnid": "n04325704",
+"devkit_id": 998,
+"words": "stole",
+"parents": [
+1763
+],
+"parent_wnids": [
+"n04143897"
+]
+},
+{
+"cls": 825,
+"wnid": "n04326547",
+"devkit_id": 724,
+"words": "stone wall",
+"parents": [
+1712
+],
+"parent_wnids": [
+"n03327234"
+]
+},
+{
+"cls": 826,
+"wnid": "n04328186",
+"devkit_id": 528,
+"words": "stopwatch, stop watch",
+"parents": [
+1429
+],
+"parent_wnids": [
+"n04438304"
+]
+},
+{
+"cls": 827,
+"wnid": "n04330267",
+"devkit_id": 516,
+"words": "stove",
+"parents": [
+1419
+],
+"parent_wnids": [
+"n03508101"
+]
+},
+{
+"cls": 828,
+"wnid": "n04332243",
+"devkit_id": 514,
+"words": "strainer",
+"parents": [
+1418
+],
+"parent_wnids": [
+"n03339643"
+]
+},
+{
+"cls": 829,
+"wnid": "n04335435",
+"devkit_id": 287,
+"words": "streetcar, tram, tramcar, trolley, trolley car",
+"parents": [
+1545
+],
+"parent_wnids": [
+"n04170037"
+]
+},
+{
+"cls": 830,
+"wnid": "n04336792",
+"devkit_id": 957,
+"words": "stretcher",
+"parents": [
+1643
+],
+"parent_wnids": [
+"n03678362"
+]
+},
+{
+"cls": 831,
+"wnid": "n04344873",
+"devkit_id": 311,
+"words": "studio couch, day bed",
+"parents": [
+1665
+],
+"parent_wnids": [
+"n03100346"
+]
+},
+{
+"cls": 832,
+"wnid": "n04346328",
+"devkit_id": 692,
+"words": "stupa, tope",
+"parents": [
+1690
+],
+"parent_wnids": [
+"n04210390"
+]
+},
+{
+"cls": 833,
+"wnid": "n04347754",
+"devkit_id": 247,
+"words": "submarine, pigboat, sub, U-boat",
+"parents": [
+1639
+],
+"parent_wnids": [
+"n04348184"
+]
+},
+{
+"cls": 834,
+"wnid": "n04350905",
+"devkit_id": 794,
+"words": "suit, suit of clothes",
+"parents": [
+1759
+],
+"parent_wnids": [
+"n03419014"
+]
+},
+{
+"cls": 835,
+"wnid": "n04355338",
+"devkit_id": 526,
+"words": "sundial",
+"parents": [
+1425
+],
+"parent_wnids": [
+"n04437953"
+]
+},
+{
+"cls": 836,
+"wnid": "n04355933",
+"devkit_id": 574,
+"words": "sunglass",
+"parents": [
+1480
+],
+"parent_wnids": [
+"n03099771"
+]
+},
+{
+"cls": 837,
+"wnid": "n04356056",
+"devkit_id": 535,
+"words": "sunglasses, dark glasses, shades",
+"parents": [
+1434
+],
+"parent_wnids": [
+"n04272054"
+]
+},
+{
+"cls": 838,
+"wnid": "n04357314",
+"devkit_id": 810,
+"words": "sunscreen, sunblock, sun blocker",
+"parents": [
+1618
+],
+"parent_wnids": [
+"n03128519"
+]
+},
+{
+"cls": 839,
+"wnid": "n04366367",
+"devkit_id": 681,
+"words": "suspension bridge",
+"parents": [
+1681
+],
+"parent_wnids": [
+"n02898711"
+]
+},
+{
+"cls": 840,
+"wnid": "n04367480",
+"devkit_id": 828,
+"words": "swab, swob, mop",
+"parents": [
+1526
+],
+"parent_wnids": [
+"n03039947"
+]
+},
+{
+"cls": 841,
+"wnid": "n04370456",
+"devkit_id": 837,
+"words": "sweatshirt",
+"parents": [
+1772
+],
+"parent_wnids": [
+"n04021028"
+]
+},
+{
+"cls": 842,
+"wnid": "n04371430",
+"devkit_id": 945,
+"words": "swimming trunks, bathing trunks",
+"parents": [
+1761
+],
+"parent_wnids": [
+"n04371563"
+]
+},
+{
+"cls": 843,
+"wnid": "n04371774",
+"devkit_id": 569,
+"words": "swing",
+"parents": [
+1467,
+1835
+],
+"parent_wnids": [
+"n03736970",
+"n03964744"
+]
+},
+{
+"cls": 844,
+"wnid": "n04372370",
+"devkit_id": 561,
+"words": "switch, electric switch, electrical switch",
+"parents": [
+1466
+],
+"parent_wnids": [
+"n03096960"
+]
+},
+{
+"cls": 845,
+"wnid": "n04376876",
+"devkit_id": 531,
+"words": "syringe",
+"parents": [
+1430
+],
+"parent_wnids": [
+"n03739693"
+]
+},
+{
+"cls": 846,
+"wnid": "n04380533",
+"devkit_id": 304,
+"words": "table lamp",
+"parents": [
+1658
+],
+"parent_wnids": [
+"n03636649"
+]
+},
+{
+"cls": 847,
+"wnid": "n04389033",
+"devkit_id": 250,
+"words": "tank, army tank, armored combat vehicle, armoured combat vehicle",
+"parents": [
+1546,
+1555,
+1640
+],
+"parent_wnids": [
+"n02740533",
+"n04464852",
+"n03764276"
+]
+},
+{
+"cls": 848,
+"wnid": "n04392985",
+"devkit_id": 978,
+"words": "tape player",
+"parents": [
+1606
+],
+"parent_wnids": [
+"n03278248"
+]
+},
+{
+"cls": 849,
+"wnid": "n04398044",
+"devkit_id": 675,
+"words": "teapot",
+"parents": [
+1524
+],
+"parent_wnids": [
+"n03990474"
+]
+},
+{
+"cls": 850,
+"wnid": "n04399382",
+"devkit_id": 786,
+"words": "teddy, teddy bear",
+"parents": [
+1835
+],
+"parent_wnids": [
+"n03964744"
+]
+},
+{
+"cls": 851,
+"wnid": "n04404412",
+"devkit_id": 944,
+"words": "television, television system",
+"parents": [
+1677
+],
+"parent_wnids": [
+"n04400289"
+]
+},
+{
+"cls": 852,
+"wnid": "n04409515",
+"devkit_id": 970,
+"words": "tennis ball",
+"parents": [
+1597
+],
+"parent_wnids": [
+"n02778669"
+]
+},
+{
+"cls": 853,
+"wnid": "n04417672",
+"devkit_id": 989,
+"words": "thatch, thatched roof",
+"parents": [
+1798
+],
+"parent_wnids": [
+"n04105068"
+]
+},
+{
+"cls": 854,
+"wnid": "n04418357",
+"devkit_id": 903,
+"words": "theater curtain, theatre curtain",
+"parents": [
+1670
+],
+"parent_wnids": [
+"n03151077"
+]
+},
+{
+"cls": 855,
+"wnid": "n04423845",
+"devkit_id": 758,
+"words": "thimble",
+"parents": [
+1540,
+1797
+],
+"parent_wnids": [
+"n03094503",
+"n02955065"
+]
+},
+{
+"cls": 856,
+"wnid": "n04428191",
+"devkit_id": 555,
+"words": "thresher, thrasher, threshing machine",
+"parents": [
+1461
+],
+"parent_wnids": [
+"n03322940"
+]
+},
+{
+"cls": 857,
+"wnid": "n04429376",
+"devkit_id": 308,
+"words": "throne",
+"parents": [
+1663
+],
+"parent_wnids": [
+"n03002210"
+]
+},
+{
+"cls": 858,
+"wnid": "n04435653",
+"devkit_id": 780,
+"words": "tile roof",
+"parents": [
+1798
+],
+"parent_wnids": [
+"n04105068"
+]
+},
+{
+"cls": 859,
+"wnid": "n04442312",
+"devkit_id": 664,
+"words": "toaster",
+"parents": [
+1820
+],
+"parent_wnids": [
+"n03620052"
+]
+},
+{
+"cls": 860,
+"wnid": "n04443257",
+"devkit_id": 710,
+"words": "tobacco shop, tobacconist shop, tobacconist",
+"parents": [
+1705
+],
+"parent_wnids": [
+"n04202417"
+]
+},
+{
+"cls": 861,
+"wnid": "n04447861",
+"devkit_id": 312,
+"words": "toilet seat",
+"parents": [
+1660
+],
+"parent_wnids": [
+"n04161981"
+]
+},
+{
+"cls": 862,
+"wnid": "n04456115",
+"devkit_id": 594,
+"words": "torch",
+"parents": [
+1497
+],
+"parent_wnids": [
+"n03665366"
+]
+},
+{
+"cls": 863,
+"wnid": "n04458633",
+"devkit_id": 700,
+"words": "totem pole",
+"parents": [
+1695,
+1834
+],
+"parent_wnids": [
+"n03074380",
+"n03282591"
+]
+},
+{
+"cls": 864,
+"wnid": "n04461696",
+"devkit_id": 282,
+"words": "tow truck, tow car, wrecker",
+"parents": [
+1552
+],
+"parent_wnids": [
+"n04490091"
+]
+},
+{
+"cls": 865,
+"wnid": "n04462240",
+"devkit_id": 711,
+"words": "toyshop",
+"parents": [
+1705
+],
+"parent_wnids": [
+"n04202417"
+]
+},
+{
+"cls": 866,
+"wnid": "n04465501",
+"devkit_id": 289,
+"words": "tractor",
+"parents": [
+1545
+],
+"parent_wnids": [
+"n04170037"
+]
+},
+{
+"cls": 867,
+"wnid": "n04467665",
+"devkit_id": 283,
+"words": "trailer truck, tractor trailer, trucking rig, rig, articulated lorry, semi",
+"parents": [
+1552
+],
+"parent_wnids": [
+"n04490091"
+]
+},
+{
+"cls": 868,
+"wnid": "n04476259",
+"devkit_id": 766,
+"words": "tray",
+"parents": [
+1579
+],
+"parent_wnids": [
+"n04060904"
+]
+},
+{
+"cls": 869,
+"wnid": "n04479046",
+"devkit_id": 825,
+"words": "trench coat",
+"parents": [
+1770
+],
+"parent_wnids": [
+"n04049405"
+]
+},
+{
+"cls": 870,
+"wnid": "n04482393",
+"devkit_id": 291,
+"words": "tricycle, trike, velocipede",
+"parents": [
+1541
+],
+"parent_wnids": [
+"n04576211"
+]
+},
+{
+"cls": 871,
+"wnid": "n04483307",
+"devkit_id": 242,
+"words": "trimaran",
+"parents": [
+1634
+],
+"parent_wnids": [
+"n04128499"
+]
+},
+{
+"cls": 872,
+"wnid": "n04485082",
+"devkit_id": 597,
+"words": "tripod",
+"parents": [
+1501
+],
+"parent_wnids": [
+"n04038440"
+]
+},
+{
+"cls": 873,
+"wnid": "n04486054",
+"devkit_id": 678,
+"words": "triumphal arch",
+"parents": [
+1679,
+1709
+],
+"parent_wnids": [
+"n02733524",
+"n03743902"
+]
+},
+{
+"cls": 874,
+"wnid": "n04487081",
+"devkit_id": 882,
+"words": "trolleybus, trolley coach, trackless trolley",
+"parents": [
+1647
+],
+"parent_wnids": [
+"n02924116"
+]
+},
+{
+"cls": 875,
+"wnid": "n04487394",
+"devkit_id": 349,
+"words": "trombone",
+"parents": [
+1400
+],
+"parent_wnids": [
+"n02891788"
+]
+},
+{
+"cls": 876,
+"wnid": "n04493381",
+"devkit_id": 765,
+"words": "tub, vat",
+"parents": [
+1567
+],
+"parent_wnids": [
+"n04531098"
+]
+},
+{
+"cls": 877,
+"wnid": "n04501370",
+"devkit_id": 727,
+"words": "turnstile",
+"parents": [
+1717
+],
+"parent_wnids": [
+"n03427296"
+]
+},
+{
+"cls": 878,
+"wnid": "n04505470",
+"devkit_id": 544,
+"words": "typewriter keyboard",
+"parents": [
+1450
+],
+"parent_wnids": [
+"n03614007"
+]
+},
+{
+"cls": 879,
+"wnid": "n04507155",
+"devkit_id": 220,
+"words": "umbrella",
+"parents": [
+1809
+],
+"parent_wnids": [
+"n02951843"
+]
+},
+{
+"cls": 880,
+"wnid": "n04509417",
+"devkit_id": 292,
+"words": "unicycle, monocycle",
+"parents": [
+1541
+],
+"parent_wnids": [
+"n04576211"
+]
+},
+{
+"cls": 881,
+"wnid": "n04515003",
+"devkit_id": 334,
+"words": "upright, upright piano",
+"parents": [
+1393
+],
+"parent_wnids": [
+"n03928116"
+]
+},
+{
+"cls": 882,
+"wnid": "n04517823",
+"devkit_id": 666,
+"words": "vacuum, vacuum cleaner",
+"parents": [
+1819
+],
+"parent_wnids": [
+"n03528263"
+]
+},
+{
+"cls": 883,
+"wnid": "n04522168",
+"devkit_id": 874,
+"words": "vase",
+"parents": [
+1569
+],
+"parent_wnids": [
+"n03593526"
+]
+},
+{
+"cls": 884,
+"wnid": "n04523525",
+"devkit_id": 990,
+"words": "vault",
+"parents": [
+1798
+],
+"parent_wnids": [
+"n04105068"
+]
+},
+{
+"cls": 885,
+"wnid": "n04525038",
+"devkit_id": 969,
+"words": "velvet",
+"parents": [
+1733
+],
+"parent_wnids": [
+"n03309808"
+]
+},
+{
+"cls": 886,
+"wnid": "n04525305",
+"devkit_id": 558,
+"words": "vending machine",
+"parents": [
+1463
+],
+"parent_wnids": [
+"n04243941"
+]
+},
+{
+"cls": 887,
+"wnid": "n04532106",
+"devkit_id": 790,
+"words": "vestment",
+"parents": [
+1758
+],
+"parent_wnids": [
+"n03450516"
+]
+},
+{
+"cls": 888,
+"wnid": "n04532670",
+"devkit_id": 682,
+"words": "viaduct",
+"parents": [
+1681
+],
+"parent_wnids": [
+"n02898711"
+]
+},
+{
+"cls": 889,
+"wnid": "n04536866",
+"devkit_id": 343,
+"words": "violin, fiddle",
+"parents": [
+1396
+],
+"parent_wnids": [
+"n02880546"
+]
+},
+{
+"cls": 890,
+"wnid": "n04540053",
+"devkit_id": 936,
+"words": "volleyball",
+"parents": [
+1597
+],
+"parent_wnids": [
+"n02778669"
+]
+},
+{
+"cls": 891,
+"wnid": "n04542943",
+"devkit_id": 665,
+"words": "waffle iron",
+"parents": [
+1820
+],
+"parent_wnids": [
+"n03620052"
+]
+},
+{
+"cls": 892,
+"wnid": "n04548280",
+"devkit_id": 524,
+"words": "wall clock",
+"parents": [
+1427
+],
+"parent_wnids": [
+"n03046257"
+]
+},
+{
+"cls": 893,
+"wnid": "n04548362",
+"devkit_id": 928,
+"words": "wallet, billfold, notecase, pocketbook",
+"parents": [
+1585
+],
+"parent_wnids": [
+"n02974697"
+]
+},
+{
+"cls": 894,
+"wnid": "n04550184",
+"devkit_id": 317,
+"words": "wardrobe, closet, press",
+"parents": [
+1652
+],
+"parent_wnids": [
+"n03405725"
+]
+},
+{
+"cls": 895,
+"wnid": "n04552348",
+"devkit_id": 231,
+"words": "warplane, military plane",
+"parents": [
+1625,
+1640
+],
+"parent_wnids": [
+"n03510583",
+"n03764276"
+]
+},
+{
+"cls": 896,
+"wnid": "n04553703",
+"devkit_id": 906,
+"words": "washbasin, handbasin, washbowl, lavabo, wash-hand basin",
+"parents": [
+1568
+],
+"parent_wnids": [
+"n02801525"
+]
+},
+{
+"cls": 897,
+"wnid": "n04554684",
+"devkit_id": 669,
+"words": "washer, automatic washer, washing machine",
+"parents": [
+1823
+],
+"parent_wnids": [
+"n04580493"
+]
+},
+{
+"cls": 898,
+"wnid": "n04557648",
+"devkit_id": 958,
+"words": "water bottle",
+"parents": [
+1570
+],
+"parent_wnids": [
+"n02876657"
+]
+},
+{
+"cls": 899,
+"wnid": "n04560804",
+"devkit_id": 819,
+"words": "water jug",
+"parents": [
+1571
+],
+"parent_wnids": [
+"n03603722"
+]
+},
+{
+"cls": 900,
+"wnid": "n04562935",
+"devkit_id": 795,
+"words": "water tower",
+"parents": [
+1573
+],
+"parent_wnids": [
+"n04078574"
+]
+},
+{
+"cls": 901,
+"wnid": "n04579145",
+"devkit_id": 772,
+"words": "whiskey jug",
+"parents": [
+1571
+],
+"parent_wnids": [
+"n03603722"
+]
+},
+{
+"cls": 902,
+"wnid": "n04579432",
+"devkit_id": 502,
+"words": "whistle",
+"parents": [
+1407,
+1493
+],
+"parent_wnids": [
+"n02676261",
+"n04217718"
+]
+},
+{
+"cls": 903,
+"wnid": "n04584207",
+"devkit_id": 899,
+"words": "wig",
+"parents": [
+1753
+],
+"parent_wnids": [
+"n03476083"
+]
+},
+{
+"cls": 904,
+"wnid": "n04589890",
+"devkit_id": 912,
+"words": "window screen",
+"parents": [
+1802
+],
+"parent_wnids": [
+"n04151581"
+]
+},
+{
+"cls": 905,
+"wnid": "n04590129",
+"devkit_id": 904,
+"words": "window shade",
+"parents": [
+1800
+],
+"parent_wnids": [
+"n04589190"
+]
+},
+{
+"cls": 906,
+"wnid": "n04591157",
+"devkit_id": 935,
+"words": "Windsor tie",
+"parents": [
+1765
+],
+"parent_wnids": [
+"n03815615"
+]
+},
+{
+"cls": 907,
+"wnid": "n04591713",
+"devkit_id": 831,
+"words": "wine bottle",
+"parents": [
+1570
+],
+"parent_wnids": [
+"n02876657"
+]
+},
+{
+"cls": 908,
+"wnid": "n04592741",
+"devkit_id": 503,
+"words": "wing",
+"parents": [
+1408
+],
+"parent_wnids": [
+"n02688443"
+]
+},
+{
+"cls": 909,
+"wnid": "n04596742",
+"devkit_id": 672,
+"words": "wok",
+"parents": [
+1523
+],
+"parent_wnids": [
+"n03880531"
+]
+},
+{
+"cls": 910,
+"wnid": "n04597913",
+"devkit_id": 951,
+"words": "wooden spoon",
+"parents": [
+1561,
+1838
+],
+"parent_wnids": [
+"n04284002",
+"n04597804"
+]
+},
+{
+"cls": 911,
+"wnid": "n04599235",
+"devkit_id": 815,
+"words": "wool, woolen, woollen",
+"parents": [
+1733
+],
+"parent_wnids": [
+"n03309808"
+]
+},
+{
+"cls": 912,
+"wnid": "n04604644",
+"devkit_id": 723,
+"words": "worm fence, snake fence, snake-rail fence, Virginia fence",
+"parents": [
+1713
+],
+"parent_wnids": [
+"n04046974"
+]
+},
+{
+"cls": 913,
+"wnid": "n04606251",
+"devkit_id": 248,
+"words": "wreck",
+"parents": [
+1635
+],
+"parent_wnids": [
+"n04194289"
+]
+},
+{
+"cls": 914,
+"wnid": "n04612504",
+"devkit_id": 240,
+"words": "yawl",
+"parents": [
+1632
+],
+"parent_wnids": [
+"n04244997"
+]
+},
+{
+"cls": 915,
+"wnid": "n04613696",
+"devkit_id": 714,
+"words": "yurt",
+"parents": [
+1707
+],
+"parent_wnids": [
+"n03259505"
+]
+},
+{
+"cls": 916,
+"wnid": "n06359193",
+"devkit_id": 553,
+"words": "web site, website, internet site, site",
+"parents": [
+1456
+],
+"parent_wnids": [
+"n03082979"
+]
+},
+{
+"cls": 917,
+"wnid": "n06596364",
+"devkit_id": 930,
+"words": "comic book",
+"parents": [
+1674
+],
+"parent_wnids": [
+"n06595351"
+]
+},
+{
+"cls": 918,
+"wnid": "n06785654",
+"devkit_id": 791,
+"words": "crossword puzzle, crossword",
+"parents": [
+1596
+],
+"parent_wnids": [
+"n04028315"
+]
+},
+{
+"cls": 919,
+"wnid": "n06794110",
+"devkit_id": 932,
+"words": "street sign",
+"parents": [
+1855
+],
+"parent_wnids": [
+"n06793231"
+]
+},
+{
+"cls": 920,
+"wnid": "n06874185",
+"devkit_id": 861,
+"words": "traffic light, traffic signal, stoplight",
+"parents": [
+1858
+],
+"parent_wnids": [
+"n06874019"
+]
+},
+{
+"cls": 921,
+"wnid": "n07248320",
+"devkit_id": 774,
+"words": "book jacket, dust cover, dust jacket, dust wrapper",
+"parents": [
+1738
+],
+"parent_wnids": [
+"n03590306"
+]
+},
+{
+"cls": 922,
+"wnid": "n07565083",
+"devkit_id": 803,
+"words": "menu",
+"parents": [
+1020
+],
+"parent_wnids": [
+"n07560652"
+]
+},
+{
+"cls": 923,
+"wnid": "n07579787",
+"devkit_id": 754,
+"words": "plate",
+"parents": [
+1029
+],
+"parent_wnids": [
+"n07579575"
+]
+},
+{
+"cls": 924,
+"wnid": "n07583066",
+"devkit_id": 813,
+"words": "guacamole",
+"parents": [
+1016
+],
+"parent_wnids": [
+"n07582609"
+]
+},
+{
+"cls": 925,
+"wnid": "n07584110",
+"devkit_id": 844,
+"words": "consomme",
+"parents": [
+1024
+],
+"parent_wnids": [
+"n07583197"
+]
+},
+{
+"cls": 926,
+"wnid": "n07590611",
+"devkit_id": 771,
+"words": "hot pot, hotpot",
+"parents": [
+1023
+],
+"parent_wnids": [
+"n07588947"
+]
+},
+{
+"cls": 927,
+"wnid": "n07613480",
+"devkit_id": 793,
+"words": "trifle",
+"parents": [
+1032
+],
+"parent_wnids": [
+"n07612996"
+]
+},
+{
+"cls": 928,
+"wnid": "n07614500",
+"devkit_id": 974,
+"words": "ice cream, icecream",
+"parents": [
+1031
+],
+"parent_wnids": [
+"n07611358"
+]
+},
+{
+"cls": 929,
+"wnid": "n07615774",
+"devkit_id": 968,
+"words": "ice lolly, lolly, lollipop, popsicle",
+"parents": [
+1031
+],
+"parent_wnids": [
+"n07611358"
+]
+},
+{
+"cls": 930,
+"wnid": "n07684084",
+"devkit_id": 873,
+"words": "French loaf",
+"parents": [
+1010
+],
+"parent_wnids": [
+"n07683786"
+]
+},
+{
+"cls": 931,
+"wnid": "n07693725",
+"devkit_id": 768,
+"words": "bagel, beigel",
+"parents": [
+1012
+],
+"parent_wnids": [
+"n07680932"
+]
+},
+{
+"cls": 932,
+"wnid": "n07695742",
+"devkit_id": 975,
+"words": "pretzel",
+"parents": [
+1011
+],
+"parent_wnids": [
+"n07681926"
+]
+},
+{
+"cls": 933,
+"wnid": "n07697313",
+"devkit_id": 993,
+"words": "cheeseburger",
+"parents": [
+1027
+],
+"parent_wnids": [
+"n07697100"
+]
+},
+{
+"cls": 934,
+"wnid": "n07697537",
+"devkit_id": 885,
+"words": "hotdog, hot dog, red hot",
+"parents": [
+1026
+],
+"parent_wnids": [
+"n07695965"
+]
+},
+{
+"cls": 935,
+"wnid": "n07711569",
+"devkit_id": 734,
+"words": "mashed potato",
+"parents": [
+1008
+],
+"parent_wnids": [
+"n07710616"
+]
+},
+{
+"cls": 936,
+"wnid": "n07714571",
+"devkit_id": 736,
+"words": "head cabbage",
+"parents": [
+1067
+],
+"parent_wnids": [
+"n07713895"
+]
+},
+{
+"cls": 937,
+"wnid": "n07714990",
+"devkit_id": 737,
+"words": "broccoli",
+"parents": [
+1066
+],
+"parent_wnids": [
+"n07713395"
+]
+},
+{
+"cls": 938,
+"wnid": "n07715103",
+"devkit_id": 738,
+"words": "cauliflower",
+"parents": [
+1066
+],
+"parent_wnids": [
+"n07713395"
+]
+},
+{
+"cls": 939,
+"wnid": "n07716358",
+"devkit_id": 739,
+"words": "zucchini, courgette",
+"parents": [
+1069
+],
+"parent_wnids": [
+"n07715721"
+]
+},
+{
+"cls": 940,
+"wnid": "n07716906",
+"devkit_id": 740,
+"words": "spaghetti squash",
+"parents": [
+1069
+],
+"parent_wnids": [
+"n07715721"
+]
+},
+{
+"cls": 941,
+"wnid": "n07717410",
+"devkit_id": 741,
+"words": "acorn squash",
+"parents": [
+1070
+],
+"parent_wnids": [
+"n07717070"
+]
+},
+{
+"cls": 942,
+"wnid": "n07717556",
+"devkit_id": 742,
+"words": "butternut squash",
+"parents": [
+1070
+],
+"parent_wnids": [
+"n07717070"
+]
+},
+{
+"cls": 943,
+"wnid": "n07718472",
+"devkit_id": 743,
+"words": "cucumber, cuke",
+"parents": [
+1061
+],
+"parent_wnids": [
+"n07707451"
+]
+},
+{
+"cls": 944,
+"wnid": "n07718747",
+"devkit_id": 744,
+"words": "artichoke, globe artichoke",
+"parents": [
+1061
+],
+"parent_wnids": [
+"n07707451"
+]
+},
+{
+"cls": 945,
+"wnid": "n07720875",
+"devkit_id": 735,
+"words": "bell pepper",
+"parents": [
+1064
+],
+"parent_wnids": [
+"n07720615"
+]
+},
+{
+"cls": 946,
+"wnid": "n07730033",
+"devkit_id": 745,
+"words": "cardoon",
+"parents": [
+1061
+],
+"parent_wnids": [
+"n07707451"
+]
+},
+{
+"cls": 947,
+"wnid": "n07734744",
+"devkit_id": 746,
+"words": "mushroom",
+"parents": [
+1061
+],
+"parent_wnids": [
+"n07707451"
+]
+},
+{
+"cls": 948,
+"wnid": "n07742313",
+"devkit_id": 318,
+"words": "Granny Smith",
+"parents": [
+1058
+],
+"parent_wnids": [
+"n07739506"
+]
+},
+{
+"cls": 949,
+"wnid": "n07745940",
+"devkit_id": 229,
+"words": "strawberry",
+"parents": [
+1059
+],
+"parent_wnids": [
+"n07742704"
+]
+},
+{
+"cls": 950,
+"wnid": "n07747607",
+"devkit_id": 319,
+"words": "orange",
+"parents": [
+1060
+],
+"parent_wnids": [
+"n07747055"
+]
+},
+{
+"cls": 951,
+"wnid": "n07749582",
+"devkit_id": 320,
+"words": "lemon",
+"parents": [
+1060
+],
+"parent_wnids": [
+"n07747055"
+]
+},
+{
+"cls": 952,
+"wnid": "n07753113",
+"devkit_id": 321,
+"words": "fig",
+"parents": [
+1056
+],
+"parent_wnids": [
+"n07705931"
+]
+},
+{
+"cls": 953,
+"wnid": "n07753275",
+"devkit_id": 322,
+"words": "pineapple, ananas",
+"parents": [
+1056
+],
+"parent_wnids": [
+"n07705931"
+]
+},
+{
+"cls": 954,
+"wnid": "n07753592",
+"devkit_id": 323,
+"words": "banana",
+"parents": [
+1056
+],
+"parent_wnids": [
+"n07705931"
+]
+},
+{
+"cls": 955,
+"wnid": "n07754684",
+"devkit_id": 324,
+"words": "jackfruit, jak, jack",
+"parents": [
+1056
+],
+"parent_wnids": [
+"n07705931"
+]
+},
+{
+"cls": 956,
+"wnid": "n07760859",
+"devkit_id": 325,
+"words": "custard apple",
+"parents": [
+1056
+],
+"parent_wnids": [
+"n07705931"
+]
+},
+{
+"cls": 957,
+"wnid": "n07768694",
+"devkit_id": 326,
+"words": "pomegranate",
+"parents": [
+1056
+],
+"parent_wnids": [
+"n07705931"
+]
+},
+{
+"cls": 958,
+"wnid": "n07802026",
+"devkit_id": 816,
+"words": "hay",
+"parents": [
+1034
+],
+"parent_wnids": [
+"n07800740"
+]
+},
+{
+"cls": 959,
+"wnid": "n07831146",
+"devkit_id": 999,
+"words": "carbonara",
+"parents": [
+1018
+],
+"parent_wnids": [
+"n07838233"
+]
+},
+{
+"cls": 960,
+"wnid": "n07836838",
+"devkit_id": 953,
+"words": "chocolate sauce, chocolate syrup",
+"parents": [
+1017
+],
+"parent_wnids": [
+"n07829412"
+]
+},
+{
+"cls": 961,
+"wnid": "n07860988",
+"devkit_id": 864,
+"words": "dough",
+"parents": [
+1019
+],
+"parent_wnids": [
+"n07882497"
+]
+},
+{
+"cls": 962,
+"wnid": "n07871810",
+"devkit_id": 806,
+"words": "meat loaf, meatloaf",
+"parents": [
+1010,
+1022
+],
+"parent_wnids": [
+"n07683786",
+"n07557434"
+]
+},
+{
+"cls": 963,
+"wnid": "n07873807",
+"devkit_id": 948,
+"words": "pizza, pizza pie",
+"parents": [
+1022
+],
+"parent_wnids": [
+"n07557434"
+]
+},
+{
+"cls": 964,
+"wnid": "n07875152",
+"devkit_id": 830,
+"words": "potpie",
+"parents": [
+1022
+],
+"parent_wnids": [
+"n07557434"
+]
+},
+{
+"cls": 965,
+"wnid": "n07880968",
+"devkit_id": 900,
+"words": "burrito",
+"parents": [
+1022
+],
+"parent_wnids": [
+"n07557434"
+]
+},
+{
+"cls": 966,
+"wnid": "n07892512",
+"devkit_id": 798,
+"words": "red wine",
+"parents": [
+1038
+],
+"parent_wnids": [
+"n07891726"
+]
+},
+{
+"cls": 967,
+"wnid": "n07920052",
+"devkit_id": 947,
+"words": "espresso",
+"parents": [
+1036
+],
+"parent_wnids": [
+"n07929519"
+]
+},
+{
+"cls": 968,
+"wnid": "n07930864",
+"devkit_id": 859,
+"words": "cup",
+"parents": [
+1040
+],
+"parent_wnids": [
+"n07930554"
+]
+},
+{
+"cls": 969,
+"wnid": "n07932039",
+"devkit_id": 823,
+"words": "eggnog",
+"parents": [
+1040
+],
+"parent_wnids": [
+"n07930554"
+]
+},
+{
+"cls": 970,
+"wnid": "n09193705",
+"devkit_id": 361,
+"words": "alp",
+"parents": [
+1085
+],
+"parent_wnids": [
+"n09359803"
+]
+},
+{
+"cls": 971,
+"wnid": "n09229709",
+"devkit_id": 992,
+"words": "bubble",
+"parents": [
+1853
+],
+"parent_wnids": [
+"n09289709"
+]
+},
+{
+"cls": 972,
+"wnid": "n09246464",
+"devkit_id": 359,
+"words": "cliff, drop, drop-off",
+"parents": [
+1082
+],
+"parent_wnids": [
+"n09287968"
+]
+},
+{
+"cls": 973,
+"wnid": "n09256479",
+"devkit_id": 365,
+"words": "coral reef",
+"parents": [
+1088
+],
+"parent_wnids": [
+"n09406793"
+]
+},
+{
+"cls": 974,
+"wnid": "n09288635",
+"devkit_id": 368,
+"words": "geyser",
+"parents": [
+1090
+],
+"parent_wnids": [
+"n09443453"
+]
+},
+{
+"cls": 975,
+"wnid": "n09332890",
+"devkit_id": 366,
+"words": "lakeside, lakeshore",
+"parents": [
+1089
+],
+"parent_wnids": [
+"n09433442"
+]
+},
+{
+"cls": 976,
+"wnid": "n09399592",
+"devkit_id": 363,
+"words": "promontory, headland, head, foreland",
+"parents": [
+1084
+],
+"parent_wnids": [
+"n09366317"
+]
+},
+{
+"cls": 977,
+"wnid": "n09421951",
+"devkit_id": 364,
+"words": "sandbar, sand bar",
+"parents": [
+1087
+],
+"parent_wnids": [
+"n09214060"
+]
+},
+{
+"cls": 978,
+"wnid": "n09428293",
+"devkit_id": 367,
+"words": "seashore, coast, seacoast, sea-coast",
+"parents": [
+1089
+],
+"parent_wnids": [
+"n09433442"
+]
+},
+{
+"cls": 979,
+"wnid": "n09468604",
+"devkit_id": 360,
+"words": "valley, vale",
+"parents": [
+1083
+],
+"parent_wnids": [
+"n09366017"
+]
+},
+{
+"cls": 980,
+"wnid": "n09472597",
+"devkit_id": 362,
+"words": "volcano",
+"parents": [
+1085
+],
+"parent_wnids": [
+"n09359803"
+]
+},
+{
+"cls": 981,
+"wnid": "n09835506",
+"devkit_id": 954,
+"words": "ballplayer, baseball player",
+"parents": [
+1074,
+1075
+],
+"parent_wnids": [
+"n10439851",
+"n09820263"
+]
+},
+{
+"cls": 982,
+"wnid": "n10148035",
+"devkit_id": 848,
+"words": "groom, bridegroom",
+"parents": [
+1080
+],
+"parent_wnids": [
+"n10401829"
+]
+},
+{
+"cls": 983,
+"wnid": "n10565667",
+"devkit_id": 982,
+"words": "scuba diver",
+"parents": [
+1077
+],
+"parent_wnids": [
+"n10019552"
+]
+},
+{
+"cls": 984,
+"wnid": "n11879895",
+"devkit_id": 330,
+"words": "rapeseed",
+"parents": [
+1104
+],
+"parent_wnids": [
+"n11689483"
+]
+},
+{
+"cls": 985,
+"wnid": "n11939491",
+"devkit_id": 357,
+"words": "daisy",
+"parents": [
+1114
+],
+"parent_wnids": [
+"n11669921"
+]
+},
+{
+"cls": 986,
+"wnid": "n12057211",
+"devkit_id": 358,
+"words": "yellow lady's slipper, yellow lady-slipper, Cypripedium calceolus, Cypripedium parviflorum",
+"parents": [
+1116
+],
+"parent_wnids": [
+"n12056217"
+]
+},
+{
+"cls": 987,
+"wnid": "n12144580",
+"devkit_id": 331,
+"words": "corn",
+"parents": [
+1106
+],
+"parent_wnids": [
+"n12157056"
+]
+},
+{
+"cls": 988,
+"wnid": "n12267677",
+"devkit_id": 327,
+"words": "acorn",
+"parents": [
+1102
+],
+"parent_wnids": [
+"n13134947"
+]
+},
+{
+"cls": 989,
+"wnid": "n12620546",
+"devkit_id": 328,
+"words": "hip, rose hip, rosehip",
+"parents": [
+1102
+],
+"parent_wnids": [
+"n13134947"
+]
+},
+{
+"cls": 990,
+"wnid": "n12768682",
+"devkit_id": 332,
+"words": "buckeye, horse chestnut, conker",
+"parents": [
+1103
+],
+"parent_wnids": [
+"n13135832"
+]
+},
+{
+"cls": 991,
+"wnid": "n12985857",
+"devkit_id": 886,
+"words": "coral fungus",
+"parents": [
+1117
+],
+"parent_wnids": [
+"n12992868"
+]
+},
+{
+"cls": 992,
+"wnid": "n12998815",
+"devkit_id": 913,
+"words": "agaric",
+"parents": [
+1118
+],
+"parent_wnids": [
+"n12997654"
+]
+},
+{
+"cls": 993,
+"wnid": "n13037406",
+"devkit_id": 956,
+"words": "gyromitra",
+"parents": [
+1117
+],
+"parent_wnids": [
+"n12992868"
+]
+},
+{
+"cls": 994,
+"wnid": "n13040303",
+"devkit_id": 893,
+"words": "stinkhorn, carrion fungus",
+"parents": [
+1117
+],
+"parent_wnids": [
+"n12992868"
+]
+},
+{
+"cls": 995,
+"wnid": "n13044778",
+"devkit_id": 878,
+"words": "earthstar",
+"parents": [
+1117
+],
+"parent_wnids": [
+"n12992868"
+]
+},
+{
+"cls": 996,
+"wnid": "n13052670",
+"devkit_id": 812,
+"words": "hen-of-the-woods, hen of the woods, Polyporus frondosus, Grifola frondosa",
+"parents": [
+1117
+],
+"parent_wnids": [
+"n12992868"
+]
+},
+{
+"cls": 997,
+"wnid": "n13054560",
+"devkit_id": 981,
+"words": "bolete",
+"parents": [
+1117
+],
+"parent_wnids": [
+"n12992868"
+]
+},
+{
+"cls": 998,
+"wnid": "n13133613",
+"devkit_id": 329,
+"words": "ear, spike, capitulum",
+"parents": [
+1102
+],
+"parent_wnids": [
+"n13134947"
+]
+},
+{
+"cls": 999,
+"wnid": "n15075141",
+"devkit_id": 889,
+"words": "toilet tissue, toilet paper, bathroom tissue",
+"parents": [
+1049
+],
+"parent_wnids": [
+"n15074962"
+]
+}
+]
+}

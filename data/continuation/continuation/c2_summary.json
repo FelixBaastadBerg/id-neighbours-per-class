@@ -1,0 +1,29 @@
+{
+ "gate": {
+  "cells": 520,
+  "valid": 1.0,
+  "med_abs_err": 5.362490914401711e-06,
+  "p90_abs_err": 0.0002679899215108933,
+  "mean_loss_tangent": 8.880742307868396e-05,
+  "strongest_simple": "zeroth",
+  "mean_loss_simple": 0.0021206812593393366,
+  "loss_ratio": 0.04187683683607901,
+  "all_baselines": {
+   "zeroth": 0.0021206812593393366,
+   "frozen": 0.003494165110003445,
+   "linear": 0.00412873727657431,
+   "centroid": 1.0
+  },
+  "certrad_le_p1_frac": 1.0,
+  "containment": 1.0,
+  "loss_diff_mean": -0.0020318738362606528,
+  "loss_diff_lo": -0.002537169170117535,
+  "loss_diff_hi": -0.0015940415060862855,
+  "n_models": 52
+ },
+ "slopes": {
+  "zeroth": 0.9767214372164018,
+  "tangent": 1.9452075795700248
+ },
+ "n_models": 76
+}

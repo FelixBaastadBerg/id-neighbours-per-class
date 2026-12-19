@@ -1,0 +1,9 @@
+aug,arch,labels,train_acc,train_loss,test_err,package
+0,resnet18,rand,0.9997200000000002,0.0059659141883849605,0.99068,no augmentation (declared extension)
+0,resnet18,true,0.99982,0.00318992038154598,0.38167999999999996,no augmentation (declared extension)
+0,vgg11,rand,0.01,4.605171625,0.99,no augmentation (declared extension)
+0,vgg11,true,0.99982,0.00287740050697322,0.40942,no augmentation (declared extension)
+1,resnet18,rand,0.88758,0.6927824539794922,0.99006,documented recipe (aug)
+1,resnet18,true,0.999748,0.00485961167335504,0.23349999999999996,documented recipe (aug)
+1,vgg11,rand,0.01,4.605170507812501,0.99,documented recipe (aug)
+1,vgg11,true,0.9995839999999999,0.003999647785186721,0.29794,documented recipe (aug)

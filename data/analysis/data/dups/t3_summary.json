@@ -1,0 +1,135 @@
+{
+ "n_networks": 221,
+ "draws": [
+  {
+   "set": "primary_221",
+   "draw": 0,
+   "nstar_heavy": 33.983894165476656,
+   "nstar_light": 21.100917797185257,
+   "nstar_log_heavy": 33.64306270996447,
+   "nstar_log_light": 20.912993177072376,
+   "qdup_heavy": 18.282805429864254,
+   "qdup_light": 27.52954751131222,
+   "qdup_med_heavy": 11.26,
+   "qdup_med_light": 21.54,
+   "delta_nstar": 12.882976368291398,
+   "pred": -184.9348416289593,
+   "ratio": -0.06966224565806224,
+   "draw_pass": false
+  },
+  {
+   "set": "primary_221",
+   "draw": 1,
+   "nstar_heavy": 37.835229286230216,
+   "nstar_light": 28.34387571422636,
+   "nstar_log_heavy": 37.58491907779619,
+   "nstar_log_light": 28.051646258945183,
+   "qdup_heavy": 15.010950226244343,
+   "qdup_light": 26.522217194570135,
+   "qdup_med_heavy": 9.42,
+   "qdup_med_light": 20.71,
+   "delta_nstar": 9.491353572003856,
+   "pred": -230.22533936651584,
+   "ratio": -0.041226363692719946,
+   "draw_pass": false
+  },
+  {
+   "set": "primary_221",
+   "draw": 2,
+   "nstar_heavy": 45.456252389115846,
+   "nstar_light": 22.953496380159486,
+   "nstar_log_heavy": 44.67863630472539,
+   "nstar_log_light": 22.54438981856165,
+   "qdup_heavy": 19.975339366515833,
+   "qdup_light": 29.94696832579185,
+   "qdup_med_heavy": 14.08,
+   "qdup_med_light": 23.38,
+   "delta_nstar": 22.50275600895636,
+   "pred": -199.43257918552035,
+   "ratio": -0.11283390156642048,
+   "draw_pass": false
+  }
+ ],
+ "PASS": false,
+ "pooled_paper_convention": {
+  "heavy": {
+   "nstar_log": 37.60719753749941,
+   "nstar_lin": 37.85582752369902
+  },
+  "light": {
+   "nstar_log": 23.597513148758654,
+   "nstar_lin": 24.079489321396988
+  }
+ },
+ "sens_222": {
+  "draws": [
+   {
+    "set": "sens_222",
+    "draw": 0,
+    "nstar_heavy": 34.675284657539166,
+    "nstar_light": 21.380966809415845,
+    "nstar_log_heavy": 34.318924599672336,
+    "nstar_log_light": 21.15181376913729,
+    "qdup_heavy": 18.614234234234235,
+    "qdup_light": 27.814594594594592,
+    "qdup_med_heavy": 11.274999999999999,
+    "qdup_med_light": 21.555,
+    "delta_nstar": 13.29431784812332,
+    "pred": -184.00720720720713,
+    "ratio": -0.07224889747472138,
+    "draw_pass": false
+   },
+   {
+    "set": "sens_222",
+    "draw": 1,
+    "nstar_heavy": 38.71621481204325,
+    "nstar_light": 28.604696610566698,
+    "nstar_log_heavy": 38.54965905602363,
+    "nstar_log_light": 28.349877174581906,
+    "qdup_heavy": 15.355450450450451,
+    "qdup_light": 26.830945945945942,
+    "qdup_med_heavy": 9.43,
+    "qdup_med_light": 20.91,
+    "delta_nstar": 10.11151820147655,
+    "pred": -229.50990990990982,
+    "ratio": -0.04405700043821922,
+    "draw_pass": false
+   },
+   {
+    "set": "sens_222",
+    "draw": 2,
+    "nstar_heavy": 46.63016392367885,
+    "nstar_light": 23.26120362033584,
+    "nstar_log_heavy": 45.7546973477387,
+    "nstar_log_light": 22.827425853977367,
+    "qdup_heavy": 20.315360360360362,
+    "qdup_light": 30.253288288288285,
+    "qdup_med_heavy": 14.145,
+    "qdup_med_light": 23.515,
+    "delta_nstar": 23.36896030334301,
+    "pred": -198.75855855855846,
+    "ratio": -0.11757461149255628,
+    "draw_pass": false
+   }
+  ],
+  "PASS": false,
+  "pooled": {
+   "heavy": {
+    "nstar_log": 38.497367789588694,
+    "nstar_lin": 38.669031270084396
+   },
+   "light": {
+    "nstar_log": 23.87109423552743,
+    "nstar_lin": 24.363778871786828
+   }
+  }
+ },
+ "sibling_share": {
+  "heavy_0": 1.0,
+  "light_0": 0.0,
+  "heavy_1": 1.0,
+  "light_1": 0.0,
+  "heavy_2": 1.0,
+  "light_2": 0.0
+ }
+}

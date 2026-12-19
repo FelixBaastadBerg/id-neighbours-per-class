@@ -1,0 +1,55 @@
+{
+ "n_networks": 222,
+ "n_usable": 221,
+ "excluded": [
+  "alexnet"
+ ],
+ "nn1_min": 0.089,
+ "nn1_median": 0.46425000000000005,
+ "ncm_min": 0.51154,
+ "ncm_median": 0.79971,
+ "s_mean": 234.21878280542984,
+ "s_median": 171.026,
+ "s_q25": 92.904,
+ "s_q75": 305.131,
+ "s_min": 0.101,
+ "s_max": 985.785,
+ "s_ci95_family": [
+  190.04096845258022,
+  300.0198792386272
+ ],
+ "n_families": 69,
+ "s_by_pop": {
+  "FAM": 136.45371428571428,
+  "NP": 283.30796363636364,
+  "main": 234.49064492753624
+ },
+ "frac_classes_s0_median": 0.273,
+ "criterion_interval": [
+  1.2,
+  2.2
+ ],
+ "PASS": false,
+ "slope_implied": 0.2344532360414713,
+ "slope_fit": 0.0016,
+ "slope_ci": [
+  0.0015,
+  0.0017
+ ],
+ "s_consistent_interval": [
+  1.4985,
+  1.6983
+ ],
+ "CONSISTENT_with_slope": false,
+ "ci_overlaps_consistent_interval": false,
+ "wordnet": {
+  "W_mean": 2.244,
+  "W_median": 1.0,
+  "frac_w0": 0.323,
+  "W_first_parent_only": 2.12,
+  "leaves_multi_parent": 38,
+  "n_parents": 578,
+  "W_in_1p2_2p2": false,
+  "tree_json_agreement": 1000
+ }
+}

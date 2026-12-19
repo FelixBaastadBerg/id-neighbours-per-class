@@ -1,0 +1,32 @@
+{
+ "clinc150": {
+  "models": 26,
+  "K": [
+   150
+  ],
+  "draws": 3,
+  "res_vs_measured_n1_all_units": 0.9766390956564938,
+  "units_n1": 588,
+  "res_vs_measured_n1_last_layer": 0.5149119955709321,
+  "cen_vs_measured_n60_last_layer": 0.8534681322971291,
+  "units_last": 26,
+  "cen_vs_measured_n60_all_units": 0.5430877360129761,
+  "res_vs_err_n1_last": 0.34052421678178096,
+  "cen_vs_err_n60_last": 0.338739993704279
+ },
+ "banking77": {
+  "models": 26,
+  "K": [
+   77
+  ],
+  "draws": 3,
+  "res_vs_measured_n1_all_units": 0.6965111716848472,
+  "units_n1": 588,
+  "res_vs_measured_n1_last_layer": 0.7440902887997254,
+  "cen_vs_measured_n60_last_layer": 0.8509825410379233,
+  "units_last": 26,
+  "cen_vs_measured_n60_all_units": 0.6369053909584953,
+  "res_vs_err_n1_last": 0.5620413154764845,
+  "cen_vs_err_n60_last": 0.028661773189165688
+ }
+}

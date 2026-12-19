@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Intrinsic Dimension Measures Within-Class Structure Below the Class Size and Class-Mean Geometry Above It"
+authors:
+  - family-names: Berg
+    given-names: Felix Baastad
+  - family-names: Unneberg
+    given-names: Ulrik
+  - family-names: Wang
+    given-names: Shiyi
+  - family-names: Dunn
+    given-names: Benjamin Adric
+license: MIT
+url: "https://openreview.net/forum?id=xmEZg1Pn0Q"
+preferred-citation:
+  type: conference-paper
+  title: "Intrinsic Dimension Measures Within-Class Structure Below the Class Size and Class-Mean Geometry Above It"
+  authors:
+    - family-names: Berg
+      given-names: Felix Baastad
+    - family-names: Unneberg
+      given-names: Ulrik
+    - family-names: Wang
+      given-names: Shiyi
+    - family-names: Dunn
+      given-names: Benjamin Adric
+  collection-title: "International Conference on Learning Representations (ICLR)"
+  year: 2027
+  url: "https://openreview.net/forum?id=xmEZg1Pn0Q"

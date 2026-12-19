@@ -1,0 +1,506 @@
+[
+ {
+  "family": "caformer",
+  "model": "caformer_s36.sail_in1k",
+  "top5_err": 2.99,
+  "top1_err": 15.472,
+  "param_count": 39.3
+ },
+ {
+  "family": "coat",
+  "model": "coat_lite_mini.in1k",
+  "top5_err": 5.394,
+  "top1_err": 20.896,
+  "param_count": 11.01
+ },
+ {
+  "family": "convformer",
+  "model": "convformer_s36.sail_in1k",
+  "top5_err": 3.256,
+  "top1_err": 15.932,
+  "param_count": 40.01
+ },
+ {
+  "family": "convit",
+  "model": "convit_small.fb_in1k",
+  "top5_err": 4.26,
+  "top1_err": 18.588,
+  "param_count": 27.78
+ },
+ {
+  "family": "convmixer",
+  "model": "convmixer_1024_20_ks9_p14.in1k",
+  "top5_err": 6.636,
+  "top1_err": 23.056,
+  "param_count": 24.38
+ },
+ {
+  "family": "deit",
+  "model": "deit3_medium_patch16_224.fb_in1k",
+  "top5_err": 3.716,
+  "top1_err": 16.91,
+  "param_count": 38.85
+ },
+ {
+  "family": "dla",
+  "model": "dla60x.in1k",
+  "top5_err": 5.978,
+  "top1_err": 21.766,
+  "param_count": 17.35
+ },
+ {
+  "family": "dm",
+  "model": "dm_nfnet_f1.dm_in1k",
+  "top5_err": 3.366,
+  "top1_err": 16.556,
+  "param_count": 132.63
+ },
+ {
+  "family": "dpn",
+  "model": "dpn92.mx_in1k",
+  "top5_err": 5.124,
+  "top1_err": 19.968,
+  "param_count": 37.67
+ },
+ {
+  "family": "eca",
+  "model": "eca_nfnet_l0.ra2_in1k",
+  "top5_err": 4.006,
+  "top1_err": 18.238,
+  "param_count": 24.14
+ },
+ {
+  "family": "ecaresnet",
+  "model": "ecaresnet50t.a2_in1k",
+  "top5_err": 4.978,
+  "top1_err": 19.116,
+  "param_count": 25.57
+ },
+ {
+  "family": "ecaresnetlight",
+  "model": "ecaresnetlight.miil_in1k",
+  "top5_err": 4.752,
+  "top1_err": 19.546,
+  "param_count": 30.16
+ },
+ {
+  "family": "efficientnet",
+  "model": "efficientnet_es.ra_in1k",
+  "top5_err": 6.072,
+  "top1_err": 21.9,
+  "param_count": 5.44
+ },
+ {
+  "family": "efficientnetv",
+  "model": "efficientnetv2_rw_t.ra2_in1k",
+  "top5_err": 4.45,
+  "top1_err": 18.63,
+  "param_count": 13.65
+ },
+ {
+  "family": "efficientvit",
+  "model": "efficientvit_b1.r224_in1k",
+  "top5_err": 5.7,
+  "top1_err": 20.746,
+  "param_count": 9.1
+ },
+ {
+  "family": "ese",
+  "model": "ese_vovnet19b_dw.ra_in1k",
+  "top5_err": 6.724,
+  "top1_err": 23.172,
+  "param_count": 6.54
+ },
+ {
+  "family": "fbnetc",
+  "model": "fbnetc_100.rmsp_in1k",
+  "top5_err": 7.616,
+  "top1_err": 24.88,
+  "param_count": 5.57
+ },
+ {
+  "family": "fbnetv",
+  "model": "fbnetv3_b.ra2_in1k",
+  "top5_err": 5.762,
+  "top1_err": 21.816,
+  "param_count": 8.6
+ },
+ {
+  "family": "focalnet",
+  "model": "focalnet_small_srf.ms_in1k",
+  "top5_err": 3.568,
+  "top1_err": 16.572,
+  "param_count": 49.89
+ },
+ {
+  "family": "gc",
+  "model": "gc_efficientnetv2_rw_t.agc_in1k",
+  "top5_err": 4.42,
+  "top1_err": 18.724,
+  "param_count": 13.68
+ },
+ {
+  "family": "gcvit",
+  "model": "gcvit_tiny.in1k",
+  "top5_err": 3.606,
+  "top1_err": 16.6,
+  "param_count": 28.22
+ },
+ {
+  "family": "gernet",
+  "model": "gernet_s.idstcv_in1k",
+  "top5_err": 6.858,
+  "top1_err": 23.126,
+  "param_count": 8.17
+ },
+ {
+  "family": "ghostnet",
+  "model": "ghostnet_100.in1k",
+  "top5_err": 8.458,
+  "top1_err": 26.042,
+  "param_count": 5.18
+ },
+ {
+  "family": "ghostnetv",
+  "model": "ghostnetv2_130.in1k",
+  "top5_err": 6.636,
+  "top1_err": 23.254,
+  "param_count": 8.96
+ },
+ {
+  "family": "gmixer",
+  "model": "gmixer_24_224.ra3_in1k",
+  "top5_err": 6.346,
+  "top1_err": 21.952,
+  "param_count": 24.72
+ },
+ {
+  "family": "gmlp",
+  "model": "gmlp_s16_224.ra3_in1k",
+  "top5_err": 5.376,
+  "top1_err": 20.348,
+  "param_count": 19.42
+ },
+ {
+  "family": "haloregnetz",
+  "model": "haloregnetz_b.ra3_in1k",
+  "top5_err": 4.804,
+  "top1_err": 18.942,
+  "param_count": 11.68
+ },
+ {
+  "family": "hardcorenas",
+  "model": "hardcorenas_c.miil_green_in1k",
+  "top5_err": 6.808,
+  "top1_err": 22.908,
+  "param_count": 5.52
+ },
+ {
+  "family": "hgnet",
+  "model": "hgnet_tiny.paddle_in1k",
+  "top5_err": 4.946,
+  "top1_err": 20.108,
+  "param_count": 14.74
+ },
+ {
+  "family": "hrnet",
+  "model": "hrnet_w18_ssld.paddle_in1k",
+  "top5_err": 4.362,
+  "top1_err": 18.886,
+  "param_count": 21.3
+ },
+ {
+  "family": "inception",
+  "model": "inception_next_tiny.sail_in1k",
+  "top5_err": 4.0,
+  "top1_err": 17.492,
+  "param_count": 28.06
+ },
+ {
+  "family": "lcnet",
+  "model": "lcnet_075.ra2_in1k",
+  "top5_err": 11.616,
+  "top1_err": 31.214,
+  "param_count": 2.36
+ },
+ {
+  "family": "legacy",
+  "model": "legacy_seresnet50.in1k",
+  "top5_err": 6.268,
+  "top1_err": 22.35,
+  "param_count": 28.09
+ },
+ {
+  "family": "mambaout",
+  "model": "mambaout_tiny.in1k",
+  "top5_err": 3.902,
+  "top1_err": 17.258,
+  "param_count": 26.55
+ },
+ {
+  "family": "maxvit",
+  "model": "maxvit_small_tf_224.in1k",
+  "top5_err": 3.176,
+  "top1_err": 15.548,
+  "param_count": 68.93
+ },
+ {
+  "family": "mixnet",
+  "model": "mixnet_xl.ra_in1k",
+  "top5_err": 5.062,
+  "top1_err": 19.506,
+  "param_count": 11.9
+ },
+ {
+  "family": "mnasnet",
+  "model": "mnasnet_small.lamb_in1k",
+  "top5_err": 13.53,
+  "top1_err": 33.796,
+  "param_count": 2.03
+ },
+ {
+  "family": "mobilenet",
+  "model": "mobilenet_edgetpu_v2_m.ra4_e3600_r224_in1k",
+  "top5_err": 5.006,
+  "top1_err": 19.884,
+  "param_count": 8.46
+ },
+ {
+  "family": "mobilenetv",
+  "model": "mobilenetv1_100h.ra4_e3600_r224_in1k",
+  "top5_err": 7.478,
+  "top1_err": 24.336,
+  "param_count": 5.28
+ },
+ {
+  "family": "mobileone",
+  "model": "mobileone_s2.apple_in1k",
+  "top5_err": 6.336,
+  "top1_err": 22.496,
+  "param_count": 7.88
+ },
+ {
+  "family": "mvitv",
+  "model": "mvitv2_small.fb_in1k",
+  "top5_err": 3.442,
+  "top1_err": 16.228,
+  "param_count": 34.87
+ },
+ {
+  "family": "nest",
+  "model": "nest_small_jx.goog_in1k",
+  "top5_err": 3.67,
+  "top1_err": 16.868,
+  "param_count": 38.35
+ },
+ {
+  "family": "nextvit",
+  "model": "nextvit_base.bd_in1k",
+  "top5_err": 3.352,
+  "top1_err": 16.502,
+  "param_count": 44.82
+ },
+ {
+  "family": "nfnet",
+  "model": "nfnet_l0.ra2_in1k",
+  "top5_err": 3.966,
+  "top1_err": 18.13,
+  "param_count": 35.07
+ },
+ {
+  "family": "pit",
+  "model": "pit_xs_224.in1k",
+  "top5_err": 5.844,
+  "top1_err": 21.804,
+  "param_count": 10.62
+ },
+ {
+  "family": "poolformer",
+  "model": "poolformer_s36.sail_in1k",
+  "top5_err": 4.558,
+  "top1_err": 18.572,
+  "param_count": 30.86
+ },
+ {
+  "family": "poolformerv",
+  "model": "poolformerv2_s36.sail_in1k",
+  "top5_err": 4.32,
+  "top1_err": 18.424,
+  "param_count": 30.79
+ },
+ {
+  "family": "pvt",
+  "model": "pvt_v2_b2.in1k",
+  "top5_err": 4.034,
+  "top1_err": 17.938,
+  "param_count": 25.36
+ },
+ {
+  "family": "rdnet",
+  "model": "rdnet_small.nv_in1k",
+  "top5_err": 3.296,
+  "top1_err": 16.342,
+  "param_count": 50.44
+ },
+ {
+  "family": "repghostnet",
+  "model": "repghostnet_100.in1k",
+  "top5_err": 8.45,
+  "top1_err": 25.792,
+  "param_count": 4.07
+ },
+ {
+  "family": "repvgg",
+  "model": "repvgg_b1g4.rvgg_in1k",
+  "top5_err": 6.154,
+  "top1_err": 22.392,
+  "param_count": 39.97
+ },
+ {
+  "family": "res",
+  "model": "res2net50d.in1k",
+  "top5_err": 4.972,
+  "top1_err": 19.72,
+  "param_count": 25.72
+ },
+ {
+  "family": "resmlp",
+  "model": "resmlp_24_224.fb_in1k",
+  "top5_err": 5.45,
+  "top1_err": 20.62,
+  "param_count": 30.02
+ },
+ {
+  "family": "resnest",
+  "model": "resnest50d_1s4x24d.in1k",
+  "top5_err": 4.662,
+  "top1_err": 18.976,
+  "param_count": 25.68
+ },
+ {
+  "family": "rexnet",
+  "model": "rexnet_150.nav_in1k",
+  "top5_err": 4.836,
+  "top1_err": 19.678,
+  "param_count": 9.73
+ },
+ {
+  "family": "selecsls",
+  "model": "selecsls42b.in1k",
+  "top5_err": 6.61,
+  "top1_err": 22.816,
+  "param_count": 32.46
+ },
+ {
+  "family": "semnasnet",
+  "model": "semnasnet_075.rmsp_in1k",
+  "top5_err": 8.876,
+  "top1_err": 27.0,
+  "param_count": 2.91
+ },
+ {
+  "family": "senet",
+  "model": "senet154.gluon_in1k",
+  "top5_err": 4.642,
+  "top1_err": 18.742,
+  "param_count": 115.09
+ },
+ {
+  "family": "sequencer",
+  "model": "sequencer2d_m.in1k",
+  "top5_err": 3.724,
+  "top1_err": 17.164,
+  "param_count": 38.31
+ },
+ {
+  "family": "seresnet",
+  "model": "seresnet50.a2_in1k",
+  "top5_err": 5.28,
+  "top1_err": 19.898,
+  "param_count": 28.09
+ },
+ {
+  "family": "seresnext",
+  "model": "seresnext50_32x4d.racm_in1k",
+  "top5_err": 4.376,
+  "top1_err": 18.732,
+  "param_count": 27.56
+ },
+ {
+  "family": "seresnextaa",
+  "model": "seresnextaa101d_32x8d.ah_in1k",
+  "top5_err": 3.352,
+  "top1_err": 16.1,
+  "param_count": 93.59
+ },
+ {
+  "family": "skresnet",
+  "model": "skresnet18.ra_in1k",
+  "top5_err": 8.828,
+  "top1_err": 26.98,
+  "param_count": 11.96
+ },
+ {
+  "family": "skresnext",
+  "model": "skresnext50_32x4d.ra_in1k",
+  "top5_err": 5.356,
+  "top1_err": 19.832,
+  "param_count": 27.48
+ },
+ {
+  "family": "spnasnet",
+  "model": "spnasnet_100.rmsp_in1k",
+  "top5_err": 8.174,
+  "top1_err": 25.914,
+  "param_count": 4.42
+ },
+ {
+  "family": "tf",
+  "model": "tf_efficientnet_b0.aa_in1k",
+  "top5_err": 6.73,
+  "top1_err": 23.118,
+  "param_count": 5.29
+ },
+ {
+  "family": "tiny",
+  "model": "tiny_vit_11m_224.in1k",
+  "top5_err": 4.13,
+  "top1_err": 18.462,
+  "param_count": 11.0
+ },
+ {
+  "family": "tresnet",
+  "model": "tresnet_l.miil_in1k",
+  "top5_err": 4.348,
+  "top1_err": 18.502,
+  "param_count": 55.99
+ },
+ {
+  "family": "twins",
+  "model": "twins_pcpvt_base.in1k",
+  "top5_err": 3.65,
+  "top1_err": 17.276,
+  "param_count": 43.83
+ },
+ {
+  "family": "visformer",
+  "model": "visformer_tiny.in1k",
+  "top5_err": 5.836,
+  "top1_err": 21.84,
+  "param_count": 10.32
+ },
+ {
+  "family": "volo",
+  "model": "volo_d3_224.sail_in1k",
+  "top5_err": 2.726,
+  "top1_err": 14.56,
+  "param_count": 86.33
+ },
+ {
+  "family": "xcit",
+  "model": "xcit_small_12_p8_224.fb_in1k",
+  "top5_err": 3.528,
+  "top1_err": 16.646,
+  "param_count": 26.21
+ }
+]

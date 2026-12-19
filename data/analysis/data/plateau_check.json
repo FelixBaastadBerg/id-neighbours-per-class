@@ -1,0 +1,220 @@
+{
+ "uniform": {
+  "N": 178,
+  "grid": [
+   1,
+   2,
+   3,
+   5,
+   7,
+   10,
+   15,
+   20,
+   30,
+   40,
+   50,
+   70,
+   80,
+   100
+  ],
+  "flattest_left_rank_counts": {
+   "1": 23,
+   "2": 2,
+   "7": 1,
+   "10": 1,
+   "15": 20,
+   "20": 44,
+   "30": 33,
+   "40": 27,
+   "50": 11,
+   "70": 8,
+   "80": 8
+  },
+  "flattest_left_rank_median": 20.0,
+  "flattest_left_rank_q25_q75": [
+   15.0,
+   40.0
+  ],
+  "flattest_in_15_to_70": 135,
+  "flattest_at_rank_1_2": 23,
+  "flattest_left_ge_2_i_e_n_over_m_ge_1_with_m_2": 155,
+  "flattest_left_ge_3_i_e_above_own_class_of_3": 153,
+  "max_rank_median": 30.0,
+  "errors": {
+   "branch_lineage_map_err": {
+    "r_rank1": 0.7980219852424162,
+    "r_rank80": -0.6627672844241038,
+    "r_at_flattest": -0.4394115708631668,
+    "r_at_max": -0.6260969574240721,
+    "r_at_flattest_by_zoo": {
+     "TV": -0.38694187734083996,
+     "TIMM": -0.4245453676094444,
+     "NP": -0.5752016485019776
+    }
+   },
+   "matched": {
+    "r_rank1": 0.7980219852424162,
+    "r_rank80": -0.6627672844241038,
+    "r_at_flattest": -0.4394115708631668,
+    "r_at_max": -0.6260969574240721,
+    "r_at_flattest_by_zoo": {
+     "TV": -0.38694187734083996,
+     "TIMM": -0.4245453676094444,
+     "NP": -0.5752016485019776
+    }
+   },
+   "first_row": {
+    "r_rank1": 0.7855374257119645,
+    "r_rank80": -0.6591035958577917,
+    "r_at_flattest": -0.4367347317387591,
+    "r_at_max": -0.6249655339196015,
+    "r_at_flattest_by_zoo": {
+     "TV": -0.38694187734083996,
+     "TIMM": -0.42283923493382974,
+     "NP": -0.5561922246316471
+    }
+   }
+  },
+  "median_profile": {
+   "dhat_at_1": 10.251711725759218,
+   "dhat_max": 42.298085524816194,
+   "rank_of_max": 30,
+   "flattest_pair_of_median_profile": [
+    30,
+    40
+   ]
+  }
+ },
+ "fixed_size": {
+  "one_per_class": {
+   "m": 1,
+   "N_nets": 222,
+   "grid": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    10,
+    15,
+    20,
+    30,
+    40,
+    60,
+    80
+   ],
+   "flattest_left_ratio_median": 10.0,
+   "share_flattest_at_or_above_m": 1.0,
+   "max_ratio_median": 15.0,
+   "r_at_flattest_first_row": -0.6414174828180556,
+   "r_at_max_first_row": -0.6508496454633536,
+   "r_at_flattest_matched": -0.6406114102968009,
+   "r_at_max_matched": -0.6511644289876414
+  },
+  "two_per_class": {
+   "m": 2,
+   "N_nets": 222,
+   "grid": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    10,
+    15,
+    20,
+    30,
+    40,
+    60,
+    80
+   ],
+   "flattest_left_ratio_median": 7.5,
+   "share_flattest_at_or_above_m": 1.0,
+   "max_ratio_median": 7.5,
+   "r_at_flattest_first_row": -0.6597351751189621,
+   "r_at_max_first_row": -0.6599856633593311,
+   "r_at_flattest_matched": -0.6591763424399829,
+   "r_at_max_matched": -0.6597411340777761
+  },
+  "four_per_class": {
+   "m": 4,
+   "N_nets": 222,
+   "grid": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    10,
+    15,
+    20,
+    30,
+    40,
+    60,
+    80
+   ],
+   "flattest_left_ratio_median": 5.0,
+   "share_flattest_at_or_above_m": 0.990990990990991,
+   "max_ratio_median": 5.0,
+   "r_at_flattest_first_row": -0.656326193479438,
+   "r_at_max_first_row": -0.6488193041361496,
+   "r_at_flattest_matched": -0.6567931155076931,
+   "r_at_max_matched": -0.6501969506539159
+  },
+  "K50_m20": {
+   "m": 20,
+   "N_nets": 222,
+   "grid": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    10,
+    15,
+    20,
+    30,
+    40,
+    60,
+    80
+   ],
+   "flattest_left_ratio_median": 2.0,
+   "share_flattest_at_or_above_m": 0.9144144144144144,
+   "max_ratio_median": 2.0,
+   "r_at_flattest_first_row": -0.48475289109369674,
+   "r_at_max_first_row": -0.6240328101496845,
+   "r_at_flattest_matched": -0.4711172795691358,
+   "r_at_max_matched": -0.6246985813470867
+  },
+  "strat_K100_m20": {
+   "m": 20,
+   "N_nets": 222,
+   "grid": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    10,
+    15,
+    20,
+    30,
+    40,
+    60,
+    80
+   ],
+   "flattest_left_ratio_median": 3.0,
+   "share_flattest_at_or_above_m": 0.8963963963963963,
+   "max_ratio_median": 3.0,
+   "r_at_flattest_first_row": -0.44635974395137623,
+   "r_at_max_first_row": -0.619572384742844,
+   "r_at_flattest_matched": -0.44136832560763223,
+   "r_at_max_matched": -0.6199871034402403
+  }
+ }
+}
